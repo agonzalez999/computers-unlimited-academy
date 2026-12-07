@@ -467,13 +467,13 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     if(running&&!reduce)requestAnimationFrame(frame);
   });
 })();
-</script><button class="console-fab" id="consoleFab" type="button" aria-expanded="false" aria-controls="consoleDrawer">⚡ Ask Sparky AI</button>
+</script><button class="console-fab" id="consoleFab" type="button" aria-expanded="false" aria-controls="consoleDrawer">⚡ Ask Sparky AI Tutor</button>
 <div class="console-drawer" id="consoleDrawer" aria-hidden="true">
-  <div class="console-head"><span>⚡ SPARKY — SHOP ASSISTANT</span><span class="console-head-btns"><button type="button" id="consoleSpeak" aria-label="Read replies aloud" aria-pressed="false">🔊</button><span id="consoleSpeakState" class="speak-state">Off</span><button type="button" id="consoleClose" aria-label="Close Sparky">✕</button></span></div>
+  <div class="console-head"><span>⚡ ASK SPARKY AI TUTOR</span><span class="console-head-btns"><button type="button" id="consoleSpeak" aria-label="Read replies aloud" aria-pressed="false">🔊</button><span id="consoleSpeakState" class="speak-state">Off</span><button type="button" id="consoleClose" aria-label="Close Sparky">✕</button></span></div>
   <div class="console-out" id="consoleOut" aria-live="polite"></div>
   <div class="console-chips" id="consoleChips"></div>
-  <div class="console-in"><span class="console-prompt">you →</span><input id="consoleInput" type="text" placeholder="Say hello…" aria-label="Message Sparky" autocomplete="off" spellcheck="false"><button type="button" id="consoleMic" aria-label="Speak instead of typing">🎤</button></div>
-  <div class="console-foot"><a href="https://computersunlimited.neocities.org/sparky.html">Open the full Sparky chat →</a><br><span>Shop questions are answered on this page — anything else goes to a free AI service.</span></div>
+  <div class="console-in"><span class="console-prompt">you →</span><input id="consoleInput" type="text" placeholder="Ask about this lesson…" aria-label="Message Sparky" autocomplete="off" spellcheck="false"><button type="button" id="consoleMic" aria-label="Speak instead of typing">🎤</button></div>
+  <div class="console-foot"><a href="https://computersunlimited.neocities.org/courses.html">CU Academy catalog →</a><br><span>Your CU Academy tutor for this course — lessons, labs, capstone, and thesis help.</span></div>
 </div>
 <script>
 /* ------- 72-hour test plan slider (test plan, not results) ------- */
@@ -496,283 +496,99 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 })();
 </script>
 <script>
-/* ------- Sparky drawer: Ask Sparky AI, the little box (same brain as sparky.html) ------- */
+/* ------- Ask Sparky AI Tutor: CU Academy tutor (GitHub course pages) ------- */
 (function(){
+  var CFG={"greeting":"Hello! I'm Ask Sparky AI Tutor, your CU Academy tutor for Artificial Intelligence Foundations: Models, Tokens, Agents, and Limits — you're on the Module 6: Capabilities and evaluation. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","chips":["Explain attention in plain language","Tutor me on training vs inference","How do I evaluate an AI claim?"],"system":"You are Ask Sparky AI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Current course: Artificial Intelligence Foundations: Models, Tokens, Agents, and Limits (100–140 hours, $59.99). Current page: Module 6: Capabilities and evaluation. Course subject matter: data, tokens, attention, training, inference, agents, evaluation, and AI limits. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Never provide graded quiz or final-examination answers, and do not complete graded work for the student; coach the reasoning instead. Academy facts: enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval. Payment or login problems go to computersunlimited@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken.","course":"Artificial Intelligence Foundations: Models, Tokens, Agents, and Limits","page":"Module 6: Capabilities and evaluation"};
   var fab=document.getElementById('consoleFab'), dr=document.getElementById('consoleDrawer'),
       out=document.getElementById('consoleOut'), inp=document.getElementById('consoleInput'),
       chipsBox=document.getElementById('consoleChips');
-  if(!fab||!dr) return;
-  var state={name:null};
-
-  var SPECS='THE SPARK — Intel Core Ultra 5 245 · 16GB DDR5 · NVMe SSD\nTHE FLAME — AMD Ryzen 7 9800X3D · NVIDIA RTX 5070 · 16GB DDR5\nTHE FURNACE — Intel Core Ultra 7 265K · NVIDIA RTX 5070 Ti · 32GB DDR5\nAll three: 72-hour burn-in, private local AI, clean Windows 11.';
-
-  var CHIPS=[
-    'How do I enroll in CU Academy?',
-    'What will I learn in PC Hardware Foundations?',
-    'Tutor me on RAM vs storage'
-  ];
-
-  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
-  function has(s){return function(w){return s.indexOf(w)!==-1;};}
-  function any(s,words){for(var i=0;i<words.length;i++){if(s.indexOf(words[i])!==-1)return true;}return false;}
-
-  /* Pure answer engine: input string -> HTML reply (or a command object). */
-  function sparkyReply(raw){
-    var s=(raw||'').trim();
-    var c=s.toLowerCase();
-    if(!c) return null;
-    if(c==='clear') return {cmd:'clear'};
-    if(c==='home') return 'You are home \u2014 computersunlimited.neocities.org. Say "clear" to wipe the chat.';
-    if(c==='help'||c==='topics'||c==='what can you do')
-      return 'Here is what I know best: <b>tiers &amp; specs</b> · <b>1440p / 4K gaming</b> · <b>AMD vs Intel</b> · <b>RAM</b> · <b>cooling</b> · <b>the 72-hour burn-in</b> · <b>paying &amp; shipping</b> · <b>upgrades</b> · <b>books</b>. Or just type what is on your mind — I read whole sentences, not just commands.';
-    if(any(c,['what are your hours','what time do you open','when do you open','are you open','are you closed','opening hours','open on sunday','closed on sunday','work on sunday','work on sundays','do you work sunday'])||(c.indexOf('sunday')!==-1&&any(c,['work','open','closed','hours','bench','deliver','ship'])))
-      return 'We are open 24 hours a day, 7 days a week — Sundays and holidays included. The bench never closes.';
-    var m=c.match(/my name is ([a-z]+)/);
-    if(m){state.name=m[1].charAt(0).toUpperCase()+m[1].slice(1);
-      return 'Nice to meet you, <b>'+esc(state.name)+'</b> — I will remember that while we are talking. (It stays on this page — nothing you type leaves your browser.) So, what is the PC for?';}
-    if(c==='hi'||c==='hey'||c==='hello'||c==='yo'||c.indexOf('hi ')===0||c.indexOf('hi,')===0||c.indexOf('hey ')===0||c.indexOf('hello ')===0||any(c,['hi there','hey there','good morning','good afternoon','good evening','howdy','hey sparky','hi sparky','yo ']))
-      return state.name
-        ? 'Hello, <b>'+esc(state.name)+'</b>! Good to see you again. Ask me anything about a build — or tap one of the questions below.'
-        : 'Hello! Good to see you. I am Sparky — the AI that remembers, and the shop\u2019s assistant. Ask me anything about a custom build, or tap one of the questions below. I am a free assistant, so ask away: what will your PC be for — gaming, work, or a bit of everything?';
-    if(any(c,['who are you','your name','what are you','are you ai','are you real','are you a robot','are you human'])&&c.indexOf('what are your')===-1)
-      return 'I am <b>Sparky</b> — Computers Unlimited\u2019s shop assistant. I live on this page, I remember what you tell me while we are talking, and everything I say is true to the site. Anthony is the human; I am the one who never sleeps.';
-    if(any(c,['specs','tier','which one','which build','which pc','right for me','recommend']))
-      return SPECS+'\nThe <b>Spark</b> is everyday power, the <b>Flame</b> is high-FPS gaming, the <b>Furnace</b> is workstation muscle. Tell me what it is for and I will point you at one.';
-    if(any(c,['4k','2160p']))
-      return '4K is <b>Furnace</b> territory — Intel Core Ultra 7 265K + NVIDIA RTX 5070 Ti, 32GB DDR5. Tell me the games and I will tell you straight if it is the right call.';
-    if(any(c,['1440p','1440','2k gaming']))
-      return 'For 1440p, that is the <b>Flame</b> — AMD Ryzen 7 9800X3D + NVIDIA RTX 5070, 16GB DDR5. It eats 1440p for breakfast and streams while it does it. If you are chasing 4K, say \u201C4K\u201D.';
-    if(any(c,['1080p','1080']))
-      return '1080p? The <b>Spark</b> handles it, and the <b>Flame</b> turns it into a joke. Save the money, or spend it on the monitor — your call.';
-    if(any(c,['gta 6','gta6','grand theft auto']))
-      return 'GTA 6 is not on PC at all yet — no PC version announced. For the games that ARE on PC, tell me which ones and your monitor, and I will point you at a tier.';
-    if(any(c,['fortnite','call of duty','warzone','valorant','apex','fps game','high fps','gaming','stream','streaming','twitch','obs']))
-      return 'For high-FPS gaming, that is the <b>Flame</b> — AMD Ryzen 7 9800X3D + NVIDIA RTX 5070, 16GB DDR5. It eats 1440p and streams while it does it. If you are chasing 4K, say \u201C4K\u201D.';
-    if(any(c,['work','editing','render','blender','premiere','photoshop','workstation','video edit','3d']))
-      return 'Workstation muscle is the <b>Furnace</b> — Intel Core Ultra 7 265K, RTX 5070 Ti, 32GB DDR5. Editing, rendering, heavy multitasking: that is its lane.';
-    if(any(c,['school','office','everyday','browsing','homework','email']))
-      return 'The <b>Spark</b> — Intel Core Ultra 5 245, 16GB DDR5, NVMe SSD. Everyday power: browsing, office, light games — and it still gets the 72-hour burn-in and the private local AI.';
-    if(any(c,['amd or intel','amd vs intel','intel vs amd','amd','intel','cpu','processor']))
-      return 'Right now the shop builds both: the Flame runs AMD\u2019s Ryzen 7 9800X3D, the Spark and Furnace run Intel Core Ultra 5 and 7. The honest answer is it depends on the job — gaming leans AMD here, workstation muscle leans Intel. Tell me what it is for.';
-    if(any(c,['gpu','graphics','nvidia','rtx','video card']))
-      return 'The Flame carries the RTX 5070, the Furnace the RTX 5070 Ti. Both are current-gen NVIDIA cards, bought new, and both get burned in for 72 hours before they ship.';
-    if(any(c,['ram','memory','how much ram','16gb','32gb']))
-      return '16GB DDR5 in the Spark and Flame, 32GB in the Furnace. 16 is the sweet spot for gaming in 2026; 32 is for heavy multitasking, editing, and keeping fifty browser tabs open without shame.';
-    if(any(c,['storage','ssd','nvme','hard drive','1tb','2tb']))
-      return 'Every build ships with a fast NVMe SSD — no spinning rust, no slow boot. Want more storage? Say so in the quote and it goes on the parts list.';
-    if(any(c,['cooling','liquid','water cool','air cool','quiet','noise','loud','fan']))
-      return 'Air-cooled, in a mesh-front case with real airflow — quiet under load, no liquid to leak or maintain. If you want it whisper-quiet, say so in the quote.';
-    if(any(c,['power supply','psu','wattage','watts','power']))
-      return 'A quality power supply, sized with headroom — not the cheapest box that fits. The exact brand and model go on your parts list before you pay anything, and it is sized so a future GPU upgrade does not mean a new PSU.';
-    if(any(c,['burnin','burn-in','burn in','test','stress test','tested','testing']))
-      return '72 straight hours on the bench: CPU + memory (0–24h), GPU inferno (24–48h), full-system assault (48–72h). A failed part gets replaced and the clock starts over. Only certified systems ship — if it was going to fail, it fails here, not on your desk.';
-    if(any(c,['warranty','fails','failed','breaks','broke','broken','return','refund','if something goes wrong','dead on arrival']))
-      return 'If a part fails on the bench, it is replaced and the 72-hour clock restarts — only certified systems ship. Every part also carries its manufacturer\u2019s warranty. If something goes wrong after delivery, email Anthony at <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> and he will point you at the right fix.';
-    if(any(c,['upgrade','future-proof','future proof','upgradeable','upgrade later']))
-      return 'Yes — standard parts, standard case, room to grow. More storage, more RAM, a bigger GPU later: the PSU is sized with that in mind. Tell Anthony what you might upgrade and he will build the headroom in from day one.';
-    if(any(c,['ship','shipping','delivery','deliver','how long','when will','lead time','ready']))
-      return '7–10 business days from payment to delivery. Shipping is at your cost, anywhere in the U.S., packed to survive the trip. No local pickup. We are open 24 hours a day, 7 days a week, Sundays and holidays included.';
-    if(any(c,['tax']))
-      return 'Applicable state and local sales tax is calculated on your delivery location and included in your final quote — no surprise at the end.';
-
-    if(any(c,['enroll','enrollment','course login','login code','course access','after payment','pay for the course','course payment']))
-      return 'CU Academy enrollment is PayPal only. Artificial Intelligence Foundations: Models, Tokens, Agents, and Limits is $59.99 through PayPal.me; you must put the course name (Artificial Intelligence Foundations: Models, Tokens, Agents, and Limits), your full name, and the email for your login in the PayPal note. After payment is verified, Computers Unlimited emails your private GitHub course link and unique expiring login code only from computersunlimited@atomicmail.io.';
-    if(any(c,['accredited','accreditation','college credit','ceu','certificate']))
-      return 'PC Hardware Foundations awards a Computers Unlimited certificate of completion. It is not accreditation, CEUs, college credit, industry certification, or state approval.';
-    if(any(c,['cu academy','pc hardware foundations','course curriculum','what will i learn','course modules','how long is the course']))
-      return 'PC Hardware Foundations is the complete flagship CU Academy course: 24 modules, 96 lessons, labs, written analyses, module quizzes, a 40-question final examination, capstone, thesis studio, and bibliography. It is designed for about 90–120 hours.';
-    if(any(c,['quiz help','final exam help','capstone help','thesis help','homework help','tutor']))
-      return 'I can tutor you through the ideas, explain a lesson another way, and help you plan a lab, capstone, or thesis. I will not simply hand over graded quiz or examination answers—the judgment has to become yours. Tell me which concept is sticking.';
-    if(any(c,['price','cost','how much','quote','expensive','cheap','afford','budget']))
-      return 'Priced by the market — get a firm quote. Use the <a href="https://computersunlimited.neocities.org/estimator.html">estimator</a> or the <a href="https://computersunlimited.neocities.org/index.html#order">quote form</a> and you will get the exact parts list and a firm price before you pay anything. Tax is calculated on your delivery location and included in the final quote.';
-    if(any(c,['paypal','pay','payment','how do i pay']))
-      return 'PayPal only — payment up front, before parts are ordered. No cash, no local pickup. One PC per household.';
-    if(any(c,['prebuilt','pre-built','pre built','vs custom','custom vs','someone build','let someone','have someone build'])||(c.indexOf('difference')!==-1&&c.indexOf('build')!==-1))
-      return 'Yes — a few, and they matter:\n<b>Exotic parts:</b> most pre-builts do not come with things like liquid cooling. With a custom build, you can ask for exactly that.\n<b>Exact parts:</b> you pick every part, from basically anything. A pre-built usually gives you a handful of options, if that.\n<b>Price:</b> it depends on what your builder charges, but generally you can get a good gaming rig for less if you buy the parts separately.\n<b>Problems:</b> an experienced builder spots a bad part early and swaps it on the bench. With a pre-built, the same problem usually means an RMA — and that can get messy.\n<b>The flip side:</b> some pre-builts look really cool and have custom parts, like cases, that you cannot get anywhere else.\n\nHere, that is the difference between a box off a shelf and your exact parts list, assembled by hand, burned in for 72 hours, with clean Windows 11 and private local AI — and you see every part before you pay.';
-    if(any(c,['windows','operating system','os included','drivers','bloatware']))
-      return 'Clean Windows 11, drivers installed, no bloatware. Just the machine, ready to turn on.';
-    if(any(c,['local ai','ollama','private ai',' ai ','artificial intelligence']))
-      return 'Every PC ships with local AI preinstalled — Ollama plus an open model, private, no subscription, works offline. Your data never leaves your desk.';
-    if(any(c,['books','book','john rucker','echoes of time','novel']))
-      return '20 books by John Rucker, $3.00–$17.40, PayPal only — paypal.me/dunniganresident, title + email in the note. The flagship is <b>The Echoes of Time</b>, $12.50. See them all on the <a href="https://computersunlimited.neocities.org/books.html">books page</a>.';
-    if(any(c,['donat','fundrais','lara','giving']))
-      return 'Donations for Lara\u2019s healthy diet are what keep the lights on here — the fundraiser is \u201CGood Food Is Part of Lara\u2019s Medicine\u201D on GoFundMe and GiveSendGo, goal $10,000. Every PC is built by hand either way.';
-    if(any(c,['contact','email anthony','human','talk to a person','talk to anthony','call']))
-      return 'Anthony is the human — <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a>. Tell him Sparky sent you. (He will know what that means. Probably.)';
-    if(any(c,['hours','opening hours','are you open','are you closed','open on','closed on','open today','closed today'])||(c.indexOf('sunday')!==-1&&any(c,['open','closed','hours','work','working','deliver','ship','available','bench','sundays'])))
-      return 'We are open 24 hours a day, 7 days a week — Sundays and holidays included. The bench never closes.';
-    if(any(c,['alabama','vinemont','where are you','located','location']))
-      return 'Hand-built in Vinemont, Alabama. Made in the U.S.A. One builder, one bench.';
-    if(any(c,['laptop','notebook']))
-      return 'Desktops only — one tower, built by hand, burned in for 72 hours. No laptops, no exceptions.';
-    if(any(c,['own parts','my parts','supply parts','used parts','bring parts']))
-      return 'Parts are ordered new for your build — no used parts, ever. The quote lists every part before you pay, so you see exactly what you are getting.';
-    if(any(c,['joke','funny','make me laugh']))
-      return 'Why did the GPU go to therapy? Too many rendering issues.\n\n…I will be here all week. Try the burn-in — it is less painful than my jokes.';
-    if(any(c,['thank','thanks']))
-      return 'Anytime. That is what the bench is for.';
-    if(any(c,['bye','goodbye','good night','see you']))
-      return 'Goodbye — and happy building. The quote form is right there when you are ready.';
-    return {cmd:'brain'};
-  }
-  /* expose the pure engine for testing */
-  window.__sparkyReply=sparkyReply;
-
-  function addMsg(cls,html){
-    var d=document.createElement('div');
-    d.className='msg '+cls; d.innerHTML=html;
-    out.appendChild(d); out.scrollTop=out.scrollHeight;
-    return d;
-  }
-  function botSay(text){
-    var t=addMsg('bot typing','● ● ●');
-    setTimeout(function(){ t.classList.remove('typing'); t.innerHTML=text; out.scrollTop=out.scrollHeight; speakReply(text); }, 450+Math.random()*400);
-  }
-    var BRAIN_SYSTEM='You are Sparky, the friendly shop assistant for Computers Unlimited, a small custom-PC builder in Vinemont, Alabama. Answer briefly — two to four sentences is usually enough — warmly, in plain language. If asked about the shop\u2019s PCs, prices, specs, or ordering, do not invent anything: say to check with Anthony at computersunlimited@atomicmail.io or use the quote form. Never claim to be human. Keep it clean and friendly. CU Academy tutor context: PC Hardware Foundations is complete, $59.99, PayPal only; after verified payment the private GitHub course link and login code are emailed only from computersunlimited@atomicmail.io. It has 24 modules, 96 lessons, labs, written analyses, quizzes, final examination, capstone, thesis studio, bibliography, and a Computers Unlimited certificate of completion only—no accreditation, CEUs, college credit, industry certification, or state approval. When tutoring, explain concepts clearly, use examples, ask guiding questions, and help plan labs, capstone, and thesis work; do not simply provide graded quiz or final-examination answers. Payment or login problems go to computersunlimited@atomicmail.io.';
-  var BRAIN_FALLBACK='That is a good one — and honestly, the free brain I borrow for general questions is not answering right now. I am a small shop bot, not the whole internet. Send it to Anthony at <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> or through the <a href="https://computersunlimited.neocities.org/index.html#order">quote form</a> and he will answer it himself.';
-  var brainHistory=[];
-  function brainMessages(q){
-    var msgs=[{role:'system',content:BRAIN_SYSTEM}];
-    brainHistory.slice(-6).forEach(function(m){msgs.push(m);});
-    msgs.push({role:'user',content:q});
-    return msgs;
-  }
-  function brainDone(q,reply){
-    brainHistory.push({role:'user',content:q},{role:'assistant',content:reply});
-    if(brainHistory.length>6)brainHistory=brainHistory.slice(-6);
-  }
-  var SPARKY_PROXY='https://cu-sparky-brain.agon999.workers.dev'; // Bigger brain live Nov 29, 2026 — proxy on, GPT-6.1 Sol via key; empty means proxy off, anonymous brain only.
-  function askBrain(q,bubble){
-    var controller=new AbortController();
-    var timer=setTimeout(function(){controller.abort();},45000);
-    var done=false;
-    function finish(text){
-      if(done)return; done=true; clearTimeout(timer);
-      bubble.classList.remove('typing');
-      bubble.innerHTML=text?esc(text):BRAIN_FALLBACK;
-      out.scrollTop=out.scrollHeight;
-      speakReply(text||BRAIN_FALLBACK);
-      if(text)brainDone(q,text);
-    }
-    function plainFallback(){
-      var c2=new AbortController();
-      setTimeout(function(){c2.abort();},30000);
-      fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai-fast',max_tokens:400,messages:brainMessages(q)}),signal:c2.signal})
-        .then(function(res){if(!res.ok)throw new Error('brain '+res.status);return res.json();})
-        .then(function(j){var t=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;finish(t?t.trim():null);})
-        .catch(function(){finish(null);});
-    }
-    function streamFrom(url,body,onFail){
-      fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:controller.signal})
-        .then(function(res){
-          if(!res.ok||!res.body)throw new Error('brain '+res.status);
-          var reader=res.body.getReader(),dec=new TextDecoder(),buf='',out_text='';
-          bubble.classList.remove('typing'); bubble.innerHTML='';
-          function pump(){
-            return reader.read().then(function(r){
-              if(r.done){finish(out_text.trim()||null);return;}
-              buf+=dec.decode(r.value,{stream:true});
-              var parts=buf.split('\n'); buf=parts.pop();
-              parts.forEach(function(line){
-                if(line.indexOf('data:')!==0)return;
-                var d=line.slice(5).trim();
-                if(!d||d==='[DONE]')return;
-                try{var j=JSON.parse(d);var c=j.choices&&j.choices[0]&&j.choices[0].delta&&j.choices[0].delta.content;if(c){out_text+=c;bubble.innerHTML=esc(out_text);out.scrollTop=out.scrollHeight;}}catch(e){}
-              });
-              return pump();
-            });
-          }
-          return pump();
-        })
-        .catch(function(){if(!done)onFail();});
-    }
-    function tryAnonymous(){
-      streamFrom('https://text.pollinations.ai/openai',{model:'openai-fast',stream:true,max_tokens:400,messages:brainMessages(q)},plainFallback);
-    }
-    if(SPARKY_PROXY){
-      streamFrom(SPARKY_PROXY,{messages:brainMessages(q)},tryAnonymous);
-    } else {
-      tryAnonymous();
-    }
-  }
-  function send(text){
-    stopSpeech();
-    if(!text||!text.trim())return;
-    addMsg('user',esc(text.trim()));
-    var r=sparkyReply(text);
-    if(r&&r.cmd==='clear'){out.innerHTML='';addMsg('bot','Cleared. Say <b>hello</b> when you are ready.');speakReply('Cleared. Say hello when you are ready.');return;}
-    if(r&&r.cmd==='brain'){askBrain(text,addMsg('bot typing','● ● ●'));return;}
-    if(r) botSay(r);
-  }
-  /* ------- Voice: read-aloud (🔊) + mic input (🎤) — built-in browser speech, free, no key ------- */
+  if(!fab||!dr||!out||!inp||!chipsBox) return;
+  window.__academyTutor=CFG;
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function addMsg(cls,html){var d=document.createElement('div');d.className='msg '+cls;d.innerHTML=html;out.appendChild(d);out.scrollTop=out.scrollHeight;return d;}
   var voiceOn=false, recog=null, micErr=false;
-  function plainText(html){
-    var t=String(html||'').replace(/<[^>]*>/g,' ');
-    var ta=document.createElement('textarea'); ta.innerHTML=t;
-    return ta.value.replace(/\s+/g,' ').trim();
+  function plainText(html){var t=String(html||'').replace(/<[^>]*>/g,' ');var ta=document.createElement('textarea');ta.innerHTML=t;return ta.value.replace(/\s+/g,' ').trim();}
+  function stopSpeech(){if('speechSynthesis' in window){try{window.speechSynthesis.cancel();}catch(e){}}}
+  function pickVoice(){try{var vs=window.speechSynthesis.getVoices()||[];for(var i=0;i<vs.length;i++){if(vs[i].name==='Google US English')return vs[i];}}catch(e){}return null;}
+  function speakReply(html){if(!voiceOn||!('speechSynthesis' in window))return;var t=plainText(html);if(!t)return;try{window.speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='en-US';var v=pickVoice();if(v)u.voice=v;window.speechSynthesis.speak(u);}catch(e){}}
+  function botSay(text){var t=addMsg('bot typing','● ● ●');setTimeout(function(){t.classList.remove('typing');t.innerHTML=text;out.scrollTop=out.scrollHeight;speakReply(text);},350);}
+  var FALLBACK='My tutor brain is not answering right now. Try again in a moment, or email computersunlimited@atomicmail.io for payment or login help.';
+  var history=[];
+  function messages(q){var m=[{role:'system',content:CFG.system}];history.slice(-6).forEach(function(x){m.push(x);});m.push({role:'user',content:q});return m;}
+  function askBrain(q,bubble){
+    var done=false, controller=new AbortController();
+    var timer=setTimeout(function(){controller.abort();},45000);
+    function finish(text){if(done)return;done=true;clearTimeout(timer);bubble.classList.remove('typing');bubble.innerHTML=text?esc(text):FALLBACK;out.scrollTop=out.scrollHeight;speakReply(text||FALLBACK);if(text){history.push({role:'user',content:q},{role:'assistant',content:text});if(history.length>6)history=history.slice(-6);}}
+    function plain(){fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai-fast',max_tokens:400,messages:messages(q)})}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var t=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;finish(t?t.trim():null);}).catch(function(){finish(null);});}
+    function stream(url,body,onFail){
+      fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:controller.signal}).then(function(res){
+        if(!res.ok||!res.body)throw new Error(res.status);
+        var reader=res.body.getReader(),dec=new TextDecoder(),buf='',text='';
+        bubble.classList.remove('typing');bubble.innerHTML='';
+        function pump(){return reader.read().then(function(r){
+          if(r.done){finish(text.trim()||null);return;}
+          buf+=dec.decode(r.value,{stream:true});var parts=buf.split('\n');buf=parts.pop();
+          parts.forEach(function(line){if(line.indexOf('data:')!==0)return;var d=line.slice(5).trim();if(!d||d==='[DONE]')return;try{var j=JSON.parse(d);var c=j.choices&&j.choices[0]&&j.choices[0].delta&&j.choices[0].delta.content;if(c){text+=c;bubble.innerHTML=esc(text);out.scrollTop=out.scrollHeight;}}catch(e){}});
+          return pump();
+        });}
+        return pump();
+      }).catch(function(){if(!done)onFail();});
+    }
+    stream('https://cu-sparky-brain.agon999.workers.dev',{messages:messages(q)},function(){
+      stream('https://text.pollinations.ai/openai',{model:'openai-fast',stream:true,max_tokens:400,messages:messages(q)},plain);
+    });
   }
-  function stopSpeech(){ if('speechSynthesis' in window){ try{window.speechSynthesis.cancel();}catch(e){} } }
-  function pickVoice(){ try{ var vs=window.speechSynthesis.getVoices()||[]; for(var i=0;i<vs.length;i++){ if(vs[i].name==='Google US English')return vs[i]; } }catch(e){} return null; }
-  function speakReply(html){
-    if(!voiceOn||!('speechSynthesis' in window))return;
-    var t=plainText(html); if(!t)return;
-    try{ window.speechSynthesis.cancel(); var u=new SpeechSynthesisUtterance(t); u.lang='en-US'; var v=pickVoice(); if(v)u.voice=v; window.speechSynthesis.speak(u); }catch(e){}
+  function localReply(raw){
+    var c=String(raw||'').trim().toLowerCase();
+    if(!c)return null;
+    if(c==='clear')return{cmd:'clear'};
+    if(/^(hi|hey|hello|yo)\b/.test(c))return esc(CFG.greeting);
+    if(c.indexOf('who are you')!==-1||c.indexOf('your name')!==-1)return 'I am <b>Ask Sparky AI Tutor</b>, your CU Academy tutor for '+esc(CFG.course)+'. I explain lessons, coach labs, and help plan capstone and thesis work.';
+    if(/enroll|login code|course access|pay for the course|after payment/.test(c))return 'Enrollment is PayPal only. After payment is verified, your private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Payment or login problems go to that same address.';
+    if(/accredit|college credit|ceu|certificate/.test(c))return 'Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval.';
+    if(/quiz answer|final exam answer|answer key|do my (quiz|final|homework|capstone|thesis)/.test(c))return 'I will not hand over graded quiz or final-examination answers or complete graded work for you. Tell me the concept underneath it and I will coach you through the reasoning.';
+    if(c==='help'||c==='topics')return 'Ask me about '+esc(CFG.course)+' lessons, labs, written analysis, source evaluation, capstone planning, or thesis questions — or tap a topic below.';
+    return{cmd:'brain'};
+  }
+  window.__sparkyReply=localReply;
+  function send(text){
+    stopSpeech(); if(!text||!text.trim())return;
+    addMsg('user',esc(text.trim()));
+    var r=localReply(text);
+    if(r&&r.cmd==='clear'){out.innerHTML='';addMsg('bot','Cleared. Ask me about the lesson when you are ready.');return;}
+    if(r&&r.cmd==='brain'){askBrain(text,addMsg('bot typing','● ● ●'));return;}
+    if(r)botSay(r);
   }
   var speakBtn=document.getElementById('consoleSpeak');
-  if(speakBtn) speakBtn.addEventListener('click',function(){
-    if(!('speechSynthesis' in window)){ addMsg('bot','Read-aloud isn\u2019t supported in this browser.'); return; }
-    voiceOn=!voiceOn;
-    if(!voiceOn) stopSpeech();
-    speakBtn.classList.toggle('on',voiceOn);
-    speakBtn.setAttribute('aria-pressed',voiceOn?'true':'false');
+  if(speakBtn)speakBtn.addEventListener('click',function(){
+    if(!('speechSynthesis' in window)){addMsg('bot','Read-aloud is not supported in this browser.');return;}
+    voiceOn=!voiceOn; if(!voiceOn)stopSpeech();
+    speakBtn.classList.toggle('on',voiceOn); speakBtn.setAttribute('aria-pressed',voiceOn?'true':'false');
     var st=document.getElementById('consoleSpeakState'); if(st)st.textContent=voiceOn?'On':'Off';
   });
   var micBtn=document.getElementById('consoleMic');
-  if(micBtn) micBtn.addEventListener('click',function(){
+  if(micBtn)micBtn.addEventListener('click',function(){
     var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-    if(!SR){ addMsg('bot','Voice input isn\u2019t supported in this browser \u2014 type instead.'); return; }
-    if(recog){ try{recog.stop();}catch(e){} return; }
-    recog=new SR(); recog.lang='en-US'; recog.interimResults=true; recog.continuous=false;
-    var base=inp.value, finalText=''; micErr=false;
-    recog.onresult=function(e){
-      var interim='';
-      for(var i=e.resultIndex;i<e.results.length;i++){
-        var tr=e.results[i][0].transcript;
-        if(e.results[i].isFinal) finalText+=tr; else interim+=tr;
-      }
-      inp.value=(base?base+' ':'')+finalText+interim;
-    };
-    recog.onend=function(){
-      recog=null; micBtn.classList.remove('listening');
-      var v=inp.value; if(!micErr&&v.trim()){ inp.value=''; send(v); }
-      inp.focus();
-    };
-    recog.onerror=function(){
-      micErr=true; recog=null; micBtn.classList.remove('listening');
-      addMsg('bot','Sorry \u2014 I couldn\u2019t hear that. Check the mic and try again, or type instead.');
-      inp.focus();
-    };
-    try{ recog.start(); micBtn.classList.add('listening'); }catch(e){ recog=null; micBtn.classList.remove('listening'); addMsg('bot','Voice input couldn\u2019t start in this browser \u2014 type instead.'); }
+    if(!SR){addMsg('bot','Voice input is not supported in this browser — type instead.');return;}
+    if(recog){try{recog.stop();}catch(e){}return;}
+    recog=new SR();recog.lang='en-US';recog.interimResults=true;recog.continuous=false;
+    var base=inp.value,finalText='';micErr=false;
+    recog.onresult=function(e){var interim='';for(var i=e.resultIndex;i<e.results.length;i++){var tr=e.results[i][0].transcript;if(e.results[i].isFinal)finalText+=tr;else interim+=tr;}inp.value=(base?base+' ':'')+finalText+interim;};
+    recog.onend=function(){recog=null;micBtn.classList.remove('listening');var v=inp.value;if(!micErr&&v.trim()){inp.value='';send(v);}inp.focus();};
+    recog.onerror=function(){micErr=true;recog=null;micBtn.classList.remove('listening');addMsg('bot','I could not hear that — check the mic or type instead.');inp.focus();};
+    try{recog.start();micBtn.classList.add('listening');}catch(e){recog=null;micBtn.classList.remove('listening');addMsg('bot','Voice input could not start — type instead.');}
   });
-  CHIPS.forEach(function(q){
-    var b=document.createElement('button');
-    b.className='console-chip'; b.type='button'; b.textContent=q;
-    b.addEventListener('click',function(){send(q);});
-    chipsBox.appendChild(b);
-  });
+  chipsBox.innerHTML='';
+  CFG.chips.forEach(function(q){var b=document.createElement('button');b.className='console-chip';b.type='button';b.textContent=q;b.addEventListener('click',function(){send(q);});chipsBox.appendChild(b);});
   fab.addEventListener('click',function(){
     var open=dr.classList.toggle('open');
     fab.setAttribute('aria-expanded',open?'true':'false');
     dr.setAttribute('aria-hidden',open?'false':'true');
-    if(open){if(!out.hasChildNodes())addMsg('bot','Hello! I\u2019m Sparky, your Computers Unlimited shop assistant and CU Academy tutor \u2014 a real AI agent, not a script. Ask me anything about a custom build, or anything at all.');inp.focus();}
+    if(open){if(!out.hasChildNodes())addMsg('bot',esc(CFG.greeting));inp.focus();}
   });
   document.getElementById('consoleClose').addEventListener('click',function(){stopSpeech();dr.classList.remove('open');fab.setAttribute('aria-expanded','false');dr.setAttribute('aria-hidden','true');});
-  inp.addEventListener('keydown',function(e){
-    if(e.key!=='Enter')return;
-    var v=inp.value; inp.value=''; send(v);
-  });
+  inp.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var v=inp.value;inp.value='';send(v);});
   dr.addEventListener('click',function(){inp.focus();});
 })();
-
 </script>
 </body></html>
