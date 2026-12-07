@@ -165,6 +165,110 @@
           "wrappedKey": "zQ/5jCJpHrdROVe0fyVo0C9dSuskWb3cyPQgWlPFe7+cwYm9vMhTyYTfoxuj7IYz"
         }
       ]
+    },
+    "introduction-to-computer-science": {
+      "students": [
+        {
+          "id": "476BDJ",
+          "course": "introduction-to-computer-science",
+          "expires": "2036-12-04T14:28:37.400Z",
+          "iterations": 600000,
+          "salt": "tKTGjS/UA20sfmAzdWNDQQ==",
+          "iv": "Ey8nSHAO+PmYx/co",
+          "wrappedKey": "U2AepnFWe8JI+ySU7M6zOczFoiR61A7b11Aa+CGc/wd+ToUlUgoR+CKlOOAnzLJx"
+        }
+      ]
+    },
+    "data-structures-and-algorithms": {
+      "students": [
+        {
+          "id": "NPLYFE",
+          "course": "data-structures-and-algorithms",
+          "expires": "2036-12-04T14:28:37.680Z",
+          "iterations": 600000,
+          "salt": "l0rjmP9BGPMzuOIgXMP28A==",
+          "iv": "IAcrI3a5T/WvSrmj",
+          "wrappedKey": "YPm+tYdUjJbmTDxLNqO1ZBxUB+oRI7BV1x43ZwJvuLhB9/UWkAfSypMA6kCGyXfU"
+        }
+      ]
+    },
+    "discrete-mathematics-for-computing": {
+      "students": [
+        {
+          "id": "54TYJ2",
+          "course": "discrete-mathematics-for-computing",
+          "expires": "2036-12-04T14:28:37.927Z",
+          "iterations": 600000,
+          "salt": "n3gq5R3gMrmSNt8lydQJGQ==",
+          "iv": "uQ55WFlWvR8KJgeN",
+          "wrappedKey": "dUrxIM5V5VgB//zYac0cHpgETfFhnzWB+lzB9jfxdy51FLuVRYPE9pAYXaASufR2"
+        }
+      ]
+    },
+    "operating-systems": {
+      "students": [
+        {
+          "id": "SNTR8P",
+          "course": "operating-systems",
+          "expires": "2036-12-04T14:28:38.184Z",
+          "iterations": 600000,
+          "salt": "1exEGRS/ZEIGUfTA5h87iQ==",
+          "iv": "2LU8sJlccmvP2CTR",
+          "wrappedKey": "L1g6kmxHp4dyxGW2n5wzvyIq7Y5820Y5ia3tDazPxGgfelSssO5C3RXT98jdiO8v"
+        }
+      ]
+    },
+    "database-systems": {
+      "students": [
+        {
+          "id": "HSEWKP",
+          "course": "database-systems",
+          "expires": "2036-12-04T14:28:38.435Z",
+          "iterations": 600000,
+          "salt": "cVQoNpLimmpoGLbDpuCEZg==",
+          "iv": "L10YSyZcSPnhAtDb",
+          "wrappedKey": "L70d8o+lA+cI2FJdrVo7Y+kIoZB7/hdkbAZtXGDHXdZozJLaqIHwPS4s2nvFgDLL"
+        }
+      ]
+    },
+    "computer-networks": {
+      "students": [
+        {
+          "id": "QCY88N",
+          "course": "computer-networks",
+          "expires": "2036-12-04T14:28:38.684Z",
+          "iterations": 600000,
+          "salt": "M0NHIeuxeZhd52gRkFBW9A==",
+          "iv": "TslTkcpGqmfB2gOS",
+          "wrappedKey": "WjLGtFS4GZ6EYApFq2SRSb1zE7ZJl78aC29CGZEuTuDnfTrqOJ67BuUpjt09p51L"
+        }
+      ]
+    },
+    "theory-of-computation": {
+      "students": [
+        {
+          "id": "NJG4FK",
+          "course": "theory-of-computation",
+          "expires": "2036-12-04T14:28:38.932Z",
+          "iterations": 600000,
+          "salt": "g9/KPwNAUy7VhX9ZK0rOIw==",
+          "iv": "Pa2fKw8BxSiGJ8+d",
+          "wrappedKey": "FnH9n5Yqa2No1+YnpuKKGc8cd/eJftXVHwXVTf2ylRUM31Wo3cYBis5Fr/shV/Xs"
+        }
+      ]
+    },
+    "software-engineering": {
+      "students": [
+        {
+          "id": "PETKKU",
+          "course": "software-engineering",
+          "expires": "2036-12-04T14:28:39.175Z",
+          "iterations": 600000,
+          "salt": "YJWVXghEb7kLaGWXipzUsw==",
+          "iv": "FY0/36IHqmKxWSqj",
+          "wrappedKey": "XYVO2R/kX3m4kWZiGODsuKu9yA9cJebxzWlU6wQwoh7skUjYuVIBhwx0e6x561vs"
+        }
+      ]
     }
   }
 }

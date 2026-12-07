@@ -14,6 +14,14 @@ Student course pages for Computers Unlimited Academy. Lesson, examination, and c
 10. Linux Foundations for PC Owners — $49.99
 11. Performance, Cooling, and Reliability Engineering — $59.99
 12. The History and Philosophy of Computing — $34.99
+13. Introduction to Computer Science — $39.99
+14. Data Structures and Algorithms — $49.99
+15. Discrete Mathematics for Computing — $39.99
+16. Operating Systems — $49.99
+17. Database Systems — $44.99
+18. Computer Networks — $49.99
+19. Theory of Computation — $44.99
+20. Software Engineering — $44.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
