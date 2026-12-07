@@ -248,6 +248,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 .course h3{font-size:22px;margin-bottom:8px}
 .course p,.course li{font-size:18px;line-height:1.75}
 .course-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.course-card .course-cta{font-size:15px;padding:8px 16px;background:#a8b545;border-radius:8px}
 .course-card,.course-panel{background:rgba(20,24,29,.95);border:1px solid var(--line);border-radius:16px;padding:22px}
 .course-card.flagship{border-color:var(--volt);box-shadow:0 0 28px rgba(198,255,0,.16)}
 .course-price{font-size:36px;font-weight:800;color:var(--volt);line-height:1.1}
@@ -345,7 +346,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   </ul>
 </div></nav>
 
-<main><section class="lesson"><p class="course-kicker">Home and Small-Office Networking · Module 1 of 10</p><h1>How networks work</h1>
+<main><section class="lesson"><p class="course-kicker">Home and Small-Office Networking · Module 1 of 20</p><h1>How networks work</h1>
 <div class="gate-box" id="courseGate"><p class="course-kicker">Enrolled students</p><h2>Enter your course login</h2>
 <p>After PayPal payment is verified, Computers Unlimited emails your private GitHub course link and unique expiring login code for <strong>Home and Small-Office Networking</strong>. That email comes only from computersunlimited@atomicmail.io. Do not share your link or login.</p>
 <input id="accessCode" type="password" autocomplete="current-password" placeholder="Course login code" aria-label="Course login code"><br>
@@ -579,7 +580,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     if(any(c,['accredited','accreditation','college credit','ceu','certificate']))
       return 'PC Hardware Foundations awards a Computers Unlimited certificate of completion. It is not accreditation, CEUs, college credit, industry certification, or state approval.';
     if(any(c,['cu academy','pc hardware foundations','course curriculum','what will i learn','course modules','how long is the course']))
-      return 'PC Hardware Foundations is the complete flagship CU Academy course: 12 modules, 48 lessons, labs, written analyses, module quizzes, a 20-question final examination, capstone, thesis studio, and bibliography. It is designed for about 45–60 hours.';
+      return 'PC Hardware Foundations is the complete flagship CU Academy course: 24 modules, 96 lessons, labs, written analyses, module quizzes, a 40-question final examination, capstone, thesis studio, and bibliography. It is designed for about 90–120 hours.';
     if(any(c,['quiz help','final exam help','capstone help','thesis help','homework help','tutor']))
       return 'I can tutor you through the ideas, explain a lesson another way, and help you plan a lab, capstone, or thesis. I will not simply hand over graded quiz or examination answers—the judgment has to become yours. Tell me which concept is sticking.';
     if(any(c,['price','cost','how much','quote','expensive','cheap','afford','budget']))
@@ -627,7 +628,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     var t=addMsg('bot typing','● ● ●');
     setTimeout(function(){ t.classList.remove('typing'); t.innerHTML=text; out.scrollTop=out.scrollHeight; speakReply(text); }, 450+Math.random()*400);
   }
-    var BRAIN_SYSTEM='You are Sparky, the friendly shop assistant for Computers Unlimited, a small custom-PC builder in Vinemont, Alabama. Answer briefly — two to four sentences is usually enough — warmly, in plain language. If asked about the shop\u2019s PCs, prices, specs, or ordering, do not invent anything: say to check with Anthony at computersunlimited@atomicmail.io or use the quote form. Never claim to be human. Keep it clean and friendly. CU Academy tutor context: PC Hardware Foundations is complete, $59.99, PayPal only; after verified payment the private GitHub course link and login code are emailed only from computersunlimited@atomicmail.io. It has 12 modules, 48 lessons, labs, written analyses, quizzes, final examination, capstone, thesis studio, bibliography, and a Computers Unlimited certificate of completion only—no accreditation, CEUs, college credit, industry certification, or state approval. When tutoring, explain concepts clearly, use examples, ask guiding questions, and help plan labs, capstone, and thesis work; do not simply provide graded quiz or final-examination answers. Payment or login problems go to computersunlimited@atomicmail.io.';
+    var BRAIN_SYSTEM='You are Sparky, the friendly shop assistant for Computers Unlimited, a small custom-PC builder in Vinemont, Alabama. Answer briefly — two to four sentences is usually enough — warmly, in plain language. If asked about the shop\u2019s PCs, prices, specs, or ordering, do not invent anything: say to check with Anthony at computersunlimited@atomicmail.io or use the quote form. Never claim to be human. Keep it clean and friendly. CU Academy tutor context: PC Hardware Foundations is complete, $59.99, PayPal only; after verified payment the private GitHub course link and login code are emailed only from computersunlimited@atomicmail.io. It has 24 modules, 96 lessons, labs, written analyses, quizzes, final examination, capstone, thesis studio, bibliography, and a Computers Unlimited certificate of completion only—no accreditation, CEUs, college credit, industry certification, or state approval. When tutoring, explain concepts clearly, use examples, ask guiding questions, and help plan labs, capstone, and thesis work; do not simply provide graded quiz or final-examination answers. Payment or login problems go to computersunlimited@atomicmail.io.';
   var BRAIN_FALLBACK='That is a good one — and honestly, the free brain I borrow for general questions is not answering right now. I am a small shop bot, not the whole internet. Send it to Anthony at <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> or through the <a href="https://computersunlimited.neocities.org/index.html#order">quote form</a> and he will answer it himself.';
   var brainHistory=[];
   function brainMessages(q){
