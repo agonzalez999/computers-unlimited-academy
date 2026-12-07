@@ -22,6 +22,19 @@ Student course pages for Computers Unlimited Academy. Lesson, examination, and c
 18. Computer Networks — $49.99
 19. Theory of Computation — $44.99
 20. Software Engineering — $44.99
+21. Python Programming — $44.99
+22. C++ Programming — $49.99
+23. Java Programming — $49.99
+24. Visual Basic Programming — $39.99
+25. Swift and iOS App Development — $49.99
+26. Android App Development — $49.99
+27. Web Development — $44.99
+28. Office Applications and Productivity — $34.99
+29. Cloud Computing — $49.99
+30. Virtualization and Enterprise Infrastructure — $49.99
+31. Server Administration — $49.99
+32. Enterprise Networking with Cisco Technologies — $49.99
+33. Data Analytics — $49.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 

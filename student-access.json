@@ -269,6 +269,175 @@
           "wrappedKey": "XYVO2R/kX3m4kWZiGODsuKu9yA9cJebxzWlU6wQwoh7skUjYuVIBhwx0e6x561vs"
         }
       ]
+    },
+    "python-programming": {
+      "students": [
+        {
+          "id": "GAQGFT",
+          "course": "python-programming",
+          "expires": "2036-12-04T15:21:04.713Z",
+          "iterations": 600000,
+          "salt": "GZL5ieIILnRCuQDwVTDP+A==",
+          "iv": "kfFlzLdJGNv51P02",
+          "wrappedKey": "qp0lR4geG1q5i51oFfcI9G2s5xP0uWUIx3pOJJeucsETLYK/i3o9lPUDtanfjlUw"
+        }
+      ]
+    },
+    "cpp-programming": {
+      "students": [
+        {
+          "id": "S58NDJ",
+          "course": "cpp-programming",
+          "expires": "2036-12-04T15:21:04.995Z",
+          "iterations": 600000,
+          "salt": "tumHr06nnK16bBEWNP+08A==",
+          "iv": "iGjHVshBGpdumCkZ",
+          "wrappedKey": "bZ6oQkc1YYATazQS2SfHnYEi6MLmEZEWntr9nuRJqThMxPvKK97hXJ86UPpqaIJC"
+        }
+      ]
+    },
+    "java-programming": {
+      "students": [
+        {
+          "id": "JH6CJ5",
+          "course": "java-programming",
+          "expires": "2036-12-04T15:21:05.295Z",
+          "iterations": 600000,
+          "salt": "i/2gh+rY4TqNl626yulqhg==",
+          "iv": "wSiP29aGA/QSF1TA",
+          "wrappedKey": "wqmANl4/6bYYXJaH+/X3BfbquomZr2c7tPhtp4sTLpETWKRLjjBxKaSatwzyCRDm"
+        }
+      ]
+    },
+    "visual-basic-programming": {
+      "students": [
+        {
+          "id": "MC3JRK",
+          "course": "visual-basic-programming",
+          "expires": "2036-12-04T15:21:05.549Z",
+          "iterations": 600000,
+          "salt": "VFryoNavOpovIEgPv4lkHw==",
+          "iv": "HS7ffKY3y0Sxc3Vl",
+          "wrappedKey": "uMsBrnfBlVhlpYfR6Bd7GWkf5B1OkSLV+KB1fRs0uMlPk7N+ZcnZq4aOS4oMrfwx"
+        }
+      ]
+    },
+    "swift-ios-app-development": {
+      "students": [
+        {
+          "id": "KCXXNX",
+          "course": "swift-ios-app-development",
+          "expires": "2036-12-04T15:21:05.823Z",
+          "iterations": 600000,
+          "salt": "spxxUuriqgH5Azt/BmJBPA==",
+          "iv": "zLMsWDUKIe7Kjey9",
+          "wrappedKey": "/TYlutDbmfYyh5vZKRfBODaLHeqh3gW0CrEABVw0eBJ5+4lekypRuaMIy/ePAneC"
+        }
+      ]
+    },
+    "android-app-development": {
+      "students": [
+        {
+          "id": "C2Q2HT",
+          "course": "android-app-development",
+          "expires": "2036-12-04T15:21:06.100Z",
+          "iterations": 600000,
+          "salt": "IfUlSNG7FhyLC2PwGSBCMw==",
+          "iv": "GqJWXlH25ykwie4j",
+          "wrappedKey": "fusaMlQVEiQLMp+83p86euBOLQutR0ch2gmvvTq7+6g6MfbLJFxiLq0obluvgVBE"
+        }
+      ]
+    },
+    "web-development": {
+      "students": [
+        {
+          "id": "ZS5QX3",
+          "course": "web-development",
+          "expires": "2036-12-04T15:21:06.354Z",
+          "iterations": 600000,
+          "salt": "QFJiz+LKbUZi8Sl7zaXMXQ==",
+          "iv": "STHXRLauvt7g4Ypu",
+          "wrappedKey": "pBBV1fCIXjJbODoo/p3ZYtaEy927OIRM7RZvHWXjG25kao+KW+3nZ2vDne0qGPuz"
+        }
+      ]
+    },
+    "office-applications-productivity": {
+      "students": [
+        {
+          "id": "H63GLT",
+          "course": "office-applications-productivity",
+          "expires": "2036-12-04T15:21:06.596Z",
+          "iterations": 600000,
+          "salt": "Z1+K0IvePfKFyWOlFWy92g==",
+          "iv": "rx0CKkIu3R+oDsb6",
+          "wrappedKey": "6EU7PLgXiCUyBUDN2lM5dtw+gY6xieyHaz6gqIHFA4u5SCsycfYlExlsSkIrKtIi"
+        }
+      ]
+    },
+    "cloud-computing": {
+      "students": [
+        {
+          "id": "EKTK2D",
+          "course": "cloud-computing",
+          "expires": "2036-12-04T15:21:06.848Z",
+          "iterations": 600000,
+          "salt": "w26qfXSWsP5yQmd8MiTQoA==",
+          "iv": "XOUSMdfKUtAstfaW",
+          "wrappedKey": "1oqFwDFk1x0uGBzmcEMNqwxAtvt1gcC75wcODEuYRbTsFgFCwGDL92gB1Xan8XSU"
+        }
+      ]
+    },
+    "virtualization-enterprise-infrastructure": {
+      "students": [
+        {
+          "id": "TTGF42",
+          "course": "virtualization-enterprise-infrastructure",
+          "expires": "2036-12-04T15:21:07.091Z",
+          "iterations": 600000,
+          "salt": "LI43JqURRKZe+hirAxqBDg==",
+          "iv": "/LsOzcToH6y9DXXw",
+          "wrappedKey": "xcRWY7vyaSyxwh66fkFw1ht799Hrp5WlHFFNd2TKNkzX+Bu1NPPpGtjTzo/3cjDz"
+        }
+      ]
+    },
+    "server-administration": {
+      "students": [
+        {
+          "id": "X6ABJL",
+          "course": "server-administration",
+          "expires": "2036-12-04T15:21:07.333Z",
+          "iterations": 600000,
+          "salt": "TMAqCzcYynMkYFXtVeLaUg==",
+          "iv": "O1FdR2nLWCXcT/lM",
+          "wrappedKey": "3O9e+YloCGbwm7C0fosF+b+ABaW+d0NOW/GV+EiSHxVZaYUecjJwZAov0TePX1lB"
+        }
+      ]
+    },
+    "enterprise-networking-cisco-technologies": {
+      "students": [
+        {
+          "id": "XMJCHV",
+          "course": "enterprise-networking-cisco-technologies",
+          "expires": "2036-12-04T15:21:07.568Z",
+          "iterations": 600000,
+          "salt": "B+4ptStzPprkAIw4c3iGAw==",
+          "iv": "Kfsz0uqdC/MfudgQ",
+          "wrappedKey": "5Uy16WgX2b8OpE1yXVyFLoPZni5RnLS58JsSw60BS/7bnCxYDep2oFcgcpKbxIvT"
+        }
+      ]
+    },
+    "data-analytics": {
+      "students": [
+        {
+          "id": "A6783F",
+          "course": "data-analytics",
+          "expires": "2036-12-04T15:21:07.844Z",
+          "iterations": 600000,
+          "salt": "ufnFlupYrU58XzwcF33Z4A==",
+          "iv": "U0rhwIOtlgAQHQhH",
+          "wrappedKey": "6O1JRA9hMpYx/jF9OkfUTmmhitmqjGUi7V4sVQLDtRTKtd6xIC0P6svfxbR9XMCM"
+        }
+      ]
     }
   }
 }
