@@ -362,10 +362,17 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  var payloadName="payload-pc-hardware-foundations-module-1.json";
  function b64(s){var bin=atob(s),out=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out;}
  async function decrypt(code){
-  var res=await fetch(payloadName,{cache:'no-store'}); if(!res.ok)throw new Error('fetch');
-  var p=await res.json();
+  var parts=code.split('-'); if(parts.length<3||parts[0]!=='CU')throw new Error('format');
+  var id=parts[1];
+  var both=await Promise.all([fetch('student-access.json',{cache:'no-store'}),fetch(payloadName,{cache:'no-store'})]);
+  if(!both[0].ok||!both[1].ok)throw new Error('fetch');
+  var manifest=await both[0].json(), p=await both[1].json();
+  var entry=(manifest.students||[]).find(function(x){return x.id===id;});
+  if(!entry||Date.parse(entry.expires)<=Date.now())throw new Error('expired');
   var base=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);
-  var key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(p.salt),iterations:p.iterations,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  var wrapKey=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(entry.salt),iterations:entry.iterations,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+  var master=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(entry.iv)},wrapKey,b64(entry.wrappedKey));
+  var key=await crypto.subtle.importKey('raw',master,{name:'AES-GCM'},false,['decrypt']);
   var plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(p.iv)},key,b64(p.data));
   return new TextDecoder().decode(plain);
  }
@@ -577,7 +584,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
       return 'Applicable state and local sales tax is calculated on your delivery location and included in your final quote — no surprise at the end.';
 
     if(any(c,['enroll','enrollment','course login','login code','course access','after payment','pay for the course','course payment']))
-      return 'CU Academy enrollment is PayPal only. PC Hardware Foundations is $59.99 through PayPal.me; include the course name, your full name, and the email for your login in the payment note. After payment is verified, Computers Unlimited emails your private course link and login code only from computersunlimited@atomicmail.io.';
+      return 'CU Academy enrollment is PayPal only. PC Hardware Foundations is $59.99 through PayPal.me; include the course name, your full name, and the email for your login in the payment note. After payment is verified, Computers Unlimited emails your private GitHub course link and login code only from computersunlimited@atomicmail.io.';
     if(any(c,['accredited','accreditation','college credit','ceu','certificate']))
       return 'PC Hardware Foundations awards a Computers Unlimited certificate of completion. It is not accreditation, CEUs, college credit, industry certification, or state approval.';
     if(any(c,['cu academy','pc hardware foundations','course curriculum','what will i learn','course modules','how long is the course']))
@@ -629,7 +636,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     var t=addMsg('bot typing','● ● ●');
     setTimeout(function(){ t.classList.remove('typing'); t.innerHTML=text; out.scrollTop=out.scrollHeight; speakReply(text); }, 450+Math.random()*400);
   }
-    var BRAIN_SYSTEM='You are Sparky, the friendly shop assistant for Computers Unlimited, a small custom-PC builder in Vinemont, Alabama. Answer briefly — two to four sentences is usually enough — warmly, in plain language. If asked about the shop\u2019s PCs, prices, specs, or ordering, do not invent anything: say to check with Anthony at computersunlimited@atomicmail.io or use the quote form. Never claim to be human. Keep it clean and friendly. CU Academy tutor context: PC Hardware Foundations is complete, $59.99, PayPal only; after verified payment the private link and login code are emailed only from computersunlimited@atomicmail.io. It has 12 modules, 48 lessons, labs, written analyses, quizzes, final examination, capstone, thesis studio, bibliography, and a Computers Unlimited certificate of completion only—no accreditation, CEUs, college credit, industry certification, or state approval. When tutoring, explain concepts clearly, use examples, ask guiding questions, and help plan labs, capstone, and thesis work; do not simply provide graded quiz or final-examination answers. Payment or login problems go to computersunlimited@atomicmail.io.';
+    var BRAIN_SYSTEM='You are Sparky, the friendly shop assistant for Computers Unlimited, a small custom-PC builder in Vinemont, Alabama. Answer briefly — two to four sentences is usually enough — warmly, in plain language. If asked about the shop\u2019s PCs, prices, specs, or ordering, do not invent anything: say to check with Anthony at computersunlimited@atomicmail.io or use the quote form. Never claim to be human. Keep it clean and friendly. CU Academy tutor context: PC Hardware Foundations is complete, $59.99, PayPal only; after verified payment the private GitHub course link and login code are emailed only from computersunlimited@atomicmail.io. It has 12 modules, 48 lessons, labs, written analyses, quizzes, final examination, capstone, thesis studio, bibliography, and a Computers Unlimited certificate of completion only—no accreditation, CEUs, college credit, industry certification, or state approval. When tutoring, explain concepts clearly, use examples, ask guiding questions, and help plan labs, capstone, and thesis work; do not simply provide graded quiz or final-examination answers. Payment or login problems go to computersunlimited@atomicmail.io.';
   var BRAIN_FALLBACK='That is a good one — and honestly, the free brain I borrow for general questions is not answering right now. I am a small shop bot, not the whole internet. Send it to Anthony at <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> or through the <a href="https://computersunlimited.neocities.org/index.html#order">quote form</a> and he will answer it himself.';
   var brainHistory=[];
   function brainMessages(q){
