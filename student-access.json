@@ -1,5 +1,5 @@
 {
-  "v": 1,
+  "v": 2,
   "students": [
     {
       "id": "CJJH23",
@@ -9,5 +9,162 @@
       "iv": "h3E8LCOkbB4HPGaN",
       "wrappedKey": "l04FhTPwb5Epvzi2gSQ9gdLJO5EVk/hBs1nllQUViW6W3u7pg9IsDuw6YbaSNd9R"
     }
-  ]
+  ],
+  "courses": {
+    "pc-hardware-foundations": {
+      "students": [
+        {
+          "id": "CJJH23",
+          "expires": "2036-12-04T03:00:05.895Z",
+          "iterations": 600000,
+          "salt": "QdhMu6ar84aLgLKeYJFLaw==",
+          "iv": "h3E8LCOkbB4HPGaN",
+          "wrappedKey": "l04FhTPwb5Epvzi2gSQ9gdLJO5EVk/hBs1nllQUViW6W3u7pg9IsDuw6YbaSNd9R"
+        }
+      ]
+    },
+    "build-your-first-pc": {
+      "students": [
+        {
+          "id": "C9RVA6",
+          "course": "build-your-first-pc",
+          "expires": "2036-12-04T03:25:18.435Z",
+          "iterations": 600000,
+          "salt": "xZ05PDPE7eU26gSzimWarw==",
+          "iv": "C383oPi29mSd3mJ+",
+          "wrappedKey": "WBfUCfH50Zeur+GrZZn2IeJgEAgR9+DS/SJDVGNdaESrH6Am0+RKUG2APcxXI9Q/"
+        }
+      ]
+    },
+    "computer-architecture": {
+      "students": [
+        {
+          "id": "69GWTZ",
+          "course": "computer-architecture",
+          "expires": "2036-12-04T03:25:18.684Z",
+          "iterations": 600000,
+          "salt": "5UyUPL4Jhh06ad3n0h7m7w==",
+          "iv": "0aldwSRSY7/Zk5Dx",
+          "wrappedKey": "3KNP76Mh+gZzf/Tg9Isx6pcteFZdaR1geTo0a03pqRQZmNp9gAkH7b43JjPvRHYa"
+        }
+      ]
+    },
+    "pc-diagnostics-repair-burn-in": {
+      "students": [
+        {
+          "id": "G3T2ZV",
+          "course": "pc-diagnostics-repair-burn-in",
+          "expires": "2036-12-04T03:25:18.924Z",
+          "iterations": 600000,
+          "salt": "BiTJv2LwxmQdAt47MWNnhQ==",
+          "iv": "Rj996CrHUdnS4Q/0",
+          "wrappedKey": "Djn2jikCBjErMp9eoDtOhDLkiHI81pQdDiXDB4Vw0xWkOLaL0z7iZPx6fYZOojjn"
+        }
+      ]
+    },
+    "windows-11-administration": {
+      "students": [
+        {
+          "id": "5YP99V",
+          "course": "windows-11-administration",
+          "expires": "2036-12-04T03:25:19.167Z",
+          "iterations": 600000,
+          "salt": "4GICoDlVOGBq89osjRm3Ig==",
+          "iv": "426QJuaHPkVZuuqq",
+          "wrappedKey": "F2W0XLdH+jTKO6P5pQK82flf1waqFusvUtoEQYpokscjDNrQlmeOq3YFA4st1T7j"
+        }
+      ]
+    },
+    "local-ai-private-computing": {
+      "students": [
+        {
+          "id": "S4GAWJ",
+          "course": "local-ai-private-computing",
+          "expires": "2036-12-04T03:25:19.412Z",
+          "iterations": 600000,
+          "salt": "6ypo8fBg7nYpDXlptNR8FQ==",
+          "iv": "NyIYuyqYJM/zn97B",
+          "wrappedKey": "/FBZPQ9k3MALg55Ny8C8kFaAvBni5r2k8fVotoyLi+YliRDmc1zMKDe0j8WjbWKp"
+        }
+      ]
+    },
+    "artificial-intelligence-foundations": {
+      "students": [
+        {
+          "id": "7ETQVD",
+          "course": "artificial-intelligence-foundations",
+          "expires": "2036-12-04T03:25:19.657Z",
+          "iterations": 600000,
+          "salt": "Qu3+AaQ8V9kNC/t5v97qXA==",
+          "iv": "TTfCXHM8ICDX5Tb2",
+          "wrappedKey": "V3KDG7WL9aYNMjmXgsUSeZ4MXWKngzIy6Mih1WMGFo2hSWHJiCzl6ffUG2Y5S9Rl"
+        }
+      ]
+    },
+    "home-small-office-networking": {
+      "students": [
+        {
+          "id": "6L5NTQ",
+          "course": "home-small-office-networking",
+          "expires": "2036-12-04T03:25:19.893Z",
+          "iterations": 600000,
+          "salt": "YG5IK2IKkXBxcZOwr/xBug==",
+          "iv": "d6DSb2VxU+XhkStC",
+          "wrappedKey": "UToVDMItSEw8Tb7W6J3bnKxXxtwtawOpaZobo7LoNw1/4Z8bh1vNzOSAAcOl77Z6"
+        }
+      ]
+    },
+    "cybersecurity-privacy-everyday-computing": {
+      "students": [
+        {
+          "id": "2D9CN6",
+          "course": "cybersecurity-privacy-everyday-computing",
+          "expires": "2036-12-04T03:25:20.147Z",
+          "iterations": 600000,
+          "salt": "pChQ5yPDPZcpA1hMStBRCw==",
+          "iv": "7stHS4rtZuKDor4V",
+          "wrappedKey": "p3vxTIPmAKsuem52mD/sKNX9qgMZrRO1odnT1EcJwFPfalOtt8GPFBjuveIPaiIZ"
+        }
+      ]
+    },
+    "linux-foundations-pc-owners": {
+      "students": [
+        {
+          "id": "BH8PCA",
+          "course": "linux-foundations-pc-owners",
+          "expires": "2036-12-04T03:25:20.399Z",
+          "iterations": 600000,
+          "salt": "Y3fDSbdEWtfU3KZhAhuhcw==",
+          "iv": "h0nEqTRKhH6PGVOz",
+          "wrappedKey": "IOq6O+IBhtrsjmruMSE2pBQiPy1vH+EWVA88S0xyFTcki95hnk91JAXwhD05iRhG"
+        }
+      ]
+    },
+    "performance-cooling-reliability-engineering": {
+      "students": [
+        {
+          "id": "HE9R76",
+          "course": "performance-cooling-reliability-engineering",
+          "expires": "2036-12-04T03:25:20.663Z",
+          "iterations": 600000,
+          "salt": "BR8KT5wegos4lbBCDPAHXg==",
+          "iv": "gh7knpo+e2MQ9yOy",
+          "wrappedKey": "W7Uu7sptk0m8vBDNUxUlsJI/5HZpLYDs99IFAzusFI8uLJ9umAmN1Hxoaw3J/ZKU"
+        }
+      ]
+    },
+    "history-philosophy-computing": {
+      "students": [
+        {
+          "id": "TQMBF4",
+          "course": "history-philosophy-computing",
+          "expires": "2036-12-04T03:25:20.903Z",
+          "iterations": 600000,
+          "salt": "5sTZRdUGVXWzGIGjAQQ7/g==",
+          "iv": "QOwSjetgaNI+JsTL",
+          "wrappedKey": "zQ/5jCJpHrdROVe0fyVo0C9dSuskWb3cyPQgWlPFe7+cwYm9vMhTyYTfoxuj7IYz"
+        }
+      ]
+    }
+  }
 }
