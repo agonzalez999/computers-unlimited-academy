@@ -602,4 +602,96 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   dr.addEventListener('click',function(){inp.focus();});
 })();
 </script>
+
+
+<style id="cu-academy-listen-style">
+.cu-listen{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:14px 16px;margin:22px 0}
+.cu-listen button{background:#16222e;color:#E2ECF3;border:1px solid var(--volt-dim,#5a6b00);border-radius:10px;padding:10px 16px;font-size:16px;cursor:pointer}
+.cu-listen button:hover,.cu-listen button:focus-visible{background:var(--volt,#c6ff00);color:#0b1118}
+.cu-listen select{background:#16222e;color:#E2ECF3;border:1px solid var(--volt-dim,#5a6b00);border-radius:10px;padding:10px;font-size:16px}
+.cu-listen .cu-listen-status{font-size:15px;color:#B9CBD8}
+.cu-listen .cu-listen-now{outline:2px solid var(--volt,#c6ff00);outline-offset:3px}
+</style>
+<script id="cu-academy-listen">
+(function(){
+ if(!('speechSynthesis' in window))return;
+ var box=document.querySelector('.locked-content'); if(!box)return;
+ var bar=null,chunks=[],idx=0,playing=false,paused=false,rate=1,els=[],suppress=false;
+ function clean(t){return t.replace(/\s+/g,' ').trim();}
+ function collect(){
+  chunks=[];els=[];
+  var nodes=box.querySelectorAll('h1,h2,h3,h4,p,li,td,th,figcaption,blockquote');
+  var skip=false;
+  nodes.forEach(function(el){
+   var t=clean(el.textContent||''); if(!t)return;
+   if(/^H[1-4]$/.test(el.tagName)){
+     skip=/quiz|final examination|correct answer|answer key/i.test(t);
+     if(skip)return;
+   }
+   if(skip)return;
+   if(/^(correct answer|answer):/i.test(t))return;
+   if(el.closest('.cu-listen'))return;
+   // split long blocks into sentence-sized chunks for reliable speech
+   var parts=t.match(/[^.!?]+[.!?]+|[^.!?]+$/g)||[t];
+   parts.forEach(function(p){p=clean(p);if(p){chunks.push(p);els.push(el);}});
+  });
+ }
+ function status(s){var n=bar&&bar.querySelector('.cu-listen-status');if(n)n.textContent=s;}
+ function voice(){
+  var vs=speechSynthesis.getVoices()||[];
+  return vs.find(function(v){return /en[-_]US/i.test(v.lang)&&/google/i.test(v.name);})
+      || vs.find(function(v){return /^en/i.test(v.lang);}) || null;
+ }
+ function speakNext(){
+  if(!playing)return;
+  if(idx>=chunks.length){stop();status('Finished listening.');return;}
+  els.forEach(function(e){e.classList.remove('cu-listen-now');});
+  if(els[idx])els[idx].classList.add('cu-listen-now');
+  var u=new SpeechSynthesisUtterance(chunks[idx]);
+  var v=voice(); if(v)u.voice=v;
+  u.rate=rate;
+  u.onend=function(){if(suppress){suppress=false;return;}idx++;speakNext();};
+  u.onerror=function(){if(suppress){suppress=false;return;}idx++;speakNext();};
+  status('Listening… part '+(idx+1)+' of '+chunks.length);
+  speechSynthesis.speak(u);
+ }
+ function stop(){
+  playing=false;paused=false;idx=0;
+  speechSynthesis.cancel();
+  els.forEach(function(e){e.classList.remove('cu-listen-now');});
+  var b=bar&&bar.querySelector('[data-act=toggle]'); if(b)b.textContent='▶ Listen';
+ }
+ function toggle(){
+  var b=bar.querySelector('[data-act=toggle]');
+  if(playing&&!paused){speechSynthesis.pause();paused=true;b.textContent='▶ Resume';status('Paused.');return;}
+  if(playing&&paused){speechSynthesis.resume();paused=false;b.textContent='⏸ Pause';return;}
+  collect();
+  if(!chunks.length){status('Unlock the lesson first, then listen.');return;}
+  playing=true;paused=false;idx=0;
+  suppress=true;speechSynthesis.cancel();suppress=false;
+  b.textContent='⏸ Pause';
+  speakNext();
+ }
+ function build(){
+  if(bar||!document.body.classList.contains('unlocked'))return;
+  if(clean(box.textContent||'').length<200)return;
+  bar=document.createElement('div');bar.className='cu-listen';
+  bar.innerHTML='<button type="button" data-act="toggle">▶ Listen</button>'
+   +'<button type="button" data-act="stop">⏹ Stop</button>'
+   +'<label>Speed <select data-act="rate"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>'
+   +'<span class="cu-listen-status">Hear this page read aloud.</span>';
+  box.parentNode.insertBefore(bar,box);
+  bar.querySelector('[data-act=toggle]').addEventListener('click',toggle);
+  bar.querySelector('[data-act=stop]').addEventListener('click',function(){stop();status('Stopped.');});
+  bar.querySelector('[data-act=rate]').addEventListener('change',function(e){
+    rate=parseFloat(e.target.value)||1;
+    if(playing&&!paused){suppress=true;speechSynthesis.cancel();speakNext();}
+  });
+ }
+ new MutationObserver(build).observe(document.body,{attributes:true,attributeFilter:['class']});
+ new MutationObserver(build).observe(box,{childList:true});
+ build();
+ window.addEventListener('beforeunload',function(){speechSynthesis.cancel();});
+})();
+</script>
 </body></html>
