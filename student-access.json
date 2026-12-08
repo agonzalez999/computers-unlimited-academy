@@ -438,6 +438,188 @@
           "wrappedKey": "6O1JRA9hMpYx/jF9OkfUTmmhitmqjGUi7V4sVQLDtRTKtd6xIC0P6svfxbR9XMCM"
         }
       ]
+    },
+    "electronics-circuit-fundamentals": {
+      "students": [
+        {
+          "id": "JKQNFN",
+          "course": "electronics-circuit-fundamentals",
+          "expires": "2036-12-05T19:57:21.417Z",
+          "iterations": 600000,
+          "salt": "d5UY5APlnkZwudmq9nmsOg==",
+          "iv": "BRvIjnO9BHt7/LQJ",
+          "wrappedKey": "p7DGi/uWiJvmOd2IT+b5tBsVqSkSgNpz5SvCkvmo9RlBfykNw9GgdOZATAlsj4qs"
+        }
+      ]
+    },
+    "embedded-systems-iot": {
+      "students": [
+        {
+          "id": "YKW7QH",
+          "course": "embedded-systems-iot",
+          "expires": "2036-12-05T19:57:21.685Z",
+          "iterations": 600000,
+          "salt": "W/JZJOC7v/kxb5zlMmSAHQ==",
+          "iv": "NQxrCQU5ryIU69FG",
+          "wrappedKey": "jHtu4JcWsQRNCCM72xP7HCICB8MhUd65gKFWeYDOXRTpM23bk2cXji6FcSlIxQrY"
+        }
+      ]
+    },
+    "game-development": {
+      "students": [
+        {
+          "id": "KKG5BT",
+          "course": "game-development",
+          "expires": "2036-12-05T19:57:21.926Z",
+          "iterations": 600000,
+          "salt": "gDUse863jblRxXA9fmAUkQ==",
+          "iv": "zYlvLRRnGAU7VOcz",
+          "wrappedKey": "PIQjF/GTgfLXiC4+QsdKIpBPQ8MDAn8n0umXLO3PYNA5OravQAgzdLZ0++R8p95w"
+        }
+      ]
+    },
+    "digital-forensics-incident-response": {
+      "students": [
+        {
+          "id": "2R2W76",
+          "course": "digital-forensics-incident-response",
+          "expires": "2036-12-05T19:57:22.179Z",
+          "iterations": 600000,
+          "salt": "8VwCnCIz2VYDbCqlETJnOg==",
+          "iv": "UYsYqVyn4C1meGXU",
+          "wrappedKey": "pCWNoxX7SJu3oEkmz3oIB5rv/sI65x3qR54Yxgmt6Ul9oF+etptp9TPXAyxrNYr0"
+        }
+      ]
+    },
+    "applied-generative-ai-agents": {
+      "students": [
+        {
+          "id": "VVDRYJ",
+          "course": "applied-generative-ai-agents",
+          "expires": "2036-12-05T19:57:22.503Z",
+          "iterations": 600000,
+          "salt": "4yQNVIEkMpitqN3zSKvwag==",
+          "iv": "nqoOF9s4D9qWjO9V",
+          "wrappedKey": "ZdHLjMdwj4QD0rOfKrgCT4JcQ681q9AUBTJsAgk+tDHgRpFNUembkOoxRo5ea4Pp"
+        }
+      ]
+    },
+    "machine-learning": {
+      "students": [
+        {
+          "id": "D9W5BC",
+          "course": "machine-learning",
+          "expires": "2036-12-05T19:57:22.747Z",
+          "iterations": 600000,
+          "salt": "l775E39zeRFvs6Mfi/4MeA==",
+          "iv": "q2SjjSx0raRI+hq7",
+          "wrappedKey": "VEMC8pk6gRHyfvoK2DXZ7ZNy95ahRSDmFCMo5zmbQDHP9i/uwMgSJfyqH0RvBZJ9"
+        }
+      ]
+    },
+    "ethical-hacking-penetration-testing": {
+      "students": [
+        {
+          "id": "W8VC3L",
+          "course": "ethical-hacking-penetration-testing",
+          "expires": "2036-12-05T19:57:22.995Z",
+          "iterations": 600000,
+          "salt": "aRa7DqCJK5MK5Tge1gjQGA==",
+          "iv": "SweX+q3NToJ7m3J/",
+          "wrappedKey": "Sz1KWwGB697GPT40//13YewqhaltstF0cmTcO7pBLObKKmNx9zg6zreSa6LHyyUJ"
+        }
+      ]
+    },
+    "devops-automation": {
+      "students": [
+        {
+          "id": "LA4GAK",
+          "course": "devops-automation",
+          "expires": "2036-12-05T19:57:23.258Z",
+          "iterations": 600000,
+          "salt": "ecglp5LjexDCkd27ISTHCQ==",
+          "iv": "EABNI1q2g0zB0y0+",
+          "wrappedKey": "dzNr1tezzwNTIkaxF+yrrofLitT5P2b9xa4xHJGnJTVBuAqiRHR366XhJnHEK+UP"
+        }
+      ]
+    },
+    "data-engineering-business-intelligence": {
+      "students": [
+        {
+          "id": "74FVRP",
+          "course": "data-engineering-business-intelligence",
+          "expires": "2036-12-05T19:57:23.495Z",
+          "iterations": 600000,
+          "salt": "Eb8V1HdvaUS8NOAgAnjUbg==",
+          "iv": "uTvxxvcFYHAPUdDh",
+          "wrappedKey": "zY5p0qmdTbqysqgkKCreE40ZQOkt0lwu+jng3HFldx9oA1mAn7Ro7XPMkATffjXS"
+        }
+      ]
+    },
+    "quantum-computing": {
+      "students": [
+        {
+          "id": "Q7T7XS",
+          "course": "quantum-computing",
+          "expires": "2036-12-05T19:57:23.733Z",
+          "iterations": 600000,
+          "salt": "eyHkYd9J5csr18vOoCGuig==",
+          "iv": "ZIbtdteC8Ji1RI0s",
+          "wrappedKey": "+F6ovVeMrE5w8ubLq6UyhjW4Qh8AM6mvdTFnWdsOlCXDk9ClmkhXHaOgCSR8h1L9"
+        }
+      ]
+    },
+    "linear-algebra-computing": {
+      "students": [
+        {
+          "id": "7FS4EN",
+          "course": "linear-algebra-computing",
+          "expires": "2036-12-05T19:57:23.979Z",
+          "iterations": 600000,
+          "salt": "mxErkS2k/zBhb3tOuSiCpg==",
+          "iv": "P0UrYDMZUKPcjOZy",
+          "wrappedKey": "CMadV/8zhoNtAdWumsqm4MdDVQfYk00A4KQFBK1XbnUqoYGt8B/XIw7UU7U93HWm"
+        }
+      ]
+    },
+    "probability-statistics-computing": {
+      "students": [
+        {
+          "id": "AC2ZZG",
+          "course": "probability-statistics-computing",
+          "expires": "2036-12-05T19:57:24.236Z",
+          "iterations": 600000,
+          "salt": "yon4+q0v3H2JP9TgvONk+g==",
+          "iv": "lc2ixwLF3bPAtAhX",
+          "wrappedKey": "7PLtDIv/dm2093FFg0SuWGrDX9ItS3iJxLiqHTM2WmHuF6y0dxZAlsj9gdL6OP0d"
+        }
+      ]
+    },
+    "information-theory": {
+      "students": [
+        {
+          "id": "MWA9GX",
+          "course": "information-theory",
+          "expires": "2036-12-05T19:57:24.482Z",
+          "iterations": 600000,
+          "salt": "Sut2aoopFlqerse2PT/vOQ==",
+          "iv": "r/v4RQ177LE+pprL",
+          "wrappedKey": "WpL87zRw+LmpFnnr+UK5iqdYZqkAmTuyo8elILtCNr3EaADQk/hArtkRLTYQyCaw"
+        }
+      ]
+    },
+    "cryptography-number-theory": {
+      "students": [
+        {
+          "id": "VPFQQL",
+          "course": "cryptography-number-theory",
+          "expires": "2036-12-05T19:57:24.784Z",
+          "iterations": 600000,
+          "salt": "35BvazdJpb4UBhyQhLVfnQ==",
+          "iv": "SrZ6ODpUcmJ+fB3g",
+          "wrappedKey": "LYw52xdzuIkOask5iFvOVqDVLBYt3I+NwJ9CjSiL4CoLx4lsAX5TdCpLmlIc1hSR"
+        }
+      ]
     }
   }
 }
