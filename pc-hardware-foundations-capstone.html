@@ -618,10 +618,14 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  function clean(t){return t.replace(/\s+/g,' ').trim();}
  function collect(){
   chunks=[];els=[];
-  var nodes=box.querySelectorAll('h1,h2,h3,h4,p,li,td,th,figcaption,blockquote');
-  var skip=false;
+  var nodes=box.querySelectorAll('h1,h2,h3,h4,p,li,td,th,blockquote');
+  var skip=false,started=false;
+  var hasStart=[].some.call(nodes,function(el){return /^H[1-4]$/.test(el.tagName)&&/module overview|learning outcomes|measurable outcomes/i.test(clean(el.textContent||''));});
   nodes.forEach(function(el){
    var t=clean(el.textContent||''); if(!t)return;
+   if(/^H[1-4]$/.test(el.tagName)&&/module overview|learning outcomes|measurable outcomes/i.test(t))started=true;
+   if(hasStart&&!started)return;
+   if(el.closest('.course-visual'))return;
    if(/^H[1-4]$/.test(el.tagName)){
      skip=/quiz|final examination|correct answer|answer key/i.test(t);
      if(skip)return;
