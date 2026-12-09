@@ -995,7 +995,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
 <script id="cu-academy-module-art">
 (function(){
- var IMGS=[{"src":"module-art/hl-pill-bottles.jpg","alt":"Medicine bottles on shelf — illustration for Terminologies IV: RxNorm and Medication Vocabularies","caption":"Medicine bottles on shelf in service — one piece of terminologies IV."},{"src":"module-art/hl-pharmacy-interior.jpg","alt":"Pharmacy interior shelves — illustration for Terminologies IV: RxNorm and Medication Vocabularies","caption":"Pharmacy interior shelves in service — one piece of terminologies IV."},{"src":"module-art/hl-pharmacy-robot.jpg","alt":"Pharmacy dispensing robot — illustration for Terminologies IV: RxNorm and Medication Vocabularies","caption":"Pharmacy dispensing robot — context for the decisions in “Terminologies IV: RxNorm and Medication Vocabularies.”"}],HOME="health-information-systems-electronic-health-records.html",done=false;
+ var IMGS=[{"file":"hl-pill-bottles.jpg","part":7,"alt":"Medicine bottles on shelf — illustration for Terminologies IV: RxNorm and Medication Vocabularies","caption":"Medicine bottles on shelf in service — one piece of terminologies IV."},{"file":"hl-pharmacy-interior.jpg","part":7,"alt":"Pharmacy interior shelves — illustration for Terminologies IV: RxNorm and Medication Vocabularies","caption":"Pharmacy interior shelves in service — one piece of terminologies IV."},{"file":"hl-pharmacy-robot.jpg","part":7,"alt":"Pharmacy dispensing robot — illustration for Terminologies IV: RxNorm and Medication Vocabularies","caption":"Pharmacy dispensing robot — context for the decisions in “Terminologies IV: RxNorm and Medication Vocabularies.”"}],HOME="health-information-systems-electronic-health-records.html",done=false;
  function fix(){
   document.querySelectorAll('a').forEach(function(a){
     if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
@@ -1003,12 +1003,26 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   if(done||!document.body.classList.contains('unlocked'))return;
   var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
   done=true;
-  grid.innerHTML=IMGS.map(function(im){
+  var nodes=IMGS.map(function(im){
     var d=document.createElement('div');
     var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
-    img.src=im.src;img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
-    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);return d.innerHTML;
-  }).join('');
+    img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);
+    return{html:d.innerHTML,file:im.file,part:im.part};
+  });
+  grid.innerHTML=nodes.map(function(n){return n.html;}).join('');
+  var els=grid.querySelectorAll('img');
+  var parts=[...new Set(nodes.map(function(n){return n.part;}))];
+  Promise.all(parts.map(function(p){
+    return fetch('module-art-data/part-'+p+'.json',{cache:'force-cache'})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .catch(function(){return {};});
+  })).then(function(maps){
+    var map=Object.assign.apply(null,[{}].concat(maps));
+    nodes.forEach(function(n,i){
+      if(map[n.file])els[i].src='data:image/'+(/\.png$/i.test(n.file)?'png':'jpeg')+';base64,'+map[n.file];
+    });
+  });
  }
  new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
  var box=document.querySelector('.locked-content');
