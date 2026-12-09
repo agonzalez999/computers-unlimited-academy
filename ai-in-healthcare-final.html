@@ -687,4 +687,111 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  window.addEventListener('beforeunload',function(){speechSynthesis.cancel();});
 })();
 </script>
+
+<style id="cu-academy-print-style">
+.cu-print-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:14px 16px;margin:0 0 22px}
+.cu-print-bar button{background:var(--volt,#c6ff00);color:#0b1118;border:none;border-radius:10px;padding:11px 20px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit}
+.cu-print-bar button:hover,.cu-print-bar button:focus-visible{background:var(--volt-hi,#d9ff4d)}
+.cu-print-bar .cu-print-note{font-size:15px;color:#B9CBD8}
+.certificate{position:relative}
+.certificate .cu-cert-logo{height:64px;width:auto;border-radius:10px;margin:0 auto 14px;display:block}
+.certificate .cu-cert-name-print{display:none;font-size:34px;font-weight:800;color:#fff;border-bottom:2px solid var(--volt,#c6ff00);padding:6px 18px;margin:16px auto;max-width:640px}
+.certificate .cu-cert-date{margin-top:22px;color:#dbe7ef}
+.certificate .cu-cert-date input{background:#10161c;color:#fff;border:1px solid #3A4148;border-radius:8px;padding:8px 10px;font:inherit;color-scheme:dark}
+.certificate .cu-cert-date-print{display:none;font-weight:700;color:#fff}
+.certificate .cu-cert-seal{width:92px;height:92px;margin:24px auto 6px;border:3px solid var(--volt,#c6ff00);border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;font-weight:800;letter-spacing:1px;color:var(--volt,#c6ff00);background:radial-gradient(circle at 50% 40%,rgba(198,255,0,.22),rgba(11,14,17,.9) 70%)}
+.certificate .cu-cert-fine{font-size:13.5px;color:#8B949E;max-width:760px;margin:16px auto 0}
+@media print{
+ @page{margin:13mm}
+ @page cu-cert{size:landscape;margin:10mm}
+ *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+ html,body{background:#0B0E11!important;color:#E6EDF3!important}
+ nav,footer,.console-fab,.console-drawer,.gate-box,.module-nav,.no-print,.cu-listen,.cu-print-bar,#cu-flow-bg,#cu-flow-shade,.complete-box,.quiz button{display:none!important}
+ .lesson{max-width:none!important;padding:0!important}
+ .locked-content{display:block!important}
+ .capstone-text{background:#000!important;border:1px solid #262B31!important;box-shadow:none!important}
+ .lesson p,.lesson li,.lesson td,.lesson th,.lesson blockquote{color:#E6EDF3!important}
+ .lesson h1{color:#fff!important}.lesson h2{color:#D9FF4D!important}.lesson h3{color:#fff!important}.lesson h4{color:#00E5FF!important}
+ .lesson a{color:#C6FF00!important;text-decoration:none!important}
+ .lesson h1,.lesson h2,.lesson h3,.lesson h4{break-after:avoid;page-break-after:avoid}
+ figure,.visual-grid figure,.quiz fieldset,blockquote,table,.certificate,.visual-flow{break-inside:avoid;page-break-inside:avoid}
+ img{max-width:100%!important}
+ .visual-grid img{filter:none!important}
+ .certificate{page:cu-cert;background:#14181D!important;border:3px solid #C6FF00!important}
+ .certificate input{display:none!important}
+ .certificate .cu-cert-name-print{display:block!important}
+ .certificate .cu-cert-date-print{display:inline!important}
+ body.cu-print-cert *{visibility:hidden!important}
+ body.cu-print-cert .certificate,body.cu-print-cert .certificate *{visibility:visible!important}
+ body.cu-print-cert .certificate{position:absolute!important;left:0;right:0;top:0;margin:0!important}
+}
+</style>
+<script id="cu-academy-print">
+(function(){
+ var box=document.querySelector('.locked-content'); if(!box)return;
+ var bar=null,certReady=false;
+ function clean(t){return (t||'').replace(/\s+/g,' ').trim();}
+ function today(){return new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});}
+ function syncCert(){
+  var cert=document.getElementById('certificate'); if(!cert)return;
+  var input=document.getElementById('studentName');
+  var namePrint=cert.querySelector('.cu-cert-name-print');
+  if(input&&namePrint)namePrint.textContent=clean(input.value)||'Student Name';
+  var dateInput=cert.querySelector('.cu-cert-date input');
+  var datePrint=cert.querySelector('.cu-cert-date-print');
+  if(datePrint){
+   var v=dateInput&&dateInput.value?new Date(dateInput.value+'T12:00:00'):new Date();
+   datePrint.textContent=v.toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+  }
+ }
+ function printCert(){syncCert();document.body.classList.add('cu-print-cert');window.print();}
+ window.addEventListener('afterprint',function(){document.body.classList.remove('cu-print-cert');});
+ function enhanceCert(){
+  var cert=document.getElementById('certificate'); if(!cert||certReady)return;
+  certReady=true;
+  var logo=document.createElement('img');logo.className='cu-cert-logo no-print-img';
+  logo.src='https://computersunlimited.neocities.org/build-photos/cu-logo.jpg';
+  logo.alt='';logo.onerror=function(){logo.remove();};
+  cert.insertBefore(logo,cert.firstChild);
+  var input=document.getElementById('studentName');
+  if(input){
+   var np=document.createElement('div');np.className='cu-cert-name-print';np.textContent='Student Name';
+   input.parentNode.insertBefore(np,input.nextSibling);
+   input.addEventListener('input',syncCert);
+  }
+  var status=document.getElementById('certificateStatus');
+  var date=document.createElement('p');date.className='cu-cert-date';
+  date.innerHTML='Date of completion: <input type="date" aria-label="Date of completion"> <span class="cu-cert-date-print"></span>';
+  if(status&&status.parentNode===cert)cert.insertBefore(date,status.nextSibling);else cert.appendChild(date);
+  var seal=document.createElement('div');seal.className='cu-cert-seal';seal.textContent='CU ACADEMY';
+  cert.appendChild(seal);
+  var fine=document.createElement('p');fine.className='cu-cert-fine';
+  fine.textContent='Computers Unlimited Academy certificate of completion only. Not accreditation, college credit, CEUs, professional certification, licensure, or state approval.';
+  cert.appendChild(fine);
+  var old=document.getElementById('printCertificate');
+  if(old){
+   var btn=old.cloneNode(true);old.replaceWith(btn);
+   btn.addEventListener('click',printCert);
+  }
+  syncCert();
+ }
+ function build(){
+  if(bar||!document.body.classList.contains('unlocked'))return;
+  if(clean(box.textContent).length<200)return;
+  bar=document.createElement('div');bar.className='cu-print-bar';
+  var isCert=!!document.getElementById('certificate');
+  bar.innerHTML='<button type="button" data-act="print">🖨 Print this page</button>'
+   +(isCert?'<button type="button" data-act="cert">🖨 Print certificate</button>':'')
+   +'<span class="cu-print-note">Full-color printing. In the print dialog, enable “Background graphics” so colors print exactly as shown.</span>';
+  box.parentNode.insertBefore(bar,box);
+  bar.querySelector('[data-act=print]').addEventListener('click',function(){document.body.classList.remove('cu-print-cert');window.print();});
+  var cb=bar.querySelector('[data-act=cert]');
+  if(cb)cb.addEventListener('click',printCert);
+  enhanceCert();
+ }
+ new MutationObserver(build).observe(document.body,{attributes:true,attributeFilter:['class']});
+ new MutationObserver(build).observe(box,{childList:true});
+ build();
+})();
+</script>
 </body></html>
