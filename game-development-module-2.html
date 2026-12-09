@@ -995,7 +995,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
 <script id="cu-academy-module-art">
 (function(){
- var IMGS=[{"src":"module-art/swa-board-game.jpg","alt":"a board-game cafe — illustration for Game Design Fundamentals: Rules, Goals, and Feedback","caption":"A board-game cafe, as encountered in practice; game Design Fundamentals explains what is happening here."},{"src":"module-art/swa-chess-board.jpg","alt":"a chess board mid-game — illustration for Game Design Fundamentals: Rules, Goals, and Feedback","caption":"A chess board mid-game. Game Design Fundamentals starts from scenes like this one."},{"src":"module-art/swa-dice-game.jpg","alt":"a pile of gaming dice — illustration for Game Design Fundamentals: Rules, Goals, and Feedback","caption":"A pile of gaming dice — the working reality behind game Design Fundamentals."}],HOME="game-development.html",done=false;
+ var IMGS=[{"file":"swa-board-game.jpg","part":14,"alt":"a board-game cafe — illustration for Game Design Fundamentals: Rules, Goals, and Feedback","caption":"A board-game cafe, as encountered in practice; game Design Fundamentals explains what is happening here."},{"file":"swa-chess-board.jpg","part":14,"alt":"a chess board mid-game — illustration for Game Design Fundamentals: Rules, Goals, and Feedback","caption":"A chess board mid-game. Game Design Fundamentals starts from scenes like this one."},{"file":"swa-dice-game.jpg","part":15,"alt":"a pile of gaming dice — illustration for Game Design Fundamentals: Rules, Goals, and Feedback","caption":"A pile of gaming dice — the working reality behind game Design Fundamentals."}],HOME="game-development.html",done=false;
  function fix(){
   document.querySelectorAll('a').forEach(function(a){
     if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
@@ -1003,12 +1003,26 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   if(done||!document.body.classList.contains('unlocked'))return;
   var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
   done=true;
-  grid.innerHTML=IMGS.map(function(im){
+  var nodes=IMGS.map(function(im){
     var d=document.createElement('div');
     var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
-    img.src=im.src;img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
-    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);return d.innerHTML;
-  }).join('');
+    img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);
+    return{html:d.innerHTML,file:im.file,part:im.part};
+  });
+  grid.innerHTML=nodes.map(function(n){return n.html;}).join('');
+  var els=grid.querySelectorAll('img');
+  var parts=[...new Set(nodes.map(function(n){return n.part;}))];
+  Promise.all(parts.map(function(p){
+    return fetch('module-art-data/part-'+p+'.json',{cache:'force-cache'})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .catch(function(){return {};});
+  })).then(function(maps){
+    var map=Object.assign.apply(null,[{}].concat(maps));
+    nodes.forEach(function(n,i){
+      if(map[n.file])els[i].src='data:image/'+(/\.png$/i.test(n.file)?'png':'jpeg')+';base64,'+map[n.file];
+    });
+  });
  }
  new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
  var box=document.querySelector('.locked-content');
