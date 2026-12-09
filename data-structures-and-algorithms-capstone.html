@@ -786,10 +786,10 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 .cu-transcript .cu-tr-signature{font-family:"Great Vibes","Brush Script MT","Segoe Script",cursive;font-size:36px;line-height:1.15;color:#3d2f18;border-bottom:1px dotted #b08a3e;padding-bottom:2px}
 .cu-transcript .cu-tr-fine{font-size:13px;color:#7a6538;max-width:780px;margin:18px auto 0;line-height:1.5}
 .lesson .cu-transcript p,.lesson .cu-transcript li,.lesson .cu-transcript div,.lesson .cu-transcript span{color:#4a3a1f!important}
-.lesson .cu-transcript .cu-tr-school,.lesson .cu-transcript .cu-tr-course,.lesson .cu-transcript li.cu-tr-final{color:#3d2f18!important}
-.lesson .cu-transcript .cu-tr-title,.lesson .cu-transcript .cu-tr-name,.lesson .cu-transcript .cu-tr-num{color:#a67c2e!important}
+.lesson .cu-transcript .cu-tr-school,.lesson .cu-transcript .cu-tr-course,.lesson .cu-transcript li.cu-tr-final{color:#1c1406!important}
+.lesson .cu-transcript .cu-tr-title,.lesson .cu-transcript .cu-tr-name,.lesson .cu-transcript .cu-tr-num{color:#3a2808!important}
 .lesson .cu-transcript .cu-tr-date{color:#6d5a33!important}
-.lesson .cu-transcript .cu-tr-fine{color:#7a6538!important}
+.lesson .cu-transcript .cu-tr-fine{color:#33270e!important}
 @media(max-width:760px){.cu-transcript{padding:36px 24px 28px}.cu-transcript .cu-tr-list{columns:1}.cu-transcript .cu-tr-bottom{grid-template-columns:1fr;justify-items:center}}
 @media(max-width:760px){.certificate{padding:38px 24px 30px!important}.certificate .cu-cert-title{font-size:33px}.certificate .cu-cert-name-print{font-size:46px}.certificate .cu-cert-course{font-size:38px}.certificate .cu-cert-bottom{grid-template-columns:1fr;justify-items:center}.certificate .cu-cert-corner{width:70px;height:70px}}
 @media print{
@@ -797,8 +797,8 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  /* Real-printer fix (Dec 9, 2026): margin:0 + height:100vh overflowed the
     DeskJet printable area and added a blank 3rd sheet. Keep a real page
     margin and size both sheets below the full page height. */
- @page cu-cert{size:landscape;margin:6mm}
- @page cu-transcript{size:portrait;margin:6mm}
+ @page cu-cert{size:landscape;margin:8mm}
+ @page cu-transcript{size:landscape;margin:8mm}
  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
  html,body{background:#0B0E11!important;color:#E6EDF3!important}
  nav,footer,.console-fab,.console-drawer,.gate-box,.module-nav,.no-print,.cu-listen,.cu-print-bar,#cu-flow-bg,#cu-flow-shade,.complete-box,.quiz button{display:none!important}
@@ -813,8 +813,8 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  img{max-width:100%!important}
  .visual-grid img{filter:none!important}
  html,body{margin:0!important;padding:0!important}
- body.cu-print-cert .cu-cert-ancestor{margin:0!important;padding:0!important;max-width:none!important;width:auto!important;height:auto!important;min-height:0!important;background:#fdf8ea!important}
- .certificate{page:cu-cert;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:calc(100vh - 16mm)!important;max-height:calc(100vh - 16mm)!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;justify-content:center!important;background:radial-gradient(ellipse at 50% 38%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:26px 54px 18px!important;margin:0!important}
+ body.cu-print-cert .cu-cert-ancestor{margin:0!important;padding:0!important;max-width:none!important;width:auto!important;height:auto!important;min-height:0!important;background:#ffffff!important}
+ .certificate{page:cu-cert;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:calc(100vh - 17.5mm)!important;max-height:calc(100vh - 17.5mm)!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;justify-content:center!important;background:#ffffff!important;color:#000000!important;border:3px solid #000000!important;box-shadow:inset 0 0 0 6px #ffffff,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:26px 54px 18px!important;margin:0!important}
  .certificate .cu-cert-school{font-size:19px!important;margin:0 0 2px!important}
  .certificate .cu-cert-title{font-size:37px!important}
  .certificate .cu-cert-title .cu-cert-of{font-size:31px!important}
@@ -834,37 +834,42 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  .certificate .cu-cert-corner{width:78px!important;height:78px!important}
  .certificate p,.certificate div{color:inherit}
  .lesson .certificate p,.lesson .certificate h3{color:inherit!important}
- .lesson .certificate .cu-cert-school,.lesson .certificate .cu-cert-awarded,.lesson .certificate .cu-cert-for{color:#3d2f18!important}
- .lesson .certificate .cu-cert-title,.lesson .certificate .cu-cert-name-print,.lesson .certificate .cu-cert-course{color:#a67c2e!important}
- .lesson .certificate .cu-cert-status{color:#6d5a33!important}
- .lesson .certificate .cu-cert-fine{color:#7a6538!important}
+ .lesson .certificate .cu-cert-school,.lesson .certificate .cu-cert-awarded,.lesson .certificate .cu-cert-for{color:#000000!important}
+ .lesson .certificate .cu-cert-title,.lesson .certificate .cu-cert-name-print,.lesson .certificate .cu-cert-course{color:#000000!important}
+ .lesson .certificate .cu-cert-status{color:#000000!important}
+ .lesson .certificate .cu-cert-fine{color:#000000!important}
+ .certificate .cu-cert-corner{color:#000000!important}
+ .certificate .cu-cert-seal{color:#000000!important;border-color:#000000!important;background:#ffffff!important}
+ .certificate .cu-cert-seal .cu-cert-seal-cu{color:#000000!important}
+ .certificate .cu-cert-signature,.certificate .cu-cert-date-print{color:#000000!important}
  .certificate input{display:none!important}
- html:has(body.cu-print-cert),body.cu-print-cert{background:#fdf8ea!important}
+ html:has(body.cu-print-cert),body.cu-print-cert{background:#ffffff!important}
  body.cu-print-cert *:not(.cu-cert-ancestor):not(.certificate):not(.certificate *):not(.cu-transcript):not(.cu-transcript *){display:none!important}
  body.cu-print-cert .certificate input,body.cu-print-cert .certificate #printCertificate{display:none!important}
- .cu-transcript{page:cu-transcript;break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:calc(100vh - 16mm)!important;max-height:calc(100vh - 16mm)!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;background:radial-gradient(ellipse at 50% 30%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:10px 30px 8px!important;margin:0!important}
- .cu-transcript .cu-tr-title{font-size:19px!important;margin:0!important}
- .cu-transcript .cu-tr-school{font-size:14px!important;margin:0!important}
- .cu-transcript .cu-tr-student{font-size:14px!important;margin:0!important}
- .cu-transcript .cu-tr-student .cu-tr-name{font-size:21px!important}
- .cu-transcript .cu-tr-course{font-size:15px!important;margin:0 auto!important}
- .cu-transcript .cu-tr-date{font-size:12px!important;margin:2px 0 0!important}
- .cu-transcript .cu-tr-list{margin:6px 4px 0!important;flex:1 1 auto!important;min-height:0!important;overflow:hidden!important;align-content:start!important;columns:auto!important;display:grid!important;grid-template-columns:1fr 1fr!important;column-gap:28px!important}
- .cu-transcript .cu-tr-list li{font-size:7px!important;line-height:1.03!important;padding:.3px 0!important}
+ .cu-transcript{page:cu-transcript;break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:calc(100vh - 17.5mm)!important;max-height:calc(100vh - 17.5mm)!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;background:#ffffff!important;color:#000000!important;border:3px solid #000000!important;box-shadow:inset 0 0 0 6px #ffffff,inset 0 0 0 8px #000000!important;padding:12px 32px 8px!important;margin:0!important}
+ .cu-transcript .cu-tr-title{font-size:20px!important;line-height:1.1!important;margin:0!important;color:#000000!important}
+ .cu-transcript .cu-tr-school{font-size:11px!important;line-height:1.1!important;margin:0!important;color:#000000!important}
+ .cu-transcript .cu-tr-student{font-size:13px!important;line-height:1.1!important;margin:0!important;color:#000000!important}
+ .cu-transcript .cu-tr-student .cu-tr-name{font-size:19px!important;color:#000000!important}
+ .cu-transcript .cu-tr-course{font-size:13px!important;line-height:1.1!important;margin:0!important;color:#000000!important}
+ .cu-transcript .cu-tr-date{font-size:11px!important;line-height:1.1!important;margin:0!important;color:#000000!important}
+ .cu-transcript .cu-tr-list{margin:4px 4px 0!important;flex:1 1 auto!important;min-height:0!important;overflow:hidden!important;align-content:start!important;columns:auto!important;display:grid!important;grid-template-columns:1fr 1fr!important;column-gap:24px!important;grid-auto-rows:minmax(0,1fr)!important}
+ .cu-transcript .cu-tr-list li{font-size:16.5px!important;line-height:1.2!important;padding:1px 0!important;color:#000000!important;border-bottom:1px dotted #000000!important}
  .cu-transcript .cu-tr-bottom{margin:16px 18px 0!important}
- .cu-transcript .cu-cert-seal{width:34px!important;height:34px!important}
- .cu-transcript .cu-cert-seal .cu-cert-seal-cu{font-size:16px!important}
- .cu-transcript .cu-cert-seal .cu-cert-seal-word{font-size:6.5px!important;letter-spacing:1px!important}
- .cu-transcript .cu-tr-date-print{font-size:16px!important;padding-bottom:2px!important}
- .cu-transcript .cu-tr-label{font-size:10px!important;margin-top:3px!important}
- .cu-transcript .cu-tr-signature{font-size:20px!important}
- .cu-transcript .cu-tr-fine{margin:4px auto 0!important;font-size:9.5px!important;line-height:1.3!important}
- .cu-transcript .cu-cert-divider{margin:2px auto 3px!important}
- .cu-transcript .cu-tr-bottom{display:grid!important;grid-template-columns:1fr auto 1fr!important;align-items:end!important;margin:6px 14px 0!important;width:calc(100% - 28px)!important;align-self:center!important}
- .lesson .cu-transcript p,.lesson .cu-transcript li{color:#4a3a1f!important}
- .lesson .cu-transcript .cu-tr-school,.lesson .cu-transcript .cu-tr-course,.lesson .cu-transcript li.cu-tr-final{color:#3d2f18!important}
- .lesson .cu-transcript .cu-tr-title,.lesson .cu-transcript .cu-tr-name,.lesson .cu-transcript .cu-tr-num{color:#a67c2e!important}
- .lesson .cu-transcript .cu-tr-fine{color:#7a6538!important}
+ .cu-transcript .cu-cert-seal{width:38px!important;height:38px!important;color:#000000!important;border-color:#000000!important;background:#ffffff!important}
+ .cu-transcript .cu-cert-seal .cu-cert-seal-cu{font-size:22px!important;color:#000000!important}
+ .cu-transcript .cu-cert-seal .cu-cert-seal-word{font-size:8px!important;letter-spacing:1px!important}
+ .cu-transcript .cu-tr-date-print{font-size:14px!important;line-height:1.1!important;padding-bottom:2px!important}
+ .cu-transcript .cu-tr-label{font-size:9px!important;margin-top:2px!important}
+ .cu-transcript .cu-tr-signature{font-size:19px!important;line-height:1.1!important;color:#000000!important}
+ .cu-transcript .cu-tr-fine{margin:3px auto 0!important;font-size:10px!important;line-height:1.3!important;color:#000000!important}
+ .cu-transcript .cu-cert-divider{display:none!important;margin:0!important;color:#000000!important}
+ .cu-transcript .cu-cert-corner{color:#000000!important;width:64px!important;height:64px!important}
+ .cu-transcript .cu-tr-bottom{display:grid!important;grid-template-columns:1fr auto 1fr!important;align-items:end!important;margin:4px 14px 0!important;width:calc(100% - 28px)!important;align-self:center!important}
+ .lesson .cu-transcript p,.lesson .cu-transcript li{color:#000000!important}
+ .lesson .cu-transcript .cu-tr-school,.lesson .cu-transcript .cu-tr-course,.lesson .cu-transcript li.cu-tr-final{color:#000000!important}
+ .lesson .cu-transcript .cu-tr-title,.lesson .cu-transcript .cu-tr-name,.lesson .cu-transcript .cu-tr-num{color:#000000!important}
+ .lesson .cu-transcript .cu-tr-fine{color:#000000!important}
 }
 </style>
 <script id="cu-academy-print">
@@ -1039,7 +1044,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   var isCert=!!document.getElementById('certificate');
   bar.innerHTML='<button type="button" data-act="print">🖨 Print this page</button>'
    +(isCert?'<button type="button" data-act="cert">🖨 Print certificate</button>':'')
-   +'<span class="cu-print-note">Full-color printing. In the print dialog, set Margins to “Minimum” and enable “Background graphics” so the certificate and transcript print on exactly two sheets, in full color.</span>';
+   +'<span class="cu-print-note">Certificate and transcript print in black and white, landscape, on exactly two sheets. In the print dialog choose Landscape.</span>';
   box.parentNode.insertBefore(bar,box);
   bar.querySelector('[data-act=print]').addEventListener('click',function(){document.body.classList.remove('cu-print-cert');window.print();});
   var cb=bar.querySelector('[data-act=cert]');
@@ -1116,7 +1121,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
    +'<li>Submit the capstone paper and the thesis paper as directed above.</li>'
    +'<li>Receive your grades and written feedback by email; revise and resubmit once if directed.</li>'
    +'<li>Upon acceptance, you will be notified that the written requirements are satisfied.</li>'
-   +'<li>Return to this page, enter your name exactly as it should appear, and use the <strong>Print certificate</strong> button above to print your certificate of completion together with your Transcript of Studies. In the print dialog, set Margins to “Minimum” and enable “Background graphics” so the certificate and transcript print on exactly two sheets, in full color.</li>'
+   +'<li>Return to this page, enter your name exactly as it should appear, and use the <strong>Print certificate</strong> button above to print your certificate of completion together with your Transcript of Studies. In the print dialog choose Landscape; the certificate and transcript print in black and white on exactly two sheets.</li>'
    +'</ol>'
    +'<p>The certificate is a Computers Unlimited Academy certificate of completion only; it is not accreditation, college credit, continuing-education units, professional certification, licensure, or state approval.</p>';
   cert.parentNode.insertBefore(sec,cert);
@@ -1166,228 +1171,6 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 })();
 </script>
 
-<style id="cu-academy-packet-style">
-.cu-packet{background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:24px 26px;margin:28px 0;color:#E6EDF3}
-.cu-packet h2{margin:0 0 12px}.cu-packet h3{margin:22px 0 8px}
-.cu-packet p,.cu-packet li{color:#E6EDF3}
-.cu-packet textarea,.cu-packet input[type=text]{width:100%;box-sizing:border-box;background:#16222e;color:#E6EDF3;border:1px solid #262B31;border-radius:10px;padding:12px 14px;font:inherit;margin:8px 0}
-.cu-packet textarea{min-height:220px;line-height:1.55}
-.cu-packet .cu-packet-count{font-size:.9em;opacity:.85}
-.cu-packet ul{margin:10px 0;padding-left:24px}.cu-packet li{margin:6px 0}
-.cu-packet a{color:var(--volt,#c6ff00);font-weight:700}
-.cu-packet button{background:var(--volt,#c6ff00);color:#0b1118;border:0;border-radius:10px;padding:13px 22px;font:inherit;font-weight:800;cursor:pointer;margin:14px 0}
-.cu-packet button[disabled]{opacity:.4;cursor:not-allowed}
-.cu-packet .cu-packet-ok{color:var(--volt,#c6ff00);font-weight:700}
-@media(max-width:640px){.cu-packet{padding:18px 16px}}
-@media print{.cu-packet{display:none!important}}
-</style>
-<script id="cu-academy-packet">
-(function(){
- var SLUG="data-structures-and-algorithms",COURSE={"title":"Data Structures and Algorithms","modules":22},KIND="capstone",MOD=0,TITLES=["Analysis of Algorithms and Big O Notation","Arrays and Strings","Linked Lists","Stacks and Queues","Recursion","Sorting I: Elementary Sorts and Merge Sort","Sorting II: Quicksort, Heapsort, and Non-Comparison Sorts","Searching","Hash Tables","Trees and Binary Search Trees","Heaps and Priority Queues","Balanced Search Trees","Graph Representation","Graph Traversal: Breadth-First and Depth-First Search","Shortest Paths","Minimum Spanning Trees","Dynamic Programming","Greedy Algorithms","Divide and Conquer","String Algorithms","Tries and Union-Find","Complexity Classes, Algorithm Design, and Benchmarking Ethics"];
- var KEY='cu-packet-'+SLUG;
- function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
- function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
- function words(t){return (t||'').trim()? (t||'').trim().split(/\s+/).length:0}
- function clean(t){return (t||'').replace(/\s+/g,' ').trim()}
- function esc(t){return (t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
- function paras(t){return (t||'').split(/\n\s*\n/).map(function(p){return '<p>'+esc(p).replace(/\n/g,'<br>')+'</p>'}).join('')}
- // ---- capture quiz / final answers at submit (runs before QA grader) ----
- function capture(form){
-  var items=[],score=0;
-  form.querySelectorAll('fieldset').forEach(function(fs){
-   var legend=fs.querySelector('legend');
-   var exp=fs.querySelector('.explanation');
-   var m=exp?exp.textContent.match(/Correct answer:\s*([A-D])\./):null;
-   var correct=m?m[1]:'';
-   var picked=fs.querySelector('input:checked');
-   var chosen=picked?picked.value:'';
-   function labelText(letter){
-    var lab=null;
-    fs.querySelectorAll('label').forEach(function(l){var i=l.querySelector('input');if(i&&i.value===letter)lab=l;});
-    return lab?clean(lab.textContent).replace(/^[A-D]\.\s*/,''):'';
-   }
-   if(chosen&&chosen===correct)score++;
-   items.push({q:legend?clean(legend.textContent):'',chosen:chosen,chosenText:labelText(chosen),
-     correct:correct,correctText:labelText(correct),
-     explanation:exp?clean(exp.textContent).replace(/^Correct answer:\s*[A-D]\.\s*/,''):''});
-  });
-  var d=load();
-  var rec={score:score,total:items.length,items:items,at:new Date().toISOString()};
-  if(KIND==='final')d.final=rec;
-  else{d.quizzes=d.quizzes||{};d.quizzes[MOD]=rec;}
-  save(d);
- }
- function wireQuizzes(){
-  document.querySelectorAll('form.quiz').forEach(function(form){
-   if(form.dataset.cuPacket)return;form.dataset.cuPacket='1';
-   form.addEventListener('submit',function(){capture(form);},true);
-  });
- }
- // ---- module page: written-analysis entry under the prompt ----
- function analysisBox(){
-  if(document.querySelector('.cu-packet-analysis'))return;
-  var heads=[].slice.call(document.querySelectorAll('.locked-content h3'));
-  var head=null;
-  heads.forEach(function(h){if(/written analysis/i.test(h.textContent))head=h;});
-  if(!head)return;
-  var promptEl=head.nextElementSibling;
-  var prompt=promptEl?clean(promptEl.textContent):'';
-  var d=load();d.analyses=d.analyses||{};
-  var sec=document.createElement('section');
-  sec.className='cu-packet cu-packet-analysis';
-  sec.innerHTML='<h3>Your written analysis — Module '+MOD+'</h3>'
-   +'<p>Write or paste your analysis here. It saves automatically in this browser and is included in your submission packet on the capstone page. Nothing is uploaded.</p>'
-   +'<textarea aria-label="Written analysis for module '+MOD+'" placeholder="Your written analysis (see the prompt above)…"></textarea>'
-   +'<p class="cu-packet-count"></p>';
-  var ta=sec.querySelector('textarea'),count=sec.querySelector('.cu-packet-count');
-  ta.value=(d.analyses[MOD]&&d.analyses[MOD].text)||'';
-  function show(){var n=words(ta.value);count.textContent=n+' words'+(n>=100?' — saved for your submission packet.':' — 100+ words required for the packet.');}
-  ta.addEventListener('input',function(){
-   var d2=load();d2.analyses=d2.analyses||{};
-   d2.analyses[MOD]={prompt:prompt,text:ta.value};save(d2);show();
-  });
-  show();
-  var quizHead=null;
-  heads.forEach(function(h){if(/module quiz/i.test(h.textContent))quizHead=h;});
-  if(quizHead)quizHead.parentNode.insertBefore(sec,quizHead);
-  else head.parentNode.appendChild(sec);
- }
- // ---- capstone page: packet builder ----
- function gate(d){
-  var missing=[];
-  d.quizzes=d.quizzes||{};d.analyses=d.analyses||{};
-  for(var i=1;i<=COURSE.modules;i++){
-   var q=d.quizzes[i];
-   if(!q)missing.push('Module '+i+' quiz — not recorded (take or retake it so your answers are saved)');
-   else if(q.total&&q.score/q.total<0.7)missing.push('Module '+i+' quiz — '+q.score+'/'+q.total+', below the 70% mastery standard (retake it)');
-   var a=d.analyses[i];
-   if(!a||words(a.text)<100)missing.push('Module '+i+' written analysis — '+(a?words(a.text):0)+' of 100+ words entered');
-  }
-  if(!d.final)missing.push('Final examination — not recorded');
-  else if(d.final.total&&d.final.score/d.final.total<0.7)missing.push('Final examination — '+d.final.score+'/'+d.final.total+', below the 70% mastery standard (retake it)');
-  if(words(d.capstone)<500)missing.push('Capstone paper — '+words(d.capstone)+' of 500+ words entered below');
-  if(words(d.thesis)<500)missing.push('Thesis paper — '+words(d.thesis)+' of 500+ words entered below');
-  if(!clean(d.name))missing.push('Your full name');
-  if(!d.attest)missing.push('Own-work attestation');
-  return missing;
- }
- function packetHTML(d){
-  var date=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
-  var quizTotal=0,quizScore=0;
-  for(var i=1;i<=COURSE.modules;i++){var q=d.quizzes[i];if(q){quizScore+=q.score;quizTotal+=q.total;}}
-  var h='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+esc(COURSE.title)+' — Submission Packet</title>'
-   +'<style>@page{margin:2cm}body{font-family:Georgia,serif;color:#111;line-height:1.55;max-width:760px;margin:0 auto;padding:24px}'
-   +'h1{font-size:26px}h2{font-size:20px;border-bottom:2px solid #111;padding-bottom:6px;margin-top:36px;page-break-after:avoid}'
-   +'h3{font-size:16px;margin-top:26px;page-break-after:avoid}.meta{color:#333}.q{margin:14px 0;page-break-inside:avoid}'
-   +'.ans{margin-left:18px}.prompt{font-style:italic;color:#333}</style></head><body>'
-   +'<h1>Computers Unlimited Academy — Student Submission Packet</h1>'
-   +'<p class="meta"><strong>Course:</strong> '+esc(COURSE.title)+'<br><strong>Student:</strong> '+esc(d.name)
-   +'<br><strong>Date:</strong> '+date+'<br><strong>Module quizzes:</strong> '+quizScore+'/'+quizTotal
-   +' &nbsp; <strong>Final examination:</strong> '+(d.final?d.final.score+'/'+d.final.total:'—')+'</p>'
-   +'<p>This packet contains the student\'s own coursework only: module quizzes, written analyses, the final examination, the capstone paper, and the thesis paper. It does not contain lesson content or a certificate.</p>';
-  function quizBlock(title,rec){
-   var s='<h2>'+esc(title)+' — '+rec.score+'/'+rec.total+'</h2>';
-   rec.items.forEach(function(it,idx){
-    s+='<div class="q"><p><strong>'+(idx+1)+'.</strong> '+esc(it.q.replace(/^\d+\.\s*/,''))+'</p>'
-     +'<p class="ans">Student answer: <strong>'+esc(it.chosen||'(none)')+'.</strong> '+esc(it.chosenText)
-     +'<br>Correct answer: <strong>'+esc(it.correct)+'.</strong> '+esc(it.correctText)
-     +(it.explanation?'<br>'+esc(it.explanation):'')+'</p></div>';
-   });
-   return s;
-  }
-  for(var m=1;m<=COURSE.modules;m++){
-   var title='Module '+m+(TITLES[m-1]?': '+TITLES[m-1]:'');
-   if(d.quizzes[m])h+=quizBlock(title+' — Quiz',d.quizzes[m]);
-   var a=d.analyses[m];
-   if(a)h+='<h2>'+esc(title)+' — Written Analysis</h2>'
-     +(a.prompt?'<p class="prompt">'+esc(a.prompt)+'</p>':'')+paras(a.text);
-  }
-  if(d.final)h+=quizBlock('Final Examination',d.final);
-  h+='<h2>Capstone Paper</h2>'+paras(d.capstone);
-  h+='<h2>Thesis Paper</h2>'+paras(d.thesis);
-  h+='<h2>Attestation</h2><p>I, '+esc(d.name)+', attest that the work in this packet is my own reasoning in my own words, and that any artificial-intelligence assistance permitted by the course is disclosed in the work itself.</p>';
-  h+='<p class="meta">Computers Unlimited Academy certificate of completion only upon acceptance; not accreditation, college credit, continuing-education units, professional certification, licensure, or state approval.</p></body></html>';
-  return h;
- }
- function builder(){
-  if(document.querySelector('.cu-packet-builder'))return;
-  var box=document.querySelector('.locked-content');if(!box)return;
-  var sec=document.createElement('section');
-  sec.className='cu-packet cu-packet-builder';
-  sec.setAttribute('aria-label','Build your submission packet');
-  sec.innerHTML='<h2>Build your submission packet (PDF)</h2>'
-   +'<p>When you have taken this course from beginning to end, generate one PDF of <strong>your own work</strong> for submission: every module quiz with your answers, every written analysis, the final examination, your capstone paper, and your thesis paper. The packet contains <strong>no lesson content and no certificate</strong> — the certificate is issued only after your papers are graded and accepted.</p>'
-   +'<p>Your work saves automatically in this browser as you go. Use the same browser for the whole course; clearing browser data erases saved work.</p>'
-   +'<label>Your full name<input type="text" class="cu-packet-name" autocomplete="name"></label>'
-   +'<h3>Capstone paper</h3><textarea class="cu-packet-capstone" aria-label="Capstone paper" placeholder="Write or paste your complete capstone paper…"></textarea><p class="cu-packet-count cu-packet-capstone-count"></p>'
-   +'<h3>Thesis paper</h3><textarea class="cu-packet-thesis" aria-label="Thesis paper" placeholder="Write or paste your complete thesis paper…"></textarea><p class="cu-packet-count cu-packet-thesis-count"></p>'
-   +'<label><input type="checkbox" class="cu-packet-attest"> I attest this packet is my own reasoning in my own words, and any AI assistance the course permits is disclosed in the work itself.</label>'
-   +'<h3>Completion checklist</h3><div class="cu-packet-checklist"></div>'
-   +'<button type="button" class="cu-packet-generate" disabled>Generate submission packet (PDF)</button>'
-   +'<p>Generating opens a print window — choose <strong>Save as PDF</strong> as the destination. Then email the PDF to <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> with subject “CU Academy Paper — '+esc(COURSE.title)+' — [Your Full Name]”.</p>';
-  var submit=document.querySelector('.cu-submit');
-  if(submit)submit.parentNode.insertBefore(sec,submit);
-  else box.appendChild(sec);
-  var nameEl=sec.querySelector('.cu-packet-name'),
-      capEl=sec.querySelector('.cu-packet-capstone'),
-      theEl=sec.querySelector('.cu-packet-thesis'),
-      attEl=sec.querySelector('.cu-packet-attest'),
-      listEl=sec.querySelector('.cu-packet-checklist'),
-      btn=sec.querySelector('.cu-packet-generate');
-  var d=load();
-  nameEl.value=d.name||'';capEl.value=d.capstone||'';theEl.value=d.thesis||'';attEl.checked=!!d.attest;
-  function refresh(){
-   var d2=load();
-   sec.querySelector('.cu-packet-capstone-count').textContent=words(capEl.value)+' words (500+ required)';
-   sec.querySelector('.cu-packet-thesis-count').textContent=words(theEl.value)+' words (500+ required)';
-   var missing=gate(d2);
-   if(!missing.length){
-    listEl.innerHTML='<p class="cu-packet-ok">Complete — every requirement is recorded. Your packet is ready to generate.</p>';
-    btn.disabled=false;
-   }else{
-    var shown=missing.slice(0,12);
-    listEl.innerHTML='<p>'+missing.length+' requirement(s) remaining:</p><ul>'
-     +shown.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')
-     +(missing.length>shown.length?'<li>…and '+(missing.length-shown.length)+' more</li>':'')+'</ul>';
-    btn.disabled=true;
-   }
-  }
-  function bind(el,field,isCheck){
-   el.addEventListener('input',function(){
-    var d2=load();d2[field]=isCheck?el.checked:el.value;save(d2);refresh();
-   });
-   el.addEventListener('change',function(){
-    var d2=load();d2[field]=isCheck?el.checked:el.value;save(d2);refresh();
-   });
-  }
-  bind(nameEl,'name');bind(capEl,'capstone');bind(theEl,'thesis');bind(attEl,'attest',true);
-  btn.addEventListener('click',function(){
-   var d2=load();
-   if(gate(d2).length)return;
-   var w=window.open('','_blank');
-   if(!w){alert('Please allow pop-ups for this site so the packet print window can open.');return;}
-   w.document.open();w.document.write(packetHTML(d2));w.document.close();
-   w.focus();setTimeout(function(){w.print();},350);
-  });
-  refresh();
- }
- var done=false;
- function fix(){
-  if(KIND==='hub')return;
-  if(!document.body.classList.contains('unlocked'))return;
-  var box=document.querySelector('.locked-content');
-  if(!box||(box.textContent||'').length<200)return;
-  wireQuizzes();
-  if(KIND==='module')analysisBox();
-  if(KIND==='capstone')builder();
-  done=true;
- }
- new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
- var box=document.querySelector('.locked-content');
- if(box)new MutationObserver(fix).observe(box,{childList:true});
- fix();
-})();
-</script>
 <style id="cu-academy-qa-style">
 html,body{overflow-x:hidden}
 .cu-submit table{display:block;overflow-x:auto}
