@@ -995,7 +995,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
 <script id="cu-academy-module-art">
 (function(){
- var IMGS=[{"src":"module-art/hl-microscope.jpg","alt":"Laboratory microscope — illustration for Domain Studies: Pathology, Eye, and Skin Imaging Systems","caption":"Where domain Studies meets the real world: laboratory microscope."},{"src":"module-art/hl-fundus-camera.jpg","alt":"Retinal fundus camera — illustration for Domain Studies: Pathology, Eye, and Skin Imaging Systems","caption":"The retinal fundus camera side of “Domain Studies: Pathology, Eye, and Skin Imaging Systems.”"},{"src":"module-art/hl-dermatoscope.jpg","alt":"Dermatoscope device — illustration for Domain Studies: Pathology, Eye, and Skin Imaging Systems","caption":"Dermatoscope device — equipment and environment for domain Studies."}],HOME="ai-in-healthcare.html",done=false;
+ var IMGS=[{"file":"hl-microscope.jpg","part":7,"alt":"Laboratory microscope — illustration for Domain Studies: Pathology, Eye, and Skin Imaging Systems","caption":"Where domain Studies meets the real world: laboratory microscope."},{"file":"hl-fundus-camera.jpg","part":6,"alt":"Retinal fundus camera — illustration for Domain Studies: Pathology, Eye, and Skin Imaging Systems","caption":"The retinal fundus camera side of “Domain Studies: Pathology, Eye, and Skin Imaging Systems.”"},{"file":"hl-dermatoscope.jpg","part":5,"alt":"Dermatoscope device — illustration for Domain Studies: Pathology, Eye, and Skin Imaging Systems","caption":"Dermatoscope device — equipment and environment for domain Studies."}],HOME="ai-in-healthcare.html",done=false;
  function fix(){
   document.querySelectorAll('a').forEach(function(a){
     if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
@@ -1003,12 +1003,26 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   if(done||!document.body.classList.contains('unlocked'))return;
   var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
   done=true;
-  grid.innerHTML=IMGS.map(function(im){
+  var nodes=IMGS.map(function(im){
     var d=document.createElement('div');
     var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
-    img.src=im.src;img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
-    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);return d.innerHTML;
-  }).join('');
+    img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);
+    return{html:d.innerHTML,file:im.file,part:im.part};
+  });
+  grid.innerHTML=nodes.map(function(n){return n.html;}).join('');
+  var els=grid.querySelectorAll('img');
+  var parts=[...new Set(nodes.map(function(n){return n.part;}))];
+  Promise.all(parts.map(function(p){
+    return fetch('module-art-data/part-'+p+'.json',{cache:'force-cache'})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .catch(function(){return {};});
+  })).then(function(maps){
+    var map=Object.assign.apply(null,[{}].concat(maps));
+    nodes.forEach(function(n,i){
+      if(map[n.file])els[i].src='data:image/'+(/\.png$/i.test(n.file)?'png':'jpeg')+';base64,'+map[n.file];
+    });
+  });
  }
  new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
  var box=document.querySelector('.locked-content');
