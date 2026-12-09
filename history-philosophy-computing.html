@@ -234,10 +234,11 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <style id="cu-course-style">
 .course{max-width:1180px;margin:0 auto;padding:56px 20px 76px;position:relative;z-index:1}
 .course-hero{text-align:center;max-width:940px;margin:0 auto}
-.course-kicker{color:var(--cyan);font-family:"JetBrains Mono",monospace;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.course-kicker{text-align:center;color:var(--cyan);font-family:"JetBrains Mono",monospace;font-weight:700;letter-spacing:2px;text-transform:uppercase}
 .course h1{font-family:"Archivo Black","Arial Black",sans-serif;font-size:clamp(38px,7vw,76px);line-height:1.02;margin:14px 0 18px}
 .course h1 span{color:var(--volt)}
 .course-lead{font-size:clamp(19px,2.4vw,25px);line-height:1.65;max-width:880px;margin:0 auto 26px}
+.course-lead-black{background:#000;border:1px solid var(--volt-dim);border-radius:16px;padding:24px 28px}
 .course-cta{display:inline-block;background:var(--volt);color:#111!important;font-weight:800;font-size:18px;padding:14px 30px;border-radius:10px;text-decoration:none;transition:background .18s,box-shadow .18s,transform .18s}
 .course-cta:hover,.course-cta:focus-visible{background:var(--volt-hi);box-shadow:0 0 28px rgba(198,255,0,.55);transform:translateY(-2px)}
 .course-ghost{display:inline-block;border:1px solid #3A4148;background:#10161c;color:#fff;padding:13px 24px;border-radius:10px;text-decoration:none;font-weight:700;margin-left:8px}
@@ -275,7 +276,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 @media(min-width:721px){nav .wrap{gap:14px;padding:0 8px}.brand{font-size:min(14px,1.12vw)}nav ul{gap:min(6px,.42vw)}nav ul a{font-size:min(13.5px,1.1vw)}.cta-btn{padding:7px 8px;font-size:min(13.5px,1.1vw)}}
 @media(max-width:640px){.course{padding-left:14px;padding-right:14px}.course-ghost{margin:10px 0 0}}
 </style>
-
+<style id="cu-rescue-nav-style">nav ul a.rescue-link{display:inline-flex;align-items:center;gap:.25em}nav ul a.rescue-link img{width:1.55em;height:1.55em;flex:none}@media(min-width:721px){nav .wrap{width:100%!important;max-width:none!important;margin:0!important;height:clamp(62px,4.7vw,86px)!important;padding:0 clamp(10px,.9vw,22px)!important;gap:clamp(10px,1.2vw,28px)!important;justify-content:space-between!important;box-sizing:border-box}.brand{font-size:clamp(12.2px,1.22vw,23.5px)!important;letter-spacing:.02em;white-space:nowrap}nav ul{flex:1 1 auto;min-width:0;justify-content:space-between!important;gap:clamp(2px,.35vw,10px)!important;flex-wrap:nowrap!important;white-space:nowrap}nav ul>li{flex:none}nav ul a{font-size:clamp(10.2px,1vw,19.5px)!important;letter-spacing:-.02em}nav ul .drop a{font-size:clamp(13px,1vw,18px)!important}.cta-btn{padding:.48em .72em!important;font-size:clamp(10.2px,1vw,19.5px)!important}}@media(max-width:720px){.brand{font-size:18px}nav ul a{font-size:16px}nav ul a.rescue-link{display:flex}}</style>
 <style id="cu-lesson-style">
 .lesson{max-width:980px;margin:0 auto;padding:52px 20px 76px;position:relative;z-index:1}
 .lesson h1{font-family:"Archivo Black","Arial Black",sans-serif;font-size:clamp(34px,6vw,64px);line-height:1.05;margin:14px 0 20px}
@@ -339,13 +340,14 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
         <li><a href="https://computersunlimited.neocities.org/headphones.html">Headphones</a></li>
       </ul>
     </li>
-    <li><a href="https://computersunlimited.neocities.org/books.html">Books</a></li>
-    <li><a href="https://computersunlimited.neocities.org/courses.html" aria-current="page">CU Academy</a></li>
-    <li><a href="https://computersunlimited.neocities.org/merchandise.html">Merch</a></li>
+    <li><a href="https://computersunlimited.neocities.org/courses.html" aria-current="page" style="font-weight:800">CU Academy</a></li>
     <li><a href="https://computersunlimited.neocities.org/hardware.html">Blog</a></li>
     <li><a href="https://computersunlimited.neocities.org/updates.html">Updates</a></li>
     <li><a href="https://computersunlimited.neocities.org/faq.html">FAQ</a></li>
+    <li><a class="rescue-link" href="https://computersunlimited.neocities.org/rescue-kit.html"><img src="https://computersunlimited.neocities.org/rescue-cross.gif" alt="" width="20" height="20">PC Rescue</a></li>
     <li><a href="https://computersunlimited.neocities.org/sparky.html">Ask Sparky</a></li>
+    <li><a href="https://computersunlimited.neocities.org/books.html">Books</a></li>
+    <li><a href="https://computersunlimited.neocities.org/merchandise.html">Merch</a></li>
     <li><a href="https://computersunlimited.neocities.org/browser.html">Browser</a></li>
     <li><a href="https://computersunlimited.neocities.org/games.html">Games</a></li>
     <li><a href="https://computersunlimited.neocities.org/index.html#order">How to Order</a></li>
@@ -372,7 +374,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 </ol>
 <p>Suggested preparation in the syllabus is recommended preparation, not an enrollment requirement.</p>
 </div>
-<div class="capstone-text" style="background:#000"><div class="course-visual"><div class="visual-grid"><figure><img src="https://computersunlimited.neocities.org/course-art/history-philosophy-computing.jpg" alt="The History and Philosophy of Computing — From artifact to thesis: every era of computing left evidence, and evidence needs interpretation." loading="lazy"><figcaption>From artifact to thesis: every era of computing left evidence, and evidence needs interpretation.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/transistor-era.jpg" alt="The History and Philosophy of Computing — The transistor era shrank the room-sized machine toward the desk." loading="lazy"><figcaption>The transistor era shrank the room-sized machine toward the desk.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/intel-4004.jpg" alt="The History and Philosophy of Computing — The Intel 4004 put a processor on one chip — the personal computer became inevitable." loading="lazy"><figcaption>The Intel 4004 put a processor on one chip — the personal computer became inevitable.</figcaption></figure></div><div class="visual-flow" aria-label="Concept diagram"><span>Artifact</span><b>→</b><span>Source</span><b>→</b><span>Context</span><b>→</b><span>Interpretation</span><b>→</b><span>Thesis</span></div><p class="visual-caption"><strong>Visual model:</strong> From artifact to thesis: every era of computing left evidence, and evidence needs interpretation.</p></div><p><strong>Computers Unlimited Academy.</strong> Estimated effort: 90–120 hours, self-paced. The thesis course of the catalog: human computers to the AI PC, told with evidence and competing interpretations.</p>
+<div class="capstone-text" style="background:#000"><div class="course-visual"><div class="visual-grid"><figure><img src="https://computersunlimited.neocities.org/course-art/history-philosophy-computing.jpg" alt="The History and Philosophy of Computing — From artifact to thesis: every era of computing left evidence, and evidence needs interpretation." loading="lazy"><figcaption>From artifact to thesis: every era of computing left evidence, and evidence needs interpretation.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/transistor-era.jpg" alt="The History and Philosophy of Computing — The transistor era shrank the room-sized machine toward the desk." loading="lazy"><figcaption>The transistor era shrank the room-sized machine toward the desk.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/intel-4004.jpg" alt="The History and Philosophy of Computing — The Intel 4004 put a processor on one chip — the personal computer became inevitable." loading="lazy"><figcaption>The Intel 4004 put a processor on one chip — the personal computer became inevitable.</figcaption></figure></div><div class="visual-flow" aria-label="Concept diagram"><span>Artifact</span><b>→</b><span>Source</span><b>→</b><span>Context</span><b>→</b><span>Interpretation</span><b>→</b><span>Thesis</span></div></div><p><strong>Computers Unlimited Academy.</strong> Estimated effort: 90–120 hours, self-paced. The thesis course of the catalog: human computers to the AI PC, told with evidence and competing interpretations.</p>
 <h3>Audience</h3>
 <p>Thesis-minded learners, graduates of earlier Computers Unlimited courses, and readers who want computing history told accurately rather than as a parade of lone geniuses and inevitable progress.</p>
 <h3>Prerequisites</h3>
@@ -392,7 +394,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <li>Module quizzes (11 quizzes, five questions each): <strong>15%</strong></li>
 <li>Labs and projects (one per module, with written deliverable): <strong>20%</strong></li>
 <li>Written analyses (one per module; the two most developed — a primary-source critique and a competing-interpretations essay — should be revised for the course portfolio): <strong>20%</strong></li>
-<li>Final examination (20 questions): <strong>20%</strong></li>
+<li>Final examination (40 questions): <strong>20%</strong></li>
 <li>Capstone research paper (3,500–5,500 words): <strong>25%</strong></li>
 </ul>
 <p>Passing standard: <strong>70% overall, with the capstone submitted.</strong> A student who reaches 70% without submitting the capstone has not completed the course.</p>
@@ -427,7 +429,6 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <li>Environment, Extraction, and Electronic Waste</li>
 <li>Archives, Evidence, and Advanced Historiography</li>
 </ol>
-
 <p><strong>Computers Unlimited Academy.</strong> Course 12: The History and Philosophy of Computing. Format: <strong>22 modules, 66 lessons, 90–120 hours</strong>, self-paced. This course contains twenty-two modules. Modules 1–11 provide the foundation: calculation before electronics, wartime and institutional machines, transistors and integrated circuits, the microprocessor, home computers, the graphical interface, internet and 3D graphics, multicore and solid-state storage, the AI PC, mind and machine, ownership and freedom, and historiography. Modules 12–22 then revisit the same long history from eleven further angles — mathematics, labor, software production, governance, games and media, mobile and cloud platforms, artificial intelligence, consciousness and moral status, property and power, environment, and advanced archival method. The advanced modules are therefore not a second chronology. They are a second pass at greater depth, in which episodes first met as narrative return as evidence for arguments about reasoning, work, collaboration, publics, culture, dependence, intelligence, moral standing, ownership, material cost, and proof.</p>
 <h3>Audience and prerequisites</h3>
 <p>The course is for thesis-minded learners, graduates of earlier Computers Unlimited courses, and readers who want computing history told accurately rather than as a parade of lone geniuses and inevitable progress. There are no formal prerequisites. No mathematics beyond ordinary arithmetic and careful reading is assumed, including in Module 12, where formal systems, proof, and computability are explained in place before they are argued about. Where a technical idea matters — Boolean logic, stored programs, packet switching, version control, recommender systems, neural networks, life-cycle assessment — it is defined when first used and then used consistently. Students need access to a web browser or a library for the primary sources, museum collections, and scholarly references named in the capstone source guide. No hardware or software purchase is required, and no student is required to create an account on a commercial platform in order to complete a lab; where a platform is the object of study, archived, published, or documentary evidence is an acceptable substitute for live participation.</p>
