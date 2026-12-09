@@ -234,10 +234,11 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <style id="cu-course-style">
 .course{max-width:1180px;margin:0 auto;padding:56px 20px 76px;position:relative;z-index:1}
 .course-hero{text-align:center;max-width:940px;margin:0 auto}
-.course-kicker{color:var(--cyan);font-family:"JetBrains Mono",monospace;font-weight:700;letter-spacing:2px;text-transform:uppercase}
+.course-kicker{text-align:center;color:var(--cyan);font-family:"JetBrains Mono",monospace;font-weight:700;letter-spacing:2px;text-transform:uppercase}
 .course h1{font-family:"Archivo Black","Arial Black",sans-serif;font-size:clamp(38px,7vw,76px);line-height:1.02;margin:14px 0 18px}
 .course h1 span{color:var(--volt)}
 .course-lead{font-size:clamp(19px,2.4vw,25px);line-height:1.65;max-width:880px;margin:0 auto 26px}
+.course-lead-black{background:#000;border:1px solid var(--volt-dim);border-radius:16px;padding:24px 28px}
 .course-cta{display:inline-block;background:var(--volt);color:#111!important;font-weight:800;font-size:18px;padding:14px 30px;border-radius:10px;text-decoration:none;transition:background .18s,box-shadow .18s,transform .18s}
 .course-cta:hover,.course-cta:focus-visible{background:var(--volt-hi);box-shadow:0 0 28px rgba(198,255,0,.55);transform:translateY(-2px)}
 .course-ghost{display:inline-block;border:1px solid #3A4148;background:#10161c;color:#fff;padding:13px 24px;border-radius:10px;text-decoration:none;font-weight:700;margin-left:8px}
@@ -275,7 +276,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 @media(min-width:721px){nav .wrap{gap:14px;padding:0 8px}.brand{font-size:min(14px,1.12vw)}nav ul{gap:min(6px,.42vw)}nav ul a{font-size:min(13.5px,1.1vw)}.cta-btn{padding:7px 8px;font-size:min(13.5px,1.1vw)}}
 @media(max-width:640px){.course{padding-left:14px;padding-right:14px}.course-ghost{margin:10px 0 0}}
 </style>
-
+<style id="cu-rescue-nav-style">nav ul a.rescue-link{display:inline-flex;align-items:center;gap:.25em}nav ul a.rescue-link img{width:1.55em;height:1.55em;flex:none}@media(min-width:721px){nav .wrap{width:100%!important;max-width:none!important;margin:0!important;height:clamp(62px,4.7vw,86px)!important;padding:0 clamp(10px,.9vw,22px)!important;gap:clamp(10px,1.2vw,28px)!important;justify-content:space-between!important;box-sizing:border-box}.brand{font-size:clamp(12.2px,1.22vw,23.5px)!important;letter-spacing:.02em;white-space:nowrap}nav ul{flex:1 1 auto;min-width:0;justify-content:space-between!important;gap:clamp(2px,.35vw,10px)!important;flex-wrap:nowrap!important;white-space:nowrap}nav ul>li{flex:none}nav ul a{font-size:clamp(10.2px,1vw,19.5px)!important;letter-spacing:-.02em}nav ul .drop a{font-size:clamp(13px,1vw,18px)!important}.cta-btn{padding:.48em .72em!important;font-size:clamp(10.2px,1vw,19.5px)!important}}@media(max-width:720px){.brand{font-size:18px}nav ul a{font-size:16px}nav ul a.rescue-link{display:flex}}</style>
 <style id="cu-lesson-style">
 .lesson{max-width:980px;margin:0 auto;padding:52px 20px 76px;position:relative;z-index:1}
 .lesson h1{font-family:"Archivo Black","Arial Black",sans-serif;font-size:clamp(34px,6vw,64px);line-height:1.05;margin:14px 0 20px}
@@ -339,13 +340,14 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
         <li><a href="https://computersunlimited.neocities.org/headphones.html">Headphones</a></li>
       </ul>
     </li>
-    <li><a href="https://computersunlimited.neocities.org/books.html">Books</a></li>
-    <li><a href="https://computersunlimited.neocities.org/courses.html" aria-current="page">CU Academy</a></li>
-    <li><a href="https://computersunlimited.neocities.org/merchandise.html">Merch</a></li>
+    <li><a href="https://computersunlimited.neocities.org/courses.html" aria-current="page" style="font-weight:800">CU Academy</a></li>
     <li><a href="https://computersunlimited.neocities.org/hardware.html">Blog</a></li>
     <li><a href="https://computersunlimited.neocities.org/updates.html">Updates</a></li>
     <li><a href="https://computersunlimited.neocities.org/faq.html">FAQ</a></li>
+    <li><a class="rescue-link" href="https://computersunlimited.neocities.org/rescue-kit.html"><img src="https://computersunlimited.neocities.org/rescue-cross.gif" alt="" width="20" height="20">PC Rescue</a></li>
     <li><a href="https://computersunlimited.neocities.org/sparky.html">Ask Sparky</a></li>
+    <li><a href="https://computersunlimited.neocities.org/books.html">Books</a></li>
+    <li><a href="https://computersunlimited.neocities.org/merchandise.html">Merch</a></li>
     <li><a href="https://computersunlimited.neocities.org/browser.html">Browser</a></li>
     <li><a href="https://computersunlimited.neocities.org/games.html">Games</a></li>
     <li><a href="https://computersunlimited.neocities.org/index.html#order">How to Order</a></li>
@@ -372,7 +374,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 </ol>
 <p>Suggested preparation in the syllabus is recommended preparation, not an enrollment requirement.</p>
 </div>
-<div class="capstone-text" style="background:#000"><div class="course-visual"><div class="visual-grid"><figure><img src="https://computersunlimited.neocities.org/course-art/cybersecurity-privacy-everyday-computing.jpg" alt="Cybersecurity and Privacy for Everyday Computing — Threat model first, then locks: authentication and hardening in the right order." loading="lazy"><figcaption>Threat model first, then locks: authentication and hardening in the right order.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/gui-era.jpg" alt="Cybersecurity and Privacy for Everyday Computing — The graphical desktop is where phishing lands — the human is part of the security system." loading="lazy"><figcaption>The graphical desktop is where phishing lands — the human is part of the security system.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/hero-ai-pc.jpg" alt="Cybersecurity and Privacy for Everyday Computing — A hardened PC: updates, backups, and least privilege standing between you and the bad day." loading="lazy"><figcaption>A hardened PC: updates, backups, and least privilege standing between you and the bad day.</figcaption></figure></div><div class="visual-flow" aria-label="Concept diagram"><span>Threat model</span><b>→</b><span>Authenticate</span><b>→</b><span>Verify</span><b>→</b><span>Harden</span><b>→</b><span>Recover</span></div><p class="visual-caption"><strong>Visual model:</strong> Threat model first, then locks: authentication and hardening in the right order.</p></div><h3>Audience</h3>
+<div class="capstone-text" style="background:#000"><div class="course-visual"><div class="visual-grid"><figure><img src="https://computersunlimited.neocities.org/course-art/cybersecurity-privacy-everyday-computing.jpg" alt="Cybersecurity and Privacy for Everyday Computing — Threat model first, then locks: authentication and hardening in the right order." loading="lazy"><figcaption>Threat model first, then locks: authentication and hardening in the right order.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/gui-era.jpg" alt="Cybersecurity and Privacy for Everyday Computing — The graphical desktop is where phishing lands — the human is part of the security system." loading="lazy"><figcaption>The graphical desktop is where phishing lands — the human is part of the security system.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/hero-ai-pc.jpg" alt="Cybersecurity and Privacy for Everyday Computing — A hardened PC: updates, backups, and least privilege standing between you and the bad day." loading="lazy"><figcaption>A hardened PC: updates, backups, and least privilege standing between you and the bad day.</figcaption></figure></div><div class="visual-flow" aria-label="Concept diagram"><span>Threat model</span><b>→</b><span>Authenticate</span><b>→</b><span>Verify</span><b>→</b><span>Harden</span><b>→</b><span>Recover</span></div></div><h3>Audience</h3>
 <p>This course is for everyday PC owners, families, small-office caretakers, and caregivers who manage household technology for themselves or for people who depend on them. It assumes no professional security background and no desire to become a penetration tester. Its subject is the security of ordinary life conducted through computers: banking, medical portals, school accounts, photographs, email, shopping, work documents, smart televisions, doorbells, printers, and the router that quietly connects them all. A small-office caretaker who is also the unofficial help desk will find the same material applicable, scaled by the number of people and devices involved rather than by any change in principle.</p>
 <h3>Prerequisites</h3>
 <p>No prerequisite course is required beyond basic PC use: opening a browser, installing an update when prompted, finding a settings page, and saving a file where it can be found again. The Computers Unlimited flagship, PC Hardware Foundations, is recommended because familiarity with storage, firmware, and operating systems makes several lessons easier, but it is not required and no lesson depends on hardware knowledge that is not explained here. Every exercise is defensive and is performed only on the student&#x27;s own accounts and devices, or on accounts and devices the student is explicitly authorized to administer for their household. Nothing in this course teaches or permits accessing another person&#x27;s account, intercepting another person&#x27;s traffic, guessing credentials, or testing a system one does not own. Where a lab asks for evidence, that evidence is a description, a redacted screenshot, or a checklist — never a password, recovery code, private key, or other secret. Students must not share secrets in any deliverable, discussion, or screenshot, and graders must reject and ask for resubmission of any deliverable that contains one.</p>
@@ -426,7 +428,6 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <li>Family and Caregiver Digital Safety — autonomy, delegated access, accessibility, digital estate</li>
 <li>Recovery Planning and Tabletop Exercises — runbooks, scenario design, after-action improvement</li>
 </ol>
-
 <h3>Course Identity, Price, and Effort</h3>
 <p>The course contains <strong>20 modules and 60 lessons</strong>, requires an estimated <strong>80–110 hours</strong> of self-paced effort. Modules 1–10 provide the foundation. Modules 11–20 form the advanced sequence for students who have completed, or are completing alongside the capstone studio described below, the threat modeling, account security, phishing, malware, browser, device, home-network, privacy-economics, backup, and incident-response work of Modules 1–10.</p>
 <h3>Audience and Prerequisites for Modules 11–20</h3>
@@ -689,6 +690,92 @@ Login email: you@example.com</pre>
   document.getElementById('consoleClose').addEventListener('click',function(){stopSpeech();dr.classList.remove('open');fab.setAttribute('aria-expanded','false');dr.setAttribute('aria-hidden','true');});
   inp.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var v=inp.value;inp.value='';send(v);});
   dr.addEventListener('click',function(){inp.focus();});
+})();
+</script>
+
+<style id="cu-academy-qa-style">
+html,body{overflow-x:hidden}
+.cu-submit table{display:block;overflow-x:auto}
+.course-visual,.visual-flow{max-width:100%}
+img{max-width:100%}
+.cu-qa-note{background:#0b1118;border:1px solid #262B31;border-radius:14px;padding:18px 22px;margin:28px 0;color:#E6EDF3}
+</style>
+<script id="cu-academy-qa">
+(function(){
+ var KIND="hub",COURSE={"title":"Cybersecurity and Privacy for Everyday Computing","price":"54.99","modules":20},done=false;
+ function shuffleQuiz(){
+  document.querySelectorAll('form.quiz').forEach(function(form){
+   if(form.dataset.cuShuffled)return; form.dataset.cuShuffled='1';
+   var correct=[];
+   form.querySelectorAll('fieldset').forEach(function(fs){
+    var labels=[].slice.call(fs.querySelectorAll('label'));
+    var exp=fs.querySelector('.explanation');
+    var m=exp?exp.innerHTML.match(/Correct answer:\s*([A-D])\./):null;
+    var orig=m?m[1]:'A';
+    // deterministic shuffle seeded by question text
+    var seed=0,t=fs.textContent; for(var i=0;i<t.length;i++)seed=(seed*31+t.charCodeAt(i))>>>0;
+    function rnd(){seed=(seed*1103515245+12345)>>>0;return seed/4294967296;}
+    for(var j=labels.length-1;j>0;j--){var k=Math.floor(rnd()*(j+1));var tmp=labels[j];labels[j]=labels[k];labels[k]=tmp;}
+    var letters=['A','B','C','D'],newCorrect='A';
+    labels.forEach(function(lab,idx){
+      var input=lab.querySelector('input'),strong=lab.querySelector('strong');
+      if(input){if(input.value===orig)newCorrect=letters[idx];input.value=letters[idx];input.checked=false;}
+      if(strong)strong.textContent=letters[idx]+'.';
+      if(exp)fs.insertBefore(lab,exp); else fs.appendChild(lab);
+    });
+    if(exp&&m)exp.innerHTML=exp.innerHTML.replace(/Correct answer:\s*[A-D]\./,'Correct answer: '+newCorrect+'.');
+    correct.push(newCorrect);
+   });
+   form.addEventListener('submit',function(ev){
+    ev.preventDefault();ev.stopImmediatePropagation();
+    var score=0;
+    correct.forEach(function(ans,i){var p=form.querySelector('input[name="q'+i+'"]:checked');if(p&&p.value===ans)score++;});
+    form.classList.add('graded');
+    var r=form.querySelector('.quiz-result');
+    if(r)r.textContent='Score: '+score+' of '+correct.length+(score/correct.length>=.7?' — mastery standard met.':' — review the explanations and retake.');
+   },true);
+  });
+ }
+ function cleanText(){
+  document.querySelectorAll('.explanation').forEach(function(e){
+    e.innerHTML=e.innerHTML.replace(/\s---\s*(<|$)/g,'$1');
+  });
+  document.querySelectorAll('h1,h2,h3').forEach(function(h){
+    if(/\bwith with\b/i.test(h.textContent))h.textContent=h.textContent.replace(/\bwith with\b/i,'with');
+  });
+ }
+ function ensureLines(){
+  var box=document.querySelector('.locked-content')||document.querySelector('main'); if(!box)return;
+  var text=box.textContent||'';
+  if(KIND==='final'&&!/40 questions|forty questions/i.test(text)){
+    var p=document.createElement('p');
+    p.textContent='This final examination contains 40 questions covering all '+COURSE.modules+' modules of '+COURSE.title+'. A score of 70% or above meets the mastery standard.';
+    var vis=box.querySelector('.course-visual');
+    if(vis&&vis.parentNode)vis.parentNode.insertBefore(p,vis.nextSibling); else box.insertBefore(p,box.firstChild);
+  }
+  if(KIND==='capstone'&&text.indexOf('$'+COURSE.price)<0){
+    var p2=document.createElement('p');
+    p2.textContent=COURSE.title+' — '+COURSE.modules+' modules, final examination, capstone and thesis. Enrollment is $'+COURSE.price+' through PayPal only.';
+    box.appendChild(p2);
+  }
+  if(KIND==='hub'&&!document.querySelector('.cu-qa-note')){
+    var sec=document.createElement('section');sec.className='cu-qa-note';
+    sec.innerHTML='<h2>Enrollment terms</h2><p>Your unique student login code remains active for <strong>12 months from enrollment</strong>. Computers Unlimited Academy awards a certificate of completion only; it is not accreditation, college credit, continuing-education units, professional certification, licensure, or state approval.</p>'
+      +(COURSE.modules?'<p>This course contains '+COURSE.modules+' modules, a 40-question final examination, and a capstone with thesis work.</p>':'');
+    box.appendChild(sec);
+  }
+ }
+ function fix(){
+  if(KIND==='hub'){ensureLines();return;}
+  if(done||!document.body.classList.contains('unlocked'))return;
+  var box=document.querySelector('.locked-content');
+  if(!box||(box.textContent||'').length<200)return;
+  done=true;shuffleQuiz();cleanText();ensureLines();
+ }
+ new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
+ var box=document.querySelector('.locked-content');
+ if(box)new MutationObserver(fix).observe(box,{childList:true});
+ fix();
 })();
 </script>
 </body></html>
