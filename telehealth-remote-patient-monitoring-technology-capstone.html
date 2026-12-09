@@ -993,4 +993,79 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  build();
 })();
 </script>
+
+<style id="cu-academy-submit-style">
+.cu-submit{background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:24px 26px;margin:28px 0}
+.cu-submit h2{margin:0 0 12px}
+.cu-submit h3{margin:22px 0 8px}
+.cu-submit p,.cu-submit li,.cu-submit td,.cu-submit th{color:#E6EDF3}
+.cu-submit ul,.cu-submit ol{margin:10px 0;padding-left:24px}
+.cu-submit li{margin:6px 0}
+.cu-submit a{color:var(--volt,#c6ff00);font-weight:700;overflow-wrap:anywhere}
+.cu-submit .cu-submit-subject{background:#16222e;border:1px solid #262B31;border-radius:10px;padding:12px 16px;font-weight:700;overflow-wrap:anywhere}
+.cu-submit table{border-collapse:collapse;width:100%;margin:12px 0}
+.cu-submit th,.cu-submit td{border:1px solid #262B31;padding:9px 12px;text-align:left;vertical-align:top}
+.cu-submit th{background:#16222e}
+.cu-submit td.cu-submit-pts{white-space:nowrap;font-weight:800;text-align:center}
+@media(max-width:640px){.cu-submit{padding:18px 16px}.cu-submit th,.cu-submit td{padding:7px 8px}}
+@media print{.cu-submit h2,.cu-submit h3{break-after:avoid;page-break-after:avoid}.cu-submit tr{break-inside:avoid;page-break-inside:avoid}}
+</style>
+<script id="cu-academy-submit">
+(function(){
+ var box=document.querySelector('.locked-content'); if(!box)return;
+ var built=false;
+ function clean(t){return (t||'').replace(/\s+/g,' ').trim();}
+ function build(){
+  if(built||!document.body.classList.contains('unlocked'))return;
+  if(clean(box.textContent).length<200)return;
+  var cert=document.getElementById('certificate');
+  if(!cert)return;
+  built=true;
+  var strong=cert.querySelector('strong');
+  var course=strong?clean(strong.textContent):'[Course]';
+  var sec=document.createElement('section');
+  sec.className='cu-submit';
+  sec.setAttribute('aria-label','Submitting your papers');
+  sec.innerHTML='<h2>Submitting your papers</h2>'
+   +'<p>Written scholarship is a formal requirement of this course. Your <strong>capstone paper</strong> and your <strong>thesis paper</strong> must be submitted for grading before the certificate is issued; neither is optional, and neither is satisfied by the module quizzes or the final examination alone. Module written analyses may also be submitted at any time for written feedback, though they carry no pass-or-fail gate.</p>'
+   +'<h3>How to submit</h3>'
+   +'<p>Email each paper, one paper per message, to <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> from your enrollment email address, using this exact subject-line format:</p>'
+   +'<p class="cu-submit-subject">CU Academy Paper — '+course+' — [Your Full Name]</p>'
+   +'<p>In the body of the message, state your full name, the course title, your enrollment email address, and the assignment being submitted (capstone paper, thesis paper, or module written analysis). Attach the paper as a <strong>PDF or Word document</strong>; if you cannot attach a file, paste the complete text into the body of the email. Retain your own copy of everything you submit.</p>'
+   +'<h3>Formatting expectations</h3>'
+   +'<ul>'
+   +'<li>Place your full name, the course title, the assignment, and the date at the head of the first page.</li>'
+   +'<li>Give the paper a title that states its subject precisely, and organize the argument under clear headings.</li>'
+   +'<li>State your central claim early and defend it; distinguish carefully among established fact, reasoned inference, professional judgment, and unresolved questions.</li>'
+   +'<li>Support every material claim with cited evidence — course material, your laboratory results and course log, measurements, or published sources — and close with a bibliography in which every source can be traced and verified.</li>'
+   +'<li>Present the work professionally: readable type, consistent spacing, and figures or tables only where they genuinely advance the argument.</li>'
+   +'</ul>'
+   +'<h3>Grading rubric — 100 points</h3>'
+   +'<table><thead><tr><th scope="col">Criterion</th><th scope="col">Points</th><th scope="col">Standard</th></tr></thead><tbody>'
+   +'<tr><td><strong>Thesis and central claim</strong></td><td class="cu-submit-pts">20</td><td>A clear, defensible position, stated early and sustained throughout the paper.</td></tr>'
+   +'<tr><td><strong>Evidence</strong></td><td class="cu-submit-pts">25</td><td>Claims supported by cited sources, measurements, laboratory results, or course material; fact separated from inference and opinion.</td></tr>'
+   +'<tr><td><strong>Reasoning</strong></td><td class="cu-submit-pts">25</td><td>Conclusions that follow from the evidence, with alternatives, counterarguments, and limitations addressed honestly.</td></tr>'
+   +'<tr><td><strong>Structure and presentation</strong></td><td class="cu-submit-pts">15</td><td>Organized, readable, professional presentation appropriate to university-level work.</td></tr>'
+   +'<tr><td><strong>Citations and bibliography</strong></td><td class="cu-submit-pts">15</td><td>Sources named, traceable, and verifiable; no invented references.</td></tr>'
+   +'</tbody></table>'
+   +'<p><strong>Seventy points is the passing standard.</strong> A grade of ninety or above earns distinction and is recorded as such in your feedback. Your grade and written comments are returned by email from computersunlimited@atomicmail.io.</p>'
+   +'<h3>Revision and resubmission</h3>'
+   +'<p>Work that falls below standard is not rejected outright. You will receive specific revision notes identifying what must be strengthened, and you may <strong>resubmit the paper once</strong> after addressing those notes. Use the same subject-line format and identify the message as a resubmission. The certificate is issued only after the capstone and thesis work meet the standard.</p>'
+   +'<h3>Academic integrity and AI disclosure</h3>'
+   +'<p>The scholarship must be your own reasoning, in your own words. Artificial-intelligence tools may be used only as this course permits — for example, to clarify a definition or to plan an outline — and any such use must be <strong>disclosed in the paper itself</strong>. The Ask Sparky AI Tutor will explain concepts and guide your reasoning; it will not write your paper, and work it produced may not be submitted as yours. Invented citations, copied text, or undisclosed AI-written work will be <strong>returned ungraded</strong>, with an explanation and one opportunity to submit original work.</p>'
+   +'<h3>Acceptance and your certificate</h3>'
+   +'<ol>'
+   +'<li>Submit the capstone paper and the thesis paper as directed above.</li>'
+   +'<li>Receive your grades and written feedback by email; revise and resubmit once if directed.</li>'
+   +'<li>Upon acceptance, you will be notified that the written requirements are satisfied.</li>'
+   +'<li>Return to this page, enter your name exactly as it should appear, and use the <strong>Print certificate</strong> button above to print your certificate of completion together with your Transcript of Studies. In the print dialog, enable “Background graphics” so the full color prints exactly as shown.</li>'
+   +'</ol>'
+   +'<p>The certificate is a Computers Unlimited Academy certificate of completion only; it is not accreditation, college credit, continuing-education units, professional certification, licensure, or state approval.</p>';
+  cert.parentNode.insertBefore(sec,cert);
+ }
+ new MutationObserver(build).observe(document.body,{attributes:true,attributeFilter:['class']});
+ new MutationObserver(build).observe(box,{childList:true});
+ build();
+})();
+</script>
 </body></html>
