@@ -801,8 +801,11 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 @media(max-width:760px){.certificate{padding:38px 24px 30px!important}.certificate .cu-cert-title{font-size:33px}.certificate .cu-cert-name-print{font-size:46px}.certificate .cu-cert-course{font-size:38px}.certificate .cu-cert-bottom{grid-template-columns:1fr;justify-items:center}.certificate .cu-cert-corner{width:70px;height:70px}}
 @media print{
  @page{margin:13mm}
- @page cu-cert{size:landscape;margin:0}
- @page cu-transcript{size:portrait;margin:0}
+ /* Real-printer fix (Dec 9, 2026): margin:0 + height:100vh overflowed the
+    DeskJet printable area and added a blank 3rd sheet. Keep a real page
+    margin and size both sheets below the full page height. */
+ @page cu-cert{size:landscape;margin:6mm}
+ @page cu-transcript{size:portrait;margin:6mm}
  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
  html,body{background:#0B0E11!important;color:#E6EDF3!important}
  nav,footer,.console-fab,.console-drawer,.gate-box,.module-nav,.no-print,.cu-listen,.cu-print-bar,#cu-flow-bg,#cu-flow-shade,.complete-box,.quiz button{display:none!important}
@@ -817,8 +820,8 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  img{max-width:100%!important}
  .visual-grid img{filter:none!important}
  html,body{margin:0!important;padding:0!important}
- body.cu-print-cert .cu-cert-ancestor{margin:0!important;padding:0!important;max-width:none!important;width:auto!important}
- .certificate{page:cu-cert;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:100vh!important;max-height:100vh!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;justify-content:center!important;background:radial-gradient(ellipse at 50% 38%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:26px 54px 18px!important;margin:0!important}
+ body.cu-print-cert .cu-cert-ancestor{margin:0!important;padding:0!important;max-width:none!important;width:auto!important;height:auto!important;min-height:0!important;background:#fdf8ea!important}
+ .certificate{page:cu-cert;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:calc(100vh - 16mm)!important;max-height:calc(100vh - 16mm)!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;justify-content:center!important;background:radial-gradient(ellipse at 50% 38%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:26px 54px 18px!important;margin:0!important}
  .certificate .cu-cert-school{font-size:19px!important;margin:0 0 2px!important}
  .certificate .cu-cert-title{font-size:37px!important}
  .certificate .cu-cert-title .cu-cert-of{font-size:31px!important}
@@ -843,21 +846,22 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  .lesson .certificate .cu-cert-status{color:#6d5a33!important}
  .lesson .certificate .cu-cert-fine{color:#7a6538!important}
  .certificate input{display:none!important}
+ html:has(body.cu-print-cert),body.cu-print-cert{background:#fdf8ea!important}
  body.cu-print-cert *:not(.cu-cert-ancestor):not(.certificate):not(.certificate *):not(.cu-transcript):not(.cu-transcript *){display:none!important}
- body.cu-print-cert .certificate{break-after:page;page-break-after:always}
  body.cu-print-cert .certificate input,body.cu-print-cert .certificate #printCertificate{display:none!important}
- .cu-transcript{page:cu-transcript;break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:100vh!important;max-height:100vh!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;background:radial-gradient(ellipse at 50% 30%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:10px 30px 8px!important;margin:0!important}
- .cu-transcript .cu-tr-title{font-size:21px!important;margin:0!important}
+ .cu-transcript{page:cu-transcript;break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:calc(100vh - 16mm)!important;max-height:calc(100vh - 16mm)!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;background:radial-gradient(ellipse at 50% 30%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:10px 30px 8px!important;margin:0!important}
+ .cu-transcript .cu-tr-title{font-size:19px!important;margin:0!important}
  .cu-transcript .cu-tr-school{font-size:14px!important;margin:0!important}
  .cu-transcript .cu-tr-student{font-size:14px!important;margin:0!important}
  .cu-transcript .cu-tr-student .cu-tr-name{font-size:21px!important}
  .cu-transcript .cu-tr-course{font-size:15px!important;margin:0 auto!important}
  .cu-transcript .cu-tr-date{font-size:12px!important;margin:2px 0 0!important}
- .cu-transcript .cu-tr-list{margin:8px 4px 0!important;flex:1 1 auto!important;align-content:start!important;columns:auto!important;display:grid!important;grid-template-columns:1fr 1fr!important;column-gap:28px!important}
- .cu-transcript .cu-tr-list li{font-size:9px!important;line-height:1.15!important;padding:.6px 0!important}
+ .cu-transcript .cu-tr-list{margin:6px 4px 0!important;flex:1 1 auto!important;min-height:0!important;overflow:hidden!important;align-content:start!important;columns:auto!important;display:grid!important;grid-template-columns:1fr 1fr!important;column-gap:28px!important}
+ .cu-transcript .cu-tr-list li{font-size:7px!important;line-height:1.03!important;padding:.3px 0!important}
  .cu-transcript .cu-tr-bottom{margin:16px 18px 0!important}
- .cu-transcript .cu-cert-seal{width:40px!important;height:40px!important}
- .cu-transcript .cu-cert-seal .cu-cert-seal-cu{font-size:19px!important}
+ .cu-transcript .cu-cert-seal{width:34px!important;height:34px!important}
+ .cu-transcript .cu-cert-seal .cu-cert-seal-cu{font-size:16px!important}
+ .cu-transcript .cu-cert-seal .cu-cert-seal-word{font-size:6.5px!important;letter-spacing:1px!important}
  .cu-transcript .cu-tr-date-print{font-size:16px!important;padding-bottom:2px!important}
  .cu-transcript .cu-tr-label{font-size:10px!important;margin-top:3px!important}
  .cu-transcript .cu-tr-signature{font-size:20px!important}
@@ -1042,7 +1046,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   var isCert=!!document.getElementById('certificate');
   bar.innerHTML='<button type="button" data-act="print">🖨 Print this page</button>'
    +(isCert?'<button type="button" data-act="cert">🖨 Print certificate</button>':'')
-   +'<span class="cu-print-note">Full-color printing. In the print dialog, enable “Background graphics” so colors print exactly as shown.</span>';
+   +'<span class="cu-print-note">Full-color printing. In the print dialog, set Margins to “Minimum” and enable “Background graphics” so the certificate and transcript print on exactly two sheets, in full color.</span>';
   box.parentNode.insertBefore(bar,box);
   bar.querySelector('[data-act=print]').addEventListener('click',function(){document.body.classList.remove('cu-print-cert');window.print();});
   var cb=bar.querySelector('[data-act=cert]');
@@ -1119,7 +1123,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
    +'<li>Submit the capstone paper and the thesis paper as directed above.</li>'
    +'<li>Receive your grades and written feedback by email; revise and resubmit once if directed.</li>'
    +'<li>Upon acceptance, you will be notified that the written requirements are satisfied.</li>'
-   +'<li>Return to this page, enter your name exactly as it should appear, and use the <strong>Print certificate</strong> button above to print your certificate of completion together with your Transcript of Studies. In the print dialog, enable “Background graphics” so the full color prints exactly as shown.</li>'
+   +'<li>Return to this page, enter your name exactly as it should appear, and use the <strong>Print certificate</strong> button above to print your certificate of completion together with your Transcript of Studies. In the print dialog, set Margins to “Minimum” and enable “Background graphics” so the certificate and transcript print on exactly two sheets, in full color.</li>'
    +'</ol>'
    +'<p>The certificate is a Computers Unlimited Academy certificate of completion only; it is not accreditation, college credit, continuing-education units, professional certification, licensure, or state approval.</p>';
   cert.parentNode.insertBefore(sec,cert);
