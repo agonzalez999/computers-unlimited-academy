@@ -995,7 +995,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
 <script id="cu-academy-module-art">
 (function(){
- var IMGS=[{"src":"module-art/hl-smartwatch.jpg","alt":"Smartwatch health tracking — illustration for Patient-Generated, Device, and Operational Data","caption":"For “Patient-Generated, Device, and Operational Data”: smartwatch health tracking in its real-world context."},{"src":"module-art/hl-phone-hand.jpg","alt":"Hand holding smartphone — illustration for Patient-Generated, Device, and Operational Data","caption":"Hand holding smartphone — the working setting behind “Patient-Generated, Device, and Operational Data.”"},{"src":"module-art/hl-blood-pressure.jpg","alt":"Home blood pressure monitor — illustration for Patient-Generated, Device, and Operational Data","caption":"The home blood pressure monitor side of “Patient-Generated, Device, and Operational Data.”"}],HOME="medical-data-analytics.html",done=false;
+ var IMGS=[{"file":"hl-smartwatch.jpg","part":8,"alt":"Smartwatch health tracking — illustration for Patient-Generated, Device, and Operational Data","caption":"For “Patient-Generated, Device, and Operational Data”: smartwatch health tracking in its real-world context."},{"file":"hl-phone-hand.jpg","part":7,"alt":"Hand holding smartphone — illustration for Patient-Generated, Device, and Operational Data","caption":"Hand holding smartphone — the working setting behind “Patient-Generated, Device, and Operational Data.”"},{"file":"hl-blood-pressure.jpg","part":4,"alt":"Home blood pressure monitor — illustration for Patient-Generated, Device, and Operational Data","caption":"The home blood pressure monitor side of “Patient-Generated, Device, and Operational Data.”"}],HOME="medical-data-analytics.html",done=false;
  function fix(){
   document.querySelectorAll('a').forEach(function(a){
     if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
@@ -1003,12 +1003,26 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   if(done||!document.body.classList.contains('unlocked'))return;
   var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
   done=true;
-  grid.innerHTML=IMGS.map(function(im){
+  var nodes=IMGS.map(function(im){
     var d=document.createElement('div');
     var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
-    img.src=im.src;img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
-    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);return d.innerHTML;
-  }).join('');
+    img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);
+    return{html:d.innerHTML,file:im.file,part:im.part};
+  });
+  grid.innerHTML=nodes.map(function(n){return n.html;}).join('');
+  var els=grid.querySelectorAll('img');
+  var parts=[...new Set(nodes.map(function(n){return n.part;}))];
+  Promise.all(parts.map(function(p){
+    return fetch('module-art-data/part-'+p+'.json',{cache:'force-cache'})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .catch(function(){return {};});
+  })).then(function(maps){
+    var map=Object.assign.apply(null,[{}].concat(maps));
+    nodes.forEach(function(n,i){
+      if(map[n.file])els[i].src='data:image/'+(/\.png$/i.test(n.file)?'png':'jpeg')+';base64,'+map[n.file];
+    });
+  });
  }
  new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
  var box=document.querySelector('.locked-content');
