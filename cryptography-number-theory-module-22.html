@@ -396,7 +396,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   var ctx=canvas.getContext('2d');
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var W=0,H=0,DPR=1,streams=[],nodes=[],last=0,running=true;
-  var glyphs=['01','10','1010','0101','0xC6','0xFF','CPU','GPU','RAM','NVMe','PCIe','USB','LAN','AI','CU','72H','OK','SYS','BOOT','CORE','CACHE','BUS','I/O','NET','DATA','SYNC','VOLT','{ }','</>','=>','::','++','--'];
+  var glyphs=['mod','PRIME','AES','HASH','RSA','SIGN','KEY','CIPHER','{ }','</>','=>','::','++','--','01','10','OK','CU','AI','Σ'];
   function rand(a,b){return a+Math.random()*(b-a)}
   function build(){
     DPR=Math.min(window.devicePixelRatio||1,1.5);
@@ -595,7 +595,11 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 </script>
 
 <style id="cu-academy-listen-style">
-.cu-listen{position:static;width:auto;max-width:100%;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:14px 16px;margin:0 0 18px}
+.cu-listen{position:fixed;right:16px;top:110px;width:min(430px,calc(100vw - 32px));z-index:60;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:14px 16px;margin:0;box-shadow:0 12px 36px rgba(0,0,0,.45)}
+.cu-listen.cu-listen-min{width:auto}
+.cu-listen.cu-listen-min>*:not([data-act=min]){display:none}
+@media(max-width:1100px){.cu-listen{width:min(360px,calc(100vw - 32px))}}
+@media(max-width:700px){.cu-listen{position:static;width:auto;max-width:100%;margin:0 0 18px;box-shadow:none}.cu-listen.cu-listen-min{width:auto}.cu-listen [data-act=min]{display:none}}
 .cu-listen button{background:#16222e;color:#E2ECF3;border:1px solid var(--volt-dim,#5a6b00);border-radius:10px;padding:10px 16px;font-size:16px;cursor:pointer}
 .cu-listen button:hover,.cu-listen button:focus-visible{background:var(--volt,#c6ff00);color:#0b1118}
 .cu-listen select{background:#16222e;color:#E2ECF3;border:1px solid var(--volt-dim,#5a6b00);border-radius:10px;padding:10px;font-size:16px}
@@ -673,10 +677,26 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   bar.innerHTML='<button type="button" data-act="toggle">▶ Listen</button>'
    +'<button type="button" data-act="stop">⏹ Stop</button>'
    +'<label>Speed <select data-act="rate"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>'
-   +'<span class="cu-listen-status">Hear this page read aloud.</span>';
+   +'<span class="cu-listen-status">Hear this page read aloud.</span>'
+   +'<button type="button" data-act="min" aria-label="Minimize listen bar" title="Minimize">–</button>';
   box.parentNode.insertBefore(bar,box);
+  // Sit below the page heading (never over it), then stay fixed while scrolling.
+  var place=function(){
+    if(window.innerWidth<=700){bar.style.top='';return;}
+    var h=document.querySelector('.cu-print-bar')||document.querySelector('h1');
+    var y=h?h.getBoundingClientRect().bottom+window.scrollY+16:110;
+    bar.style.top=Math.max(96,Math.min(380,y-window.scrollY))+'px';
+  };
+  place();
+  setTimeout(place,350);
+  window.addEventListener('resize',function(){if(window.scrollY<10)place();});
   bar.querySelector('[data-act=toggle]').addEventListener('click',toggle);
   bar.querySelector('[data-act=stop]').addEventListener('click',function(){stop();status('Stopped.');});
+  bar.querySelector('[data-act=min]').addEventListener('click',function(){
+    var min=bar.classList.toggle('cu-listen-min');
+    this.textContent=min?'▶ Listen':'–';
+    this.setAttribute('aria-label',min?'Expand listen bar':'Minimize listen bar');
+  });
   bar.querySelector('[data-act=rate]').addEventListener('change',function(e){
     rate=parseFloat(e.target.value)||1;
     if(playing&&!paused){suppress=true;speechSynthesis.cancel();speakNext();}
