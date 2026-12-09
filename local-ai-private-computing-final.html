@@ -688,8 +688,6 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 })();
 </script>
 
-
-
 <style id="cu-academy-print-style">
 .cu-print-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:14px 16px;margin:0 0 22px}
 .cu-print-bar button{background:var(--volt,#c6ff00);color:#0b1118;border:none;border-radius:10px;padding:11px 20px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit}
@@ -736,10 +734,47 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 .lesson .certificate .cu-cert-status{color:#6d5a33}
 .lesson .certificate .cu-cert-fine{color:#7a6538}
 .certificate #printCertificate{margin-top:20px}
+
+/* ---- Transcript of Studies addendum: matching cream/gold ---- */
+.cu-transcript{position:relative;background:radial-gradient(ellipse at 50% 30%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%);color:#4a3a1f;border:3px solid #b08a3e;outline:1px solid #d9bc7a;outline-offset:-11px;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28),0 10px 34px rgba(0,0,0,.45);border-radius:4px;padding:46px 54px 36px;margin:28px 0 0;text-align:center;font-family:"Cormorant Garamond",Georgia,"Palatino Linotype","Book Antiqua",serif}
+.cu-transcript .cu-cert-corner{position:absolute;width:88px;height:88px;color:#b08a3e;pointer-events:none}
+.cu-transcript .cu-cert-corner.tl{top:12px;left:12px}.cu-transcript .cu-cert-corner.tr{top:12px;right:12px;transform:scaleX(-1)}
+.cu-transcript .cu-cert-corner.bl{bottom:12px;left:12px;transform:scaleY(-1)}.cu-transcript .cu-cert-corner.br{bottom:12px;right:12px;transform:scale(-1,-1)}
+.cu-transcript .cu-tr-school{font-size:21px;font-weight:600;letter-spacing:5px;color:#3d2f18;text-transform:uppercase;margin:0 0 4px}
+.cu-transcript .cu-tr-title{font-size:38px;font-weight:600;letter-spacing:3px;color:#a67c2e;text-transform:uppercase;margin:0;line-height:1.15}
+.cu-transcript .cu-cert-divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px auto 14px;color:#b08a3e}
+.cu-transcript .cu-cert-divider .cu-cert-rule{height:1px;width:150px;background:linear-gradient(90deg,transparent,#b08a3e)}
+.cu-transcript .cu-cert-divider .cu-cert-rule.r{background:linear-gradient(90deg,#b08a3e,transparent)}
+.cu-transcript .cu-tr-student{font-size:19px;color:#4a3a1f;margin:0}
+.cu-transcript .cu-tr-student .cu-tr-name{font-family:"Great Vibes","Brush Script MT","Segoe Script",cursive;font-size:36px;color:#a67c2e}
+.cu-transcript .cu-tr-course{font-size:20px;font-weight:600;color:#3d2f18;margin:2px auto 0;max-width:760px}
+.cu-transcript .cu-tr-date{font-size:16.5px;letter-spacing:2px;text-transform:uppercase;color:#6d5a33;margin:6px 0 0}
+.cu-transcript .cu-tr-list{columns:2;column-gap:44px;text-align:left;margin:22px 6px 0;padding:0;list-style:none}
+.cu-transcript .cu-tr-list li{break-inside:avoid;page-break-inside:avoid;font-size:16.5px;line-height:1.42;color:#4a3a1f;padding:3.5px 0;border-bottom:1px dotted rgba(176,138,62,.45)}
+.cu-transcript .cu-tr-list .cu-tr-num{font-weight:700;color:#a67c2e;white-space:nowrap}
+.cu-transcript .cu-tr-list li.cu-tr-final{font-weight:700;color:#3d2f18}
+.cu-transcript .cu-tr-bottom{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:22px;margin:28px 18px 0}
+.cu-transcript .cu-tr-datebox{text-align:center}
+.cu-transcript .cu-tr-date-print{display:block;font-size:23px;font-weight:600;letter-spacing:2px;border-bottom:1px dotted #b08a3e;padding-bottom:5px}
+.cu-transcript .cu-tr-label{font-size:13.5px;font-weight:600;letter-spacing:4px;text-transform:uppercase;margin-top:7px;color:#4a3a1f}
+.cu-transcript .cu-cert-seal{width:96px;height:96px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#6d5216;background:radial-gradient(circle at 50% 34%,#f6e3ae 0%,#e3c476 52%,#b08a3e 100%);border:2px solid #8a6a2a;box-shadow:inset 0 0 0 5px rgba(253,248,234,.55),inset 0 0 0 7px #a67c2e;margin:0 auto}
+.cu-transcript .cu-cert-seal .cu-cert-seal-cu{font-family:"Great Vibes","Brush Script MT","Segoe Script",cursive;font-size:31px;line-height:1;color:#6d5216}
+.cu-transcript .cu-cert-seal .cu-cert-seal-word{font-size:10.5px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-top:3px}
+.cu-transcript .cu-cert-seal .cu-cert-seal-star{font-size:11px;margin-top:2px}
+.cu-transcript .cu-tr-sig{text-align:center}
+.cu-transcript .cu-tr-signature{font-family:"Great Vibes","Brush Script MT","Segoe Script",cursive;font-size:36px;line-height:1.15;color:#3d2f18;border-bottom:1px dotted #b08a3e;padding-bottom:2px}
+.cu-transcript .cu-tr-fine{font-size:13px;color:#7a6538;max-width:780px;margin:18px auto 0;line-height:1.5}
+.lesson .cu-transcript p,.lesson .cu-transcript li,.lesson .cu-transcript div,.lesson .cu-transcript span{color:#4a3a1f!important}
+.lesson .cu-transcript .cu-tr-school,.lesson .cu-transcript .cu-tr-course,.lesson .cu-transcript li.cu-tr-final{color:#3d2f18!important}
+.lesson .cu-transcript .cu-tr-title,.lesson .cu-transcript .cu-tr-name,.lesson .cu-transcript .cu-tr-num{color:#a67c2e!important}
+.lesson .cu-transcript .cu-tr-date{color:#6d5a33!important}
+.lesson .cu-transcript .cu-tr-fine{color:#7a6538!important}
+@media(max-width:760px){.cu-transcript{padding:36px 24px 28px}.cu-transcript .cu-tr-list{columns:1}.cu-transcript .cu-tr-bottom{grid-template-columns:1fr;justify-items:center}}
 @media(max-width:760px){.certificate{padding:38px 24px 30px!important}.certificate .cu-cert-title{font-size:33px}.certificate .cu-cert-name-print{font-size:46px}.certificate .cu-cert-course{font-size:38px}.certificate .cu-cert-bottom{grid-template-columns:1fr;justify-items:center}.certificate .cu-cert-corner{width:70px;height:70px}}
 @media print{
  @page{margin:13mm}
- @page cu-cert{size:landscape;margin:8mm}
+ @page cu-cert{size:landscape;margin:0}
+ @page cu-transcript{size:portrait;margin:0}
  *{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
  html,body{background:#0B0E11!important;color:#E6EDF3!important}
  nav,footer,.console-fab,.console-drawer,.gate-box,.module-nav,.no-print,.cu-listen,.cu-print-bar,#cu-flow-bg,#cu-flow-shade,.complete-box,.quiz button{display:none!important}
@@ -753,7 +788,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  figure,.visual-grid figure,.quiz fieldset,blockquote,table,.visual-flow{break-inside:avoid;page-break-inside:avoid}
  img{max-width:100%!important}
  .visual-grid img{filter:none!important}
- .certificate{page:cu-cert;break-inside:avoid;page-break-inside:avoid;background:radial-gradient(ellipse at 50% 38%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:42px 54px 30px!important}
+ .certificate{page:cu-cert;break-inside:avoid;page-break-inside:avoid;background:radial-gradient(ellipse at 50% 38%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:64px 76px 48px!important;margin:0!important}
  .certificate p,.certificate div{color:inherit}
  .lesson .certificate p,.lesson .certificate h3{color:inherit!important}
  .lesson .certificate .cu-cert-school,.lesson .certificate .cu-cert-awarded,.lesson .certificate .cu-cert-for{color:#3d2f18!important}
@@ -761,14 +796,19 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  .lesson .certificate .cu-cert-status{color:#6d5a33!important}
  .lesson .certificate .cu-cert-fine{color:#7a6538!important}
  .certificate input{display:none!important}
- body.cu-print-cert *{visibility:hidden!important}
- body.cu-print-cert .certificate,body.cu-print-cert .certificate *{visibility:visible!important}
- body.cu-print-cert .certificate{position:absolute!important;left:0;right:0;top:0;margin:0!important}
- body.cu-print-cert .certificate input,body.cu-print-cert .certificate #printCertificate{visibility:hidden!important}
+ body.cu-print-cert *:not(.cu-cert-ancestor):not(.certificate):not(.certificate *):not(.cu-transcript):not(.cu-transcript *){display:none!important}
+ body.cu-print-cert .certificate{break-after:page;page-break-after:always}
+ body.cu-print-cert .certificate input,body.cu-print-cert .certificate #printCertificate{display:none!important}
+ .cu-transcript{page:cu-transcript;break-before:page;page-break-before:always;background:radial-gradient(ellipse at 50% 30%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28)!important;padding:56px 62px 44px!important;margin:0!important}
+ .lesson .cu-transcript p,.lesson .cu-transcript li{color:#4a3a1f!important}
+ .lesson .cu-transcript .cu-tr-school,.lesson .cu-transcript .cu-tr-course,.lesson .cu-transcript li.cu-tr-final{color:#3d2f18!important}
+ .lesson .cu-transcript .cu-tr-title,.lesson .cu-transcript .cu-tr-name,.lesson .cu-transcript .cu-tr-num{color:#a67c2e!important}
+ .lesson .cu-transcript .cu-tr-fine{color:#7a6538!important}
 }
 </style>
 <script id="cu-academy-print">
 (function(){
+ var CU_MODULES=[];
  var box=document.querySelector('.locked-content'); if(!box)return;
  var bar=null,certReady=false;
  function clean(t){return (t||'').replace(/\s+/g,' ').trim();}
@@ -784,8 +824,22 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
    var mm=String(v.getMonth()+1).padStart(2,'0'),dd=String(v.getDate()).padStart(2,'0');
    datePrint.textContent=mm+'.'+dd+'.'+v.getFullYear();
   }
+  var tr=document.querySelector('.cu-transcript');
+  if(tr){
+   var tn=tr.querySelector('.cu-tr-name');
+   if(tn)tn.textContent=(input&&clean(input.value))||'Student Name';
+   var td=tr.querySelector('.cu-tr-date-print');
+   if(td&&datePrint)td.textContent=datePrint.textContent;
+   var tdate=tr.querySelector('.cu-tr-date span');
+   if(tdate&&datePrint)tdate.textContent=datePrint.textContent;
+  }
  }
- function printCert(){syncCert();document.body.classList.add('cu-print-cert');window.print();}
+ function printCert(){
+  syncCert();
+  var cert=document.getElementById('certificate');
+  if(cert){var n=cert.parentElement;while(n){n.classList.add('cu-cert-ancestor');n=n.parentElement;}}
+  document.body.classList.add('cu-print-cert');window.print();
+ }
  window.addEventListener('afterprint',function(){document.body.classList.remove('cu-print-cert');});
  function corner(cls){
   var s=document.createElementNS('http://www.w3.org/2000/svg','svg');
@@ -864,7 +918,58 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
    cert.appendChild(btn);
    btn.addEventListener('click',printCert);
   }
+  buildTranscript(cert,courseTitle);
   syncCert();
+ }
+ function buildTranscript(cert,courseTitle){
+  if(!CU_MODULES.length||document.querySelector('.cu-transcript'))return;
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e;}
+  var tr=el('section','cu-transcript');
+  tr.setAttribute('aria-label','Transcript of Studies');
+  ['tl','tr','bl','br'].forEach(function(c){tr.appendChild(corner(c));});
+  tr.appendChild(el('p','cu-tr-school','Computers Unlimited Academy'));
+  tr.appendChild(el('h3','cu-tr-title','Transcript of Studies'));
+  tr.appendChild(divider());
+  var stu=el('p','cu-tr-student');
+  stu.appendChild(document.createTextNode('This transcript records the studies of '));
+  stu.appendChild(el('span','cu-tr-name','Student Name'));
+  tr.appendChild(stu);
+  tr.appendChild(el('p','cu-tr-course',courseTitle));
+  var dt=el('p','cu-tr-date');
+  dt.appendChild(document.createTextNode('Date of completion: '));
+  dt.appendChild(el('span','',''));
+  tr.appendChild(dt);
+  var list=el('ol','cu-tr-list');
+  CU_MODULES.forEach(function(title,i){
+   var li=el('li');
+   li.appendChild(el('span','cu-tr-num','Module '+(i+1)+' — '));
+   li.appendChild(document.createTextNode(title));
+   list.appendChild(li);
+  });
+  [['Final Examination','Comprehensive forty-question final examination'],
+   ['Capstone and Thesis','Capstone project, thesis studio, and bibliography']].forEach(function(pair){
+   var li=el('li','cu-tr-final');
+   li.appendChild(el('span','cu-tr-num',pair[0]+' — '));
+   li.appendChild(document.createTextNode(pair[1]));
+   list.appendChild(li);
+  });
+  tr.appendChild(list);
+  var bottom=el('div','cu-tr-bottom');
+  var dateBox=el('div','cu-tr-datebox');
+  dateBox.appendChild(el('span','cu-tr-date-print',''));
+  dateBox.appendChild(el('div','cu-tr-label','Date'));
+  bottom.appendChild(dateBox);
+  var seal=el('div','cu-cert-seal');
+  seal.innerHTML='<span class="cu-cert-seal-cu">CU</span><span class="cu-cert-seal-word">Academy</span><span class="cu-cert-seal-star">★</span>';
+  bottom.appendChild(seal);
+  var sig=el('div','cu-tr-sig');
+  sig.appendChild(el('div','cu-tr-signature','Anthony Gonzalez'));
+  sig.appendChild(el('div','cu-tr-label','Anthony Gonzalez, Founder'));
+  bottom.appendChild(sig);
+  tr.appendChild(bottom);
+  tr.appendChild(divider());
+  tr.appendChild(el('p','cu-tr-fine','Computers Unlimited Academy certificate of completion only. Not accreditation, college credit, CEUs, professional certification, licensure, or state approval.'));
+  cert.parentNode.insertBefore(tr,cert.nextSibling);
  }
  function build(){
   if(bar||!document.body.classList.contains('unlocked'))return;
@@ -883,6 +988,117 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  new MutationObserver(build).observe(document.body,{attributes:true,attributeFilter:['class']});
  new MutationObserver(build).observe(box,{childList:true});
  build();
+})();
+</script>
+
+<style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
+<script id="cu-academy-module-art">
+(function(){
+ var IMGS=[{"src":"module-art/swb-exam-hall.jpg","alt":"A historic classroom examination","caption":"A historic classroom examination; keep it in mind while working through Local AI and Private Computing — final examination."},{"src":"module-art/swb-solar-panels.jpg","alt":"Solar panels in a field","caption":"Solar panels in a field, shown here as a reference for Local AI and Private Computing — final examination."},{"src":"module-art/swb-voice-assistant.jpg","alt":"A smart speaker for voice commands","caption":"A smart speaker for voice commands, shown here as a reference for Local AI and Private Computing — final examination."}],HOME="local-ai-private-computing.html",done=false;
+ function fix(){
+  document.querySelectorAll('a').forEach(function(a){
+    if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
+  });
+  if(done||!document.body.classList.contains('unlocked'))return;
+  var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
+  done=true;
+  grid.innerHTML=IMGS.map(function(im){
+    var d=document.createElement('div');
+    var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
+    img.src=im.src;img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);return d.innerHTML;
+  }).join('');
+ }
+ new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
+ var box=document.querySelector('.locked-content');
+ if(box)new MutationObserver(fix).observe(box,{childList:true});
+ fix();
+})();
+</script>
+
+<style id="cu-academy-qa-style">
+html,body{overflow-x:hidden}
+.cu-submit table{display:block;overflow-x:auto}
+.course-visual,.visual-flow{max-width:100%}
+img{max-width:100%}
+.cu-qa-note{background:#0b1118;border:1px solid #262B31;border-radius:14px;padding:18px 22px;margin:28px 0;color:#E6EDF3}
+</style>
+<script id="cu-academy-qa">
+(function(){
+ var KIND="final",COURSE={"title":"Local AI and Private Computing","price":"54.99","modules":20},done=false;
+ function shuffleQuiz(){
+  document.querySelectorAll('form.quiz').forEach(function(form){
+   if(form.dataset.cuShuffled)return; form.dataset.cuShuffled='1';
+   var correct=[];
+   form.querySelectorAll('fieldset').forEach(function(fs){
+    var labels=[].slice.call(fs.querySelectorAll('label'));
+    var exp=fs.querySelector('.explanation');
+    var m=exp?exp.innerHTML.match(/Correct answer:\s*([A-D])\./):null;
+    var orig=m?m[1]:'A';
+    // deterministic shuffle seeded by question text
+    var seed=0,t=fs.textContent; for(var i=0;i<t.length;i++)seed=(seed*31+t.charCodeAt(i))>>>0;
+    function rnd(){seed=(seed*1103515245+12345)>>>0;return seed/4294967296;}
+    for(var j=labels.length-1;j>0;j--){var k=Math.floor(rnd()*(j+1));var tmp=labels[j];labels[j]=labels[k];labels[k]=tmp;}
+    var letters=['A','B','C','D'],newCorrect='A';
+    labels.forEach(function(lab,idx){
+      var input=lab.querySelector('input'),strong=lab.querySelector('strong');
+      if(input){if(input.value===orig)newCorrect=letters[idx];input.value=letters[idx];input.checked=false;}
+      if(strong)strong.textContent=letters[idx]+'.';
+      if(exp)fs.insertBefore(lab,exp); else fs.appendChild(lab);
+    });
+    if(exp&&m)exp.innerHTML=exp.innerHTML.replace(/Correct answer:\s*[A-D]\./,'Correct answer: '+newCorrect+'.');
+    correct.push(newCorrect);
+   });
+   form.addEventListener('submit',function(ev){
+    ev.preventDefault();ev.stopImmediatePropagation();
+    var score=0;
+    correct.forEach(function(ans,i){var p=form.querySelector('input[name="q'+i+'"]:checked');if(p&&p.value===ans)score++;});
+    form.classList.add('graded');
+    var r=form.querySelector('.quiz-result');
+    if(r)r.textContent='Score: '+score+' of '+correct.length+(score/correct.length>=.7?' — mastery standard met.':' — review the explanations and retake.');
+   },true);
+  });
+ }
+ function cleanText(){
+  document.querySelectorAll('.explanation').forEach(function(e){
+    e.innerHTML=e.innerHTML.replace(/\s---\s*(<|$)/g,'$1');
+  });
+  document.querySelectorAll('h1,h2,h3').forEach(function(h){
+    if(/\bwith with\b/i.test(h.textContent))h.textContent=h.textContent.replace(/\bwith with\b/i,'with');
+  });
+ }
+ function ensureLines(){
+  var box=document.querySelector('.locked-content')||document.querySelector('main'); if(!box)return;
+  var text=box.textContent||'';
+  if(KIND==='final'&&!/40 questions|forty questions/i.test(text)){
+    var p=document.createElement('p');
+    p.textContent='This final examination contains 40 questions covering all '+COURSE.modules+' modules of '+COURSE.title+'. A score of 70% or above meets the mastery standard.';
+    var vis=box.querySelector('.course-visual');
+    if(vis&&vis.parentNode)vis.parentNode.insertBefore(p,vis.nextSibling); else box.insertBefore(p,box.firstChild);
+  }
+  if(KIND==='capstone'&&text.indexOf('$'+COURSE.price)<0){
+    var p2=document.createElement('p');
+    p2.textContent=COURSE.title+' — '+COURSE.modules+' modules, final examination, capstone and thesis. Enrollment is $'+COURSE.price+' through PayPal only.';
+    box.appendChild(p2);
+  }
+  if(KIND==='hub'&&!document.querySelector('.cu-qa-note')){
+    var sec=document.createElement('section');sec.className='cu-qa-note';
+    sec.innerHTML='<h2>Enrollment terms</h2><p>Your unique student login code remains active for <strong>12 months from enrollment</strong>. Computers Unlimited Academy awards a certificate of completion only; it is not accreditation, college credit, continuing-education units, professional certification, licensure, or state approval.</p>'
+      +(COURSE.modules?'<p>This course contains '+COURSE.modules+' modules, a 40-question final examination, and a capstone with thesis work.</p>':'');
+    box.appendChild(sec);
+  }
+ }
+ function fix(){
+  if(KIND==='hub'){ensureLines();return;}
+  if(done||!document.body.classList.contains('unlocked'))return;
+  var box=document.querySelector('.locked-content');
+  if(!box||(box.textContent||'').length<200)return;
+  done=true;shuffleQuiz();cleanText();ensureLines();
+ }
+ new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
+ var box=document.querySelector('.locked-content');
+ if(box)new MutationObserver(fix).observe(box,{childList:true});
+ fix();
 })();
 </script>
 </body></html>
