@@ -620,6 +620,84 @@
           "wrappedKey": "LYw52xdzuIkOask5iFvOVqDVLBYt3I+NwJ9CjSiL4CoLx4lsAX5TdCpLmlIc1hSR"
         }
       ]
+    },
+    "health-information-systems-electronic-health-records": {
+      "students": [
+        {
+          "id": "SSCEDU",
+          "course": "health-information-systems-electronic-health-records",
+          "expires": "2036-12-06T05:17:52.657Z",
+          "iterations": 600000,
+          "salt": "YxLo++6Oa231UITGVp5+9Q==",
+          "iv": "JFkBdrUwNhzEkLBm",
+          "wrappedKey": "gfgh263Yr9s+1ihFxW5bGZyLbSACUlKC4BuY2UYGFXS157AQ9mBT8q017Z74ZwMX"
+        }
+      ]
+    },
+    "healthcare-cybersecurity-hipaa-privacy": {
+      "students": [
+        {
+          "id": "6UM6X8",
+          "course": "healthcare-cybersecurity-hipaa-privacy",
+          "expires": "2036-12-06T05:17:52.941Z",
+          "iterations": 600000,
+          "salt": "aNaremzYLoXJYkrdmXx1bw==",
+          "iv": "OZb93YdD60Ci/1jf",
+          "wrappedKey": "22awaOiGDMxaqvsrsZiHlIJlVyfbMl7o98JlVkNph0AMBrtes884ztTkE27ZQ/Kq"
+        }
+      ]
+    },
+    "ai-in-healthcare": {
+      "students": [
+        {
+          "id": "CMRE4E",
+          "course": "ai-in-healthcare",
+          "expires": "2036-12-06T05:17:53.198Z",
+          "iterations": 600000,
+          "salt": "MQrZ2VfbyWLu6CgU+mui1A==",
+          "iv": "4WmvuGHTSOjHvHmw",
+          "wrappedKey": "eOCJfsLY1nPi+n3npgaPcRcKWbZqZyMKFwJUMAIEwbZaR/2LIX/haPuwIEajLrgL"
+        }
+      ]
+    },
+    "medical-data-analytics": {
+      "students": [
+        {
+          "id": "W25AJ7",
+          "course": "medical-data-analytics",
+          "expires": "2036-12-06T05:17:53.446Z",
+          "iterations": 600000,
+          "salt": "5St8ENP+LkMk8OWZ2/TeUQ==",
+          "iv": "rdQH8tiMlmB/moXN",
+          "wrappedKey": "KMF9xer0Q0yy/JZVEc7+CrEmG6XtAafFHBM0Tnz4G/H/HfWBXyjB51OwV2LnCeHb"
+        }
+      ]
+    },
+    "telehealth-remote-patient-monitoring-technology": {
+      "students": [
+        {
+          "id": "44Y9KN",
+          "course": "telehealth-remote-patient-monitoring-technology",
+          "expires": "2036-12-06T05:17:53.696Z",
+          "iterations": 600000,
+          "salt": "V+NTfVYjoK/IYwBKQKPiXg==",
+          "iv": "GRY7AJcKpxqwOrgH",
+          "wrappedKey": "cC42LWqgY/vTiMPO3dqqQpNUFYXMwzB3cybP/j5prug/BvI9kSBXyOxDV8dXdmwZ"
+        }
+      ]
+    },
+    "computer-skills-for-nursing-students": {
+      "students": [
+        {
+          "id": "VP8WGU",
+          "course": "computer-skills-for-nursing-students",
+          "expires": "2036-12-06T05:17:53.948Z",
+          "iterations": 600000,
+          "salt": "Scdl8u1zl8Czax8IxwesHg==",
+          "iv": "L828UERT5sw/p3Ty",
+          "wrappedKey": "fyH9+ltKuoVbtKf66+xYX4cGJrqGxLhn0rZKUt61C5RZtvCUKmqjL1RQCJIHBi6U"
+        }
+      ]
     }
   }
 }

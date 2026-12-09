@@ -49,6 +49,12 @@ F7. Linear Algebra for Computing — $39.99
 F8. Probability and Statistics for Computing — $44.99
 F9. Information Theory — $44.99
 F10. Cryptography and Number Theory — $49.99
+HC1. Health Information Systems and Electronic Health Records — $59.99
+HC2. Healthcare Cybersecurity and HIPAA Privacy — $59.99
+HC3. AI in Healthcare — $59.99
+HC4. Medical Data Analytics — $54.99
+HC5. Telehealth and Remote Patient Monitoring Technology — $54.99
+HC6. Computer Skills for Nursing Students — $44.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
