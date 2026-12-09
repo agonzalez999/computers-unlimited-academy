@@ -1,0 +1,911 @@
+# Module picture attribution
+
+All pictures are free-license works from Wikimedia Commons / Openverse, resized for the Academy. License and source per file:
+
+- `fd-abacus.jpg` — Fisle, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Soroban_(Abacus).JPG
+- `fd-aes.jpg` — Matt Crypto, Public domain, https://commons.wikimedia.org/wiki/File:AES-SubBytes.svg
+- `fd-alphago.jpg` — Wesalius, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lee_Sedol_(B)_vs_AlphaGo_(W)_-_Game_5.svg
+- `fd-arcade-game.jpg` — GuiltyGearFan37, CC0, https://commons.wikimedia.org/wiki/File:Nidhogg_2_arcade_cabinet_2026-07-04.jpg
+- `fd-arpanet.jpg` — ARPANET, Public domain, https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png
+- `fd-array.jpg` — No machine-readable author provided. Jarkko Piiroinen assumed (based on copyright claims)., Public domain, https://commons.wikimedia.org/wiki/File:Array1.svg
+- `fd-asymptotic-growth.jpg` — Cmglee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Comparison_computational_complexity.svg
+- `fd-basis-vectors.jpg` — Fred the Oyster, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Basis_for_a_plane.svg
+- `fd-bayes-diagram.jpg` — Qniemiec, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bayes%27_Theorem_2D.svg
+- `fd-bfs.jpg` — Alexander Drichel, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Breadth-first-tree.svg
+- `fd-binary-code.jpg` — User000name, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Value_of_digits_in_the_Binary_numeral_system.svg
+- `fd-binary-search-tree.jpg` — No machine-readable author provided. Dcoetzee assumed (based on copyright claims)., Public domain, https://commons.wikimedia.org/wiki/File:Binary_search_tree.svg
+- `fd-binary-search.jpg` — AlwaysAngry, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Binary_Search_Depiction.svg
+- `fd-binomial-distribution.jpg` — Tayste, Public domain, https://commons.wikimedia.org/wiki/File:Binomial_distribution_pmf.svg
+- `fd-bloch-sphere.jpg` — Glosser.ca, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bloch_Sphere.svg
+- `fd-bohr-einstein.jpg` — Paul Ehrenfest
+
+Original uploader was Graf at de.wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:Niels_Bohr_Albert_Einstein_by_Ehrenfest.jpg
+- `fd-bombe.jpg` — Vintage Fan 5678, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bombe_Checking_Machine_Original_Pieces_on_display_in_Bletchley_Park_Museum.jpg
+- `fd-boolean-circuit.jpg` — P Astbury, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Logic_circuit_example.png
+- `fd-caesar-wheel.jpg` — Matt_Crypto, Public domain, https://commons.wikimedia.org/wiki/File:Caesar_cipher_left_shift_of_3.svg
+- `fd-cantor-diagonal.jpg` — Jochen Burghardt, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Diagonal_argument_01.svg
+- `fd-cantor.jpg` — Photocolorization, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Georg_Cantor-_colorized.jpg
+- `fd-cayley.jpg` — Engraved by Richard Taylor (1872–1901), drawn by Thomas Dewell Scott, after a photograph by Herbert Rose Barraud (1845–1896), Public domain, https://commons.wikimedia.org/wiki/File:Arthur_Cayley_Engraving.jpg
+- `fd-central-limit.jpg` — Derek Jansen, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Central_limit_theorem_with_an_exponential_population.svg
+- `fd-certificate.jpg` — Fanyangxi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chain_of_trust_v2.svg
+- `fd-chomsky-hierarchy.jpg` — TinyTedDanson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chomsky_Hierarchy.png
+- `fd-classifier.jpg` — User:ZackWeinberg, based on PNG version by User:Cyc, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Svm_separating_hyperplanes_(SVG).svg
+- `fd-coin-toss.jpg` — ICMA Photos, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Coin_Toss_(3635981474).jpg
+- `fd-collaborative-coding.jpg` — Calqui, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pair_Programming.jpg
+- `fd-colossus.jpg` — Ian Petticrew, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Colossus_Computer,_Bletchley_Park_-_geograph.org.uk_-_1590878.jpg
+- `fd-complexity-classes.jpg` — Siyuwj, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Important_Complexity_Classes_within_PSPACE.svg
+- `fd-compression.jpg` — Cmglee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Huffman_coding_visualisation.svg
+- `fd-computer-museum.jpg` — Daniel Mietchen, CC0, https://commons.wikimedia.org/wiki/File:Computer_History_Museum_-_Wikipedia_exhibit_(51057).jpg
+- `fd-condition-number.jpg` — Akira tanzivana, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Matrix_condition_number_visualisation.svg
+- `fd-confidence-interval.jpg` — Leonhard Bamberg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:95%25_confidence_interval.svg
+- `fd-coordinate-system.jpg` — Wikimedia Commons contributor, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cartesian_coordinates_3D.svg
+- `fd-correlation-scatter.jpg` — DenisBoigelot, original uploader was Imagecreator, CC0, https://commons.wikimedia.org/wiki/File:Correlation_examples2.svg
+- `fd-data-center.jpg` — BalticServers.com, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg
+- `fd-debugging-moth.jpg` — Courtesy of the Naval Surface Warfare Center, Dahlgren, VA., 1988., Public domain, https://commons.wikimedia.org/wiki/File:First_Computer_Bug,_1947.jpg
+- `fd-deep-blue.jpg` — Anton Chiang from Cupertino, CA, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:IBM_Deep_Blue_at_Computer_History_Museum_(9361685537).jpg
+- `fd-determinant-area.jpg` — cmglee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Visual_proof_determinant_parallelogram_area.svg
+- `fd-dfa.jpg` — DFA_example_multiplies_of_3.png: Mormegil
+derivative work: Maria Nowak (talk), Public domain, https://commons.wikimedia.org/wiki/File:DFA_example_multiplies_of_4.PNG
+- `fd-dfs.jpg` — Alexander Drichel, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Depth-first-tree.svg
+- `fd-dice-probability.jpg` — Nø, CC0, https://commons.wikimedia.org/wiki/File:Probability_distributions_casting_two_dice_or_10_coins.png
+- `fd-difference-engine.jpg` — Jitze Couperus from Los Altos Hills, California, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Babbage_Difference_Engine_(Being_utilised).jpg
+- `fd-diffie-hellman.jpg` — Kristen Gilden, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Diffie-Hellman_muster.png
+- `fd-digital-signature.jpg` — Acdx, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Digital_Signature_diagram.svg
+- `fd-dijkstra.jpg` — en:User:Webaware, Public domain, https://commons.wikimedia.org/wiki/File:Dijkstra_algorithm_example_2.svg
+- `fd-dominoes.jpg` — Kurt:S, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dominoes_falling.jpg
+- `fd-dot-product.jpg` — MikeRun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dot-product-geometric-definition.svg
+- `fd-double-slit.jpg` — user:Belsazar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Double-slit_experiment_results_Tonomura_2.jpg
+- `fd-dynamical-system.jpg` — Ilya Voyager, Public domain, https://commons.wikimedia.org/wiki/File:Saddle-node_phase_portrait_with_central_manifold.svg
+- `fd-eigenvector.jpg` — Svjo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Eigenvector-1.png
+- `fd-elliptic-curve.jpg` — Technopop.tattoo, CC0, https://commons.wikimedia.org/wiki/File:Elliptic_curve_y%5E2%3Dx%5E3-x_on_finite_field_Z_89.PNG
+- `fd-eniac.jpg` — Unidentified U.S. Army photographer, Public domain, https://commons.wikimedia.org/wiki/File:Two_women_operating_ENIAC_(full_resolution).jpg
+- `fd-enigma.jpg` — Rocky Acosta, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Enigma_Machine_Museum-WII_Harvard-Rocky1.jpg
+- `fd-entanglement.jpg` — Guy vandegrift, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Entangled_spins.svg
+- `fd-entropy-chart.jpg` — Original:  Brona Vector:  Alessio Damato Newer version by Rubber Duck, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Binary_entropy_plot.svg
+- `fd-er-diagram.jpg` — U.S. Department of Transportation,, Public domain, https://commons.wikimedia.org/wiki/File:Entity_Relationship_Diagram.jpg
+- `fd-ethics-scales.jpg` — Pearson Scott Foresman, Public domain, https://commons.wikimedia.org/wiki/File:Balance_-_Scales_of_Justice_(PSF).png
+- `fd-euclid.jpg` — Charles Thomas-Stanford, Public domain, https://commons.wikimedia.org/wiki/File:Title_page_of_Sir_Henry_Billingsley%27s_first_English_version_of_Euclid%27s_Elements,_1570_(560x900).jpg
+- `fd-euclidean-algorithm.jpg` — user:Wvbailey, converted to SVG by hand by user:brighterorange, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Euclid%27s_algorithm_Book_VII_Proposition_2_3.svg
+- `fd-euler.jpg` — Jakob Emanuel Handmann, Public domain, https://commons.wikimedia.org/wiki/File:Leonhard_Euler_-_Jakob_Emanuel_Handmann_(Kunstmuseum_Basel).jpg
+- `fd-ewaste.jpg` — Retired electrician, CC0, https://commons.wikimedia.org/wiki/File:Revox_B215_-_e-waste_-_old_capacitors.jpg
+- `fd-factor-tree.png` — Sebastian (user on http://thefactortree.com), Public domain, https://commons.wikimedia.org/wiki/File:Factor_Tree_of_8.png
+- `fd-fermat.jpg` — Rolland Lefebvre, Public domain, https://commons.wikimedia.org/wiki/File:Pierre_de_Fermat3.jpg
+- `fd-feynman.jpg` — Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:Richard_Feynman_1939_MIT_yearbook_portrait.jpg
+- `fd-fiber-optic.jpg` — Asurnipal, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Optical_fiber_cable-01ASD.jpg
+- `fd-fibonacci.jpg` — Sebastian Hirnschall (planex2d.org), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fibonacci_spiral_and_golden_spiral_in_the_Fibonacci_squares.svg
+- `fd-file-system.jpg` — Peter Flass, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:File_Hierarchy.png
+- `fd-flowchart.jpg` — Manuela knoop, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Flowchart_example.svg
+- `fd-frequency-analysis.jpg` — Nandhp, Public domain, https://commons.wikimedia.org/wiki/File:English_letter_frequency_(alphabetic).svg
+- `fd-function-diagram.jpg` — Picknick, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arrow_diagram_of_a_function_(non-injective_and_non-surjective).svg
+- `fd-gauss.jpg` — Christian Albrecht Jensen, Public domain, https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg
+- `fd-gaussian-elimination.jpg` — Eteri byazrova (GraphMath), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gaussian_elimination_as_multiplication_by_elementary_matrices.png
+- `fd-george-boole.jpg` — Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:Portrait_of_George_Boole.png
+- `fd-godel.jpg` — Kurt Gödel, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kurt_G%C3%B6del.png
+- `fd-gpu.jpg` — Timothy Borkowski, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Graphics_Card_Diamond_Viper_330_with_Nvidia_(RIVA_128)_GPU.jpg
+- `fd-grace-hopper.jpg` — James S. Davis, Public domain, https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg
+- `fd-graph.jpg` — Römert, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Graph_example_(Graph_theory).png
+- `fd-greedy-coin.jpg` — Avij (talk · contribs), Public domain, https://commons.wikimedia.org/wiki/File:Euro_coins_and_banknotes_(cropped).jpg
+- `fd-grover.jpg` — Danski14, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Grovers_algorithm_geometry.png
+- `fd-halting-problem.jpg` — Pluke, CC0, https://commons.wikimedia.org/wiki/File:CPT-halting-orig.svg
+- `fd-hamming-code.jpg` — en:User:Cburnett, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Hamming(7,4)_example_1010_with_extra_parity.svg
+- `fd-hard-disk.jpg` — Mk2010, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg
+- `fd-hash-function.jpg` — Wikimedia Commons contributor, Public domain, https://commons.wikimedia.org/wiki/File:Hash_function_long.svg
+- `fd-hash-table.jpg` — Jorge Stolfi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Hash_table_linked_999.svg
+- `fd-heap.jpg` — Ermishin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Max-Heap.svg
+- `fd-home-computer.jpg` — Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:Commodore-64-Computer-FL.jpg
+- `fd-huffman-tree.jpg` — Meteficha, Public domain, https://commons.wikimedia.org/wiki/File:Huffman_tree_2.svg
+- `fd-integrated-circuit.jpg` — Mister rf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CW-01_National_Semiconductor_Scientific_Calculator_Watch_CMOS-LSI_circuit_dies.jpg
+- `fd-internet-map.jpg` — The Opte Project, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png
+- `fd-jacquard-loom.jpg` — Stephencdickson, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_Jacquard_loom_showing_information_punchcards,_National_Museum_of_Scotland.jpg
+- `fd-katherine-johnson.jpg` — Adam Cuerden, Public domain, https://commons.wikimedia.org/wiki/File:Katherine_Johnson_at_NASA,_in_1966.jpg
+- `fd-knapsack.jpg` — Dake, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Knapsack.svg
+- `fd-kolmogorov.jpg` — Igorzurbenko, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KolmogorovZurbenko.jpg
+- `fd-konigsberg.jpg` — Twotwos, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bridges_of_Konigsberg.png
+- `fd-lattice-crypto.jpg` — Catslash, Public domain, https://commons.wikimedia.org/wiki/File:Lattice-reduction.svg
+- `fd-law-large-numbers.jpg` — Jörg Groß, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Law-of-large-numbers.png
+- `fd-least-squares.jpg` — Krishnavedala, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Linear_least_squares_example2.svg
+- `fd-leibniz-calculator.jpg` — J. A. V. Turck, Public domain, https://commons.wikimedia.org/wiki/File:Leibniz_Stepped_Reckoner.png
+- `fd-linear-system-planes.jpg` — GruenerBogen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Plane-intersection-in-r3.png
+- `fd-linear-transformation.jpg` — Lyudmil Antonov --Lantonov 09:13, 17 March 2008 (UTC), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shear.svg
+- `fd-linked-list.jpg` — Qwertyus, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lock-free_linked_list_error.svg
+- `fd-logic-gates.jpg` — Wikimedia Commons contributor, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Logic-gate-index.png
+- `fd-lottery-balls.jpg` — elizaIO, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Bingo_balls_in_bingo_drum.jpg
+- `fd-matrix-multiplication.jpg` — Lakeworks, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Matrix_multiplication_diagram_2.svg
+- `fd-measurement-quantum.jpg` — Vtomole, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Quantum_circuit_that_exhibits_Parity_Measurement.png
+- `fd-merge-sort.jpg` — VineetKumar at English Wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:Merge_sort_algorithm_diagram.svg
+- `fd-microprocessor-4004.jpg` — MaltaGC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Intel_4004_on_Busicom_calculator_circuit_board.jpg
+- `fd-modular-clock.jpg` — The original uploader was Spindled at English Wikipedia., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Clock_group.svg
+- `fd-monte-carlo.jpg` — Ramac, Public domain, https://commons.wikimedia.org/wiki/File:Monte-Carlo_method_pi.svg
+- `fd-morse-code.jpg` — Harry Robert Kempe (section author), Public domain, https://commons.wikimedia.org/wiki/File:EB1911_Telegraph_-_Morse_alphabets_-_international_code.jpg
+- `fd-mst.jpg` — No machine-readable author provided. Dcoetzee assumed (based on copyright claims)., Public domain, https://commons.wikimedia.org/wiki/File:Minimum_spanning_tree.svg
+- `fd-mutual-information.jpg` — Wikipedia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:VennDiagramIncludingVI.svg
+- `fd-nasa-computers.jpg` — NASA, Public domain, https://commons.wikimedia.org/wiki/File:NASA_human_computers_-1981_staff_photo_-_Katherine_Peddrew_on_left.jpg
+- `fd-neural-network.jpg` — Phlsph7, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Artificial_neural_network_colored.svg
+- `fd-nfa.jpg` — HeatSink, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Nfa_eps.svg
+- `fd-noisy-channel.jpg` — en:User:Wanderingstan, User:Stannered, Public domain, https://commons.wikimedia.org/wiki/File:Shannon_communication_system.svg
+- `fd-normal-distribution.jpg` — Inductiveload, Public domain, https://commons.wikimedia.org/wiki/File:Normal_Distribution_PDF.svg
+- `fd-one-time-pad.jpg` — The Central Intelligence Agency, Public domain, https://commons.wikimedia.org/wiki/File:One-Time_Pads_-_Flickr_-_The_Central_Intelligence_Agency.jpg
+- `fd-operating-system.jpg` — mlibre, CC0, https://commons.wikimedia.org/wiki/File:Linux_kernel_and_Computer_layers.png
+- `fd-orthogonal-projection.jpg` — Math buff, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Scalar_vector_projection.svg
+- `fd-p-value.jpg` — User:Repapetilto @ Wikipedia & User:Chen-Pan Liao @ Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:P-value_in_statistical_significance_testing.svg
+- `fd-p-vs-np.jpg` — Behnam Esfahbod, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:P_np_np-complete_np-hard.svg
+- `fd-padlock-network.jpg` — Mx. Granger, CC0, https://commons.wikimedia.org/wiki/File:Three_padlocks.jpg
+- `fd-parse-tree.jpg` — MartinThoma, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Parse-tree.svg
+- `fd-pascal-triangle.jpg` — Radlrb, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Binary_Pascal%27s_Triangle.png
+- `fd-pca.jpg` — Nicoguaro, CC BY 4.0, https://commons.wikimedia.org/wiki/File:GaussianScatterPCA.svg
+- `fd-photonic-quantum.jpg` — DanielPenfield, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:PhotonicsForQuantumWorkshop2019MicroelectronicsEngineeringTourOpticsLabFiberOpticsContraption.jpg
+- `fd-pigeonhole.jpg` — N4nojohn, Public domain, https://commons.wikimedia.org/wiki/File:Pigeonhole.jpg
+- `fd-poisson-distribution.jpg` — Skbkekas, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Poisson_pmf.svg
+- `fd-probability-tree.jpg` — Gnathan87 (talk · contribs), CC0, https://commons.wikimedia.org/wiki/File:Probability_tree_diagram.svg
+- `fd-programming-code.jpg` — Markus Spiske markusspiske, CC0, https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg
+- `fd-public-key.jpg` — Davidgothberg, Public domain, https://commons.wikimedia.org/wiki/File:Public_key_encryption.svg
+- `fd-punch-card.jpg` — Herman Hollerith, Public domain, https://commons.wikimedia.org/wiki/File:Hollerith_punched_card.jpg
+- `fd-pushdown-automaton.jpg` — gran, CC0, https://commons.wikimedia.org/wiki/File:Palindrom_pushdown_automaton.png
+- `fd-pythagoras-proof.jpg` — ԱշոտՏՆՂ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Diagram_of_the_algebraic_proof_of_Pythagorean_theorem.png
+- `fd-qr-code.jpg` — Zephyris, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:QR_Code_Structure_Example_2.svg
+- `fd-quadratic-form.jpg` — Nicoguaro, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Saddle_point.svg
+- `fd-quantum-circuit.jpg` — Ahmedrabiah, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Quantum_circuit.jpg
+- `fd-quantum-computer.jpg` — Dev Jadiya, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:IBM_Quantum_Computer_Demo.jpg
+- `fd-quantum-fourier.jpg` — MyEuklid, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Quantum_circuit_for_Quantum-Fourier-Transform_with_n_qubits.jpg
+- `fd-queue.jpg` — This Image was created by User:Vegpuff.
+If you are using the image under the creative commons share alike license please credit the photo Vegpuff/Wikipedia and include a link to this page. No explicit, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Data_Queue.svg
+- `fd-quicksort.jpg` — Benjaminabel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Quicksort-diagram-lomuto.svg
+- `fd-random-numbers.jpg` — Stephen Silver, CC0, https://commons.wikimedia.org/wiki/File:Two_red_dice_01.svg
+- `fd-random-walk.jpg` — Etthen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Branching_random_walk_example.svg
+- `fd-recursion-tree.jpg` — Guillaume Jacquenot Gjacquenot, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pythagoras_tree_1_1_13_spring.svg
+- `fd-red-black-tree.jpg` — Cburnett, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Red-black_tree_example.svg
+- `fd-regex-diagram.jpg` — Trapmoth, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Thompson-kleene-star.svg
+- `fd-regression-scatter.jpg` — QuantuMechaniX8, CC0, https://commons.wikimedia.org/wiki/File:Linear_Regression_Plot.png
+- `fd-robot.jpg` — Nicholas-halodi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Halodi_Robotics%27_Perception_Engineer_With_a_Humanoid_Collaborative_Robot.jpg
+- `fd-rotation-3d.jpg` — WatchduckYou can name the author as "T. Piesk", "Tilman Piesk" or "Watchduck"., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Left-handed_coordinate_system_(z_to_back).png
+- `fd-rsa.jpg` — Ira Abramov from Even Yehuda, Israel, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Adi_Shamir_2009_crop.jpg
+- `fd-schrodinger-cat.jpg` — ADA&Neagoe (original JPEG); Grufo (vectorization), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Schrodinger_cat_in_box.svg
+- `fd-set-diagram.jpg` — Oleg Alexandrov, Public domain, https://commons.wikimedia.org/wiki/File:Venn_diagram_of_three_sets.svg
+- `fd-shannon.jpg` — MIT Photo Service, digitized by the MIT Museum, Public domain, https://commons.wikimedia.org/wiki/File:Claude_Shannon_1958_MIT_portrait_cropped.jpg
+- `fd-shor.jpg` — JavaFXpert, CC0, https://commons.wikimedia.org/wiki/File:Shor%27s_algorithm_quantum_circuit.png
+- `fd-sieve.jpg` — Ricordisamoa, Public domain, https://commons.wikimedia.org/wiki/File:Sieve_of_Eratosthenes_animation.svg
+- `fd-smartphone.jpg` — Skitterphoto, CC0, https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg
+- `fd-sorting-bars.jpg` — Balu Ertl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shell_sorting_algorithm_color_bars.svg
+- `fd-span-plane.jpg` — JozumBjada, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Linear_span_of_two_vectors.svg
+- `fd-ssd.jpg` — Siarhei Besarab, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dual_SSD_SATA_adapter_with_Samsung_860_EVO_SSD_and_2.5-inch_enclosure.jpg
+- `fd-stack.jpg` — User:Boivie, Public domain, https://commons.wikimedia.org/wiki/File:Data_stack.svg
+- `fd-stallman.jpg` — Boro, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Richard_stallman_portrait.png
+- `fd-standard-deviation.jpg` — Purin475, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_VCE.svg
+- `fd-string-matching.png` — Fschwarzentruber, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Knuth-morris-pratt-illustration.svg
+- `fd-superconducting-qubit.jpg` — OJB Quantum, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Superconducting_Metamaterial_Chip_005.png
+- `fd-surface-code.jpg` — Vtomole, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Five_qubit_code_stabilizer_measurement_circuit.png
+- `fd-svd.jpg` — Georg-Johann, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Singular-Value-Decomposition.svg
+- `fd-symmetric-encryption.jpg` — Phayzfaustyn, CC0, https://commons.wikimedia.org/wiki/File:Symmetric_key_encryption.svg
+- `fd-telegraph.jpg` — Kannan shanmugam,Shanmugam studio, Kollam, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Old_telegraph_instruments_morse_key_and_morse_sounder.JPG
+- `fd-thomas-bayes.jpg` — Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Haynes_Bayly.jpg
+- `fd-tls.jpg` — Skisope999, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:TLS_1.2_Handshake.png
+- `fd-totient.jpg` — User:Sverdrup, CC0, https://commons.wikimedia.org/wiki/File:EulerPhi100.svg
+- `fd-tower-hanoi.jpg` — Uri Levy, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Magnetic_%22tower_of_hanoi%22_toy.jpg
+- `fd-transistor.jpg` — Windell Oskay from Sunnyvale, CA, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_First_Transistor_ever_made,_built_in_1947_-_Bell_Labs.jpg
+- `fd-trapped-ion.jpg` — National Institute of Standards and Technology, Public domain, https://commons.wikimedia.org/wiki/File:Quantum_Computing;_Ion_Trapping_(5941055642).jpg
+- `fd-traveling-salesman.jpg` — David Eppstein, Public domain, https://commons.wikimedia.org/wiki/File:Bitonic_tour.svg
+- `fd-tree-graph.jpg` — User:ZeroOne, Public domain, https://commons.wikimedia.org/wiki/File:Graph_theory_tree.svg
+- `fd-trie.jpg` — Booyabazooka (based on PNG image by Deco).  Modifications by Superm401., Public domain, https://commons.wikimedia.org/wiki/File:Trie_example.svg
+- `fd-turing-machine.jpg` — Wdvorak, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:3tape-turing-machine.svg
+- `fd-turing.jpg` — Ian Petticrew, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Alan_Turing_Statue_at_Bletchley_Park_-_geograph.org.uk_-_1591033.jpg
+- `fd-ulam-spiral.jpg` — Marianoju, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ulam_spiral_with_prime_numbers_and_divisor-based_dot_sizes.png
+- `fd-uml-class.jpg` — Frap, CC0, https://commons.wikimedia.org/wiki/File:Bank_account_(UML_class_diagram).svg
+- `fd-undersea-cable.jpg` — Submarine Cable Map, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lebanon_submarine_telecommunications_cables.png
+- `fd-union-find.png` — Thedsadude, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Dsa_disjoint_sets_join_1.png
+- `fd-university-library.jpg` — Dr. Marcus Gossler, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Graz_University-Library_reading-room.jpg
+- `fd-vacuum-tube.jpg` — Lee De Forest, Public domain, https://commons.wikimedia.org/wiki/File:Early_triode_vacuum_tube_collection.jpg
+- `fd-vector.jpg` — The original uploader was Nguyenthephuc at English Wikipedia.
+
+Later versions were uploaded by Oleg Alexandrov at en.wikipedia., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Vector_from_A_to_B.svg
+- `fd-venn.jpg` — Amousey, Public domain, https://commons.wikimedia.org/wiki/File:Blank_5_set_Venn_diagram_in_blue.svg
+- `fd-vigenere.png` — Armchair, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Vigenere_Table_with_Numbers.png
+- `fd-von-neumann-arch.jpg` — Kapooht, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Von_Neumann_Architecture.svg
+- `fd-wave-interference.jpg` — MikeRun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Interference-pattern-two-point-sources.svg
+- `fd-weather-forecast.jpg` — National Hurricane Center, Public domain, https://commons.wikimedia.org/wiki/File:Hurricane_Sergio_5-day_cone_forecast.png
+- `fd-xerox-alto.jpg` — The wub, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Xerox_Alto_I,_1973,_Computer_History_Museum.jpg
+- `hl-anatomy-skeleton.jpg` — Andrewmeyerson, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Human_Skeleton_Upper_Body_Anterior_View.jpg
+- `hl-archive-boxes.jpg` — Samuel Zeller samuelzeller, CC0, https://commons.wikimedia.org/wiki/File:Archive_storage_(Unsplash).jpg
+- `hl-backpack-books.jpg` — U.S. Space Force photo by Airman Aaron Edwards, Public domain, https://commons.wikimedia.org/wiki/File:Airman’s_Attic_donates_school_supplies_(6778419).jpg
+- `hl-backup-tape.jpg` — Dave Matos, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:QIC-80_Tapes_(2413853920).jpg
+- `hl-balance-scale.jpg` — DP Singh Bhullar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg
+- `hl-bar-chart.jpg` — ChatGPT, Public domain, https://commons.wikimedia.org/wiki/File:Bar_Chart_Showing_South_African_Internet_Usage_by_Year.png
+- `hl-barcode-scanner.jpg` — Network.nt, Public domain, https://commons.wikimedia.org/wiki/File:CCD_Barcode_Scanner-1.jpg
+- `hl-blood-pressure.jpg` — rawpixel.com, CC0, https://commons.wikimedia.org/wiki/File:Blood_pressure_monitoring.jpg
+- `hl-blueprint-plans.jpg` — Unknown artist Unknown artist, Public domain, https://commons.wikimedia.org/wiki/File:Blueprint,_Villa_of_M._Hemsy,_St._Cloud,_Plan_du_Premier_Etage,_1913_(CH_18384911).jpg
+- `hl-bookshelf.jpg` — Ailamnos, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Treatise_on_Invertebrate_Paleontology_(incomplete_set)_on_a_library_bookshelf.jpg
+- `hl-box-plot.jpg` — Pradana Aumars, CC0, https://commons.wikimedia.org/wiki/File:Box_plot_-_fr.jpg
+- `hl-bp-arm.jpg` — Tony Webster, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Blood_pressure_sphygmomanometer_1ede124095e511e397fb0eaf6d89903c_8.jpg
+- `hl-calculator.jpg` — Coyau, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_08.jpg
+- `hl-calendar-desk.jpg` — Duc Ly from Portland, Oregon, usa, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mo_2007_pocket_daily_planner_-_Flickr_-_lexly87_aka_Duc_N._Ly.jpg
+- `hl-call-center.jpg` — Ben Schumin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:CFW_Information_Services_call_center_back_wall.jpg
+- `hl-capitol.jpg` — Daniel G Rego, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_West_Virginia_State_Capitol_building_-_Dome.jpg
+- `hl-cell-tower.jpg` — Mnalis, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cell_tower_antenna,_Zagrebačka_cesta.jpg
+- `hl-certificate.jpg` — Unknown author Unknown author, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Certificate,_framed_(AM_1968.157).jpg
+- `hl-cgm-sensor.jpg` — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Abbott_Freestyle_Libre_2_glucose_sensor-1157.jpg
+- `hl-chemical-flasks.jpg` — Alvy16, CC BY 4.0, https://commons.wikimedia.org/wiki/File:1_Dilation_of_a_liquid_with_heat.jpg
+- `hl-city-skyline.jpg` — Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:New_York_City_(New_York,_USA),_Manhattan,_Skyline_--_2012_--_6700.jpg
+- `hl-classroom.jpg` — Billjones94, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_classroom_gallery_of_CU_Alipore_campus.jpg
+- `hl-clinic-waiting.jpg` — Harrison Keely, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_waiting_room_at_a_medical_healthcare_clinic,_doctor's_office,_hospital.jpg
+- `hl-clipboard-chart.jpg` — Niwat via rawpixel, CC0, https://commons.wikimedia.org/wiki/File:Doctors_Items.jpg
+- `hl-code-screen.jpg` — Martin Vorel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Programming_code.jpg
+- `hl-coffee-notes.jpg` — www.Pixel.la Free Stock Photos, CC0, https://commons.wikimedia.org/wiki/File:Coffee-desk-laptop-notebook_(24244320481).jpg
+- `hl-coins-stack.jpg` — Kevin Schneider, CC0, https://commons.wikimedia.org/wiki/File:Stacks_of_Coins.jpg
+- `hl-computer-interior.jpg` — Bubba73, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:HP_SFF_desktop_computer_inside.jpg
+- `hl-computer-lab.jpg` — Sikolethu, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Computer_Science_lab,_at_block_247_lab_293_at_the_University_of_Botswana.jpg
+- `hl-confusion-matrix.jpg` — Arthur-Kunst, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Confusion_matrix;_sep_2025.png
+- `hl-contract-pen.jpg` — Blogtrepreneur, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Legal_Contract_&_Signature_-_Warm_Tones.jpg
+- `hl-cpr-manikin.jpg` — U.S. Army National Guard photo by Sgt. Zachary Zippe, Public domain, https://commons.wikimedia.org/wiki/File:KFOR_conducts_CPR_training_(6519586).jpg
+- `hl-credit-card-terminal.jpg` — Syced, CC0, https://commons.wikimedia.org/wiki/File:LaCuCa_card_reader_-_payment_terminal_at_supermarket_register.jpg
+- `hl-ct-scanner.jpg` — USDAgov, Public domain, https://commons.wikimedia.org/wiki/File:CA_Dean_Hospital_CT_Scanner,_X-Ray,_and_Snowplow_with_USDA_Help_(20240912-USDA-RD-ME-SDS-CADeanHospital-0012).jpg
+- `hl-data-center.jpg` — Carl Lender from Sunrise, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
+- `hl-database-diagram.jpg` — Dwlegg ( talk ), Public domain, https://commons.wikimedia.org/wiki/File:Aba_schema.png
+- `hl-decision-tree.jpg` — CollaborativeGeneticist, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Decision_Tree_Depth_2.png
+- `hl-dermatoscope.jpg` — Frank33, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dermatoscope1.JPG
+- `hl-desk-telephone.jpg` — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:FeAp_92-1a_-_handset-4975.jpg
+- `hl-digital-thermometer.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Healthcare_professional_checks_temperature_with_digital_thermometer_during_patient_consultation_in_a_medical_office_undefined.jpg
+- `hl-dna-helix.jpg` — Flocci Nivis, CC BY 4.0, https://commons.wikimedia.org/wiki/File:20251019_Replica_DNA_double_helix_model_Berlin_02.jpg
+- `hl-dna-sequencer.jpg` — Flickr user jurvetson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:DNA-Sequencers_from_Flickr_57080968.jpg
+- `hl-dual-monitor.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg
+- `hl-encryption-diagram.jpg` — MarcT0K (icons by JGraph), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Asymmetric_encryption_scheme.png
+- `hl-engineer-server.jpg` — Rubin Observatory/ NSF /AURA, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Summit_Computer_Room_Installation_(rubin-2018-05-02-110524).jpg
+- `hl-envelopes-mail.jpg` — Martin Vorel, Public Domain, https://commons.wikimedia.org/wiki/File:Stack_of_Envelopes_by_Martin_Vorel.jpeg
+- `hl-epidemic-curve.jpg` — Min-Chun Hsieh, Tsung-Pei Tsou, Wan-Chin Chen, Public domain, https://commons.wikimedia.org/wiki/File:Epidemic_curve_of_reported_and_confirmed_pandemic_influenza_A(H1N1)_cases_in_Taiwan.jpg
+- `hl-ethernet-cables.jpg` — Kim Scarborough from Chicago, IL, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Server_Rack_with_Spaghetti-Like_Mass_of_Network_Cables.jpg
+- `hl-exam-papers.jpg` — Gabriel Pollard, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:NCEA_exam_papers.JPG
+- `hl-exam-room.jpg` — Harrison Keely, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_typical_examination_room_and_exam_table_in_a_doctor's_office._03.jpg
+- `hl-exoskeleton.jpg` — Andrey Chernogorodov, CC BY 4.0, https://commons.wikimedia.org/wiki/File:ANDY8276.jpg
+- `hl-fiber-optic.jpg` — Asurnipal, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Optical_fiber_cable-06ASD.jpg
+- `hl-filing-cabinets.jpg` — San Diego Air & Space Museum Archives, Public domain, https://commons.wikimedia.org/wiki/File:23_0074080_Convair_Negative_Image_-_File_cabinets_and_other_office_equipment_(54283592435).jpg
+- `hl-fingerprint-reader.jpg` — Flanoz, CC0, https://commons.wikimedia.org/wiki/File:Fingerprint_reader_2.jpg
+- `hl-fitness-tracker.jpg` — Mantelmoewe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Garmin_Instinct_2_Solar_Smartwatch_Fitness_tracker_activity.png
+- `hl-flowchart.jpg` — Kvng, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:AFC_flowchart_4.0.png
+- `hl-fundus-camera.jpg` — Jason Ruck ( User:Jason7825 ), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Retinal_camera.jpg
+- `hl-glasses-desk.jpg` — Mk2010, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Reading_glasses_.jpg
+- `hl-globe-desk.jpg` — Amber Avalona, CC0, https://commons.wikimedia.org/wiki/File:Mappamondo-_Nord_America.jpg
+- `hl-glucose-meter.jpg` — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bayer_Contour_glucose_meter_test_strip-0904.jpg
+- `hl-government-building.jpg` — Globetrotter19, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Listed_Government_Office_building,_columns_in_Gyömrő,_Pest_County,_Hungary.jpg
+- `hl-graduation-caps.jpg` — University of Texas at Arlington Photograph Collection, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Graduation_diploma,_graduation_cap_and_senior_ring_of_Robert_Paul_Rowan_(10009396).jpg
+- `hl-hands-typing.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hands_are_typing_on_a_laptop_keyboard_while_a_clock_rests_next_to_the_device.jpg
+- `hl-hands-writing.jpg` — Kristin Hardwick, CC0, https://commons.wikimedia.org/wiki/File:Woman_writing_on_a_notebook_with_a_pen.jpg
+- `hl-hard-drive.jpg` — RetroEditor, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2.5_Inch_Hard_Drive_Mechanism.jpg
+- `hl-headset.jpg` — Zephyris at English Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Headphones_with_Microphone.jpg
+- `hl-hearing-aid.jpg` — Museumjack, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hearing_aid_glasses.jpg
+- `hl-highlighting.jpg` — Guido "random" Alvarez, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Highlighter_pen_-photocopied_text-9Mar2009.jpg
+- `hl-histogram.jpg` — NASA, Public domain, https://commons.wikimedia.org/wiki/File:Distribution_of_exoplanets_by_distance.png
+- `hl-home-desk.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hands_typing_on_a_laptop_keyboard_with_white_capsules_scattered_on_the_desk_in_a_home_environment.jpg
+- `hl-hospital-corridor.jpg` — YipshaiukOWL, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:HK_屯門醫院_Tuen_Mun_Hospital_ground_floor_corridor_interior_July_2016_DSC.jpg
+- `hl-hospital-exterior.jpg` — YellowFratello, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:The_former_Belgrave_Hospital_for_Children_Exterior_7_Entrance_door.jpg
+- `hl-hospital-sign.jpg` — Ppatalano, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kings_County_Hospital_Center_S_Building.png
+- `hl-hospital-ward.jpg` — Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:-2019-03-24_Bay_B,_Evelyn_Ward,_Northwick_Park_Hospital,_London.JPG
+- `hl-hourglass.jpg` — John Morgan, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hourglass_with_sand.jpg
+- `hl-icu.jpg` — Ad Meskens, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mechelen_AZ_St_Maarten_Intensive_Care_Unit_02.jpg
+- `hl-infusion-pump.jpg` — Orderinchaos, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Baxter_Colleague_3_CXE_1_at_Joondalup_2020.jpg
+- `hl-invoice-papers.jpg` — Tbatb, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Invoice_of_a_traditional_restaurant_in_downtown_Kanazawa.jpg
+- `hl-keyboard-close.jpg` — Carissa Rogers, CC BY 2.0, https://commons.wikimedia.org/wiki/File:HP_Pavilion_Computer_laptop_keyboard_closeup.jpg
+- `hl-keypad-lock.jpg` — Larry Spalding, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Schlage_Door_Lock_Keypad_System_Installed.jpg
+- `hl-keys-lock.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Closeup_of_a_man's_hand_inserting_a_key_into_the_door_lock_of_a_gate.jpg
+- `hl-lab-analyzer.jpg` — Делфина, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Clinical_Chemistry_Analyzer_,_Клинички_биохемиски_анализатор_3.jpg
+- `hl-lab-bench-samples.jpg` — Gold Standard Analytics LLC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sample_preparation_bench_at_Gold_Standard_Analytics,_Houston_(2026).jpg
+- `hl-laptop-notes.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woman_studies_at_a_desk_with_a_laptop_notebook_and_drink_in_a_bright_room.jpg
+- `hl-lecture-hall.jpg` — Ole Marius Skytterholm Ringstad/NTNU, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:NTNU_Trondheim,_lecture_hall_R1_during_COVID-19_pandemic.jpg
+- `hl-library-interior.jpg` — Djembayz, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:African_biography_reference_books_-_Main_Reading_Room_-_Library_of_Congress.jpg
+- `hl-library-shelves.jpg` — Asturio Cantabrio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chita_City_Central_Library_bookshelves_ac_(4).jpg
+- `hl-lightbulb-idea.jpg` — Ivan Radic, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Light_bulb_glowing_and_additional_lights_in_a_blurry_background._Bokeh_effect_-_Flickr_-_Ivan_Radic.jpg
+- `hl-line-chart.jpg` — Wikidea, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:UK_house_prices._Nominal,_real,_and_exponential_trend,_1975_to_2017.png
+- `hl-magnifying-glass.jpg` — Heptagon, Public domain, https://commons.wikimedia.org/wiki/File:Magnifying_glass2.jpg
+- `hl-mammography.jpg` — Bill Branson (Photographer), Public domain, https://commons.wikimedia.org/wiki/File:Mammography_machine.jpg
+- `hl-medical-warehouse.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Shelves_stocked_with_boxes_and_carts_in_a_spacious_warehouse_environment_during_daylight_hours.jpg
+- `hl-meeting-backs.jpg` — Richter Frank-Jurgen, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Horasis_Global_China_Business_Meeting_2013_(10865462556).jpg
+- `hl-meeting-room.jpg` — Breather breather, CC0, https://commons.wikimedia.org/wiki/File:Chairs_in_a_meeting_room_(Unsplash).jpg
+- `hl-microscope.jpg` — Froselong, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Optical_microscope_for_the_study_of_paint_fragments.jpg
+- `hl-monitor-desk.jpg` — Ed Avis, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:IBM_T221_monitors,_M13_keyboard.jpg
+- `hl-motherboard.jpg` — Kurt Kaiser, CC0, https://commons.wikimedia.org/wiki/File:Computer_motherboard_6.jpg
+- `hl-mri-scanner.jpg` — U.S. Navy photo, Public domain, https://commons.wikimedia.org/wiki/File:US_Navy_111006-O-KK908-026_An_MRI_machine_is_set_up_at_the_Role_3_Medical_Facility_at_Joint_Operating_Base,_Bastion,_Afghanistan.jpg
+- `hl-network-closet.jpg` — Dsimic, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg
+- `hl-network-switch.jpg` — Sub, Public domain, https://commons.wikimedia.org/wiki/File:Ethernet_switch_Atlantis_A02-F5P_5_ports_frontend.jpg
+- `hl-network-topology.jpg` — Bakshi41c, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bus_Network_Topology.png
+- `hl-neural-network.jpg` — MultiLayerNeuralNetwork_english.png : Chrislb derivative work: — HELLKNOWZ ▎ TALK ▎ enWP, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:MultiLayerNeuralNetworkBigger_english.png
+- `hl-normal-distribution.jpg` — LieselotteGeerard, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gaussian_curve_ENG.jpg
+- `hl-nurse-workstation.jpg` — Jmonifi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ane_workstation_PACU.JPG
+- `hl-nursing-station.jpg` — Kgbo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Princess_Alexandra_Hospital_nurse_with_mobile_computer_work_station.jpg
+- `hl-office-desks.jpg` — Mojmir Churavy, CC0, https://commons.wikimedia.org/wiki/File:Open_Plan_Office_of_Editors_in_Seznam_cz.jpg
+- `hl-padlock.jpg` — Mishra12krati, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lock_with_chain.jpg
+- `hl-paper-records.jpg` — Department of Defense. Department of the Army. Office of the Surgeon General. U.S. Army, Public domain, https://commons.wikimedia.org/wiki/File:742_Medical_Records_-_DPLA_-_39b55c9f8c506e0d3d4f6522a01d2906_(page_2).jpg
+- `hl-patient-monitor.jpg` — Petty Officer 1st Class James Stenberg, Public domain, https://commons.wikimedia.org/wiki/File:Vital_signs_monitor_display.jpg
+- `hl-pharmacy-interior.jpg` — Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Generic_medicines_with_the_yellow_G_stripe_on_pharmacy_shelves,_São_Paulo.jpg
+- `hl-pharmacy-robot.jpg` — Tim Sheerman-Chase, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pharmacy_Robot.jpg
+- `hl-phone-hand.jpg` — Santeri Viinamäki, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_blank_white_screen.jpg
+- `hl-pill-bottles.jpg` — Zalasem1, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Former_pharmacy,_shelves_with_medicines.jpg
+- `hl-population-pyramid.jpg` — Bassem Fleifel, Public domain, https://commons.wikimedia.org/wiki/File:Syria_single_age_population_pyramid_2020-ar.png
+- `hl-presentation-screen.jpg` — DERDAKI ILIAS, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:WikiCamp_Morocco_2026_Day_3_-_Video_conference_interface_displayed_on_projector_screen_in_meeting_room_-_0055.jpg
+- `hl-printer-office.jpg` — Baron Maddock, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Xerox_AltaLink_C8045_photocopier.jpg
+- `hl-projector.jpg` — NatashaMUC, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sadovskaya_as_a_teacher_of_the_Colby_College.jpg
+- `hl-pulse-oximeter.jpg` — Jakub T. Jankiewicz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pulse_oximeter_on_a_finger.jpg
+- `hl-puzzle-pieces.jpg` — Profpcde, CC0, https://commons.wikimedia.org/wiki/File:Red_jigsaw_puzzle_pieces_2.jpg
+- `hl-radiologist-monitors.jpg` — Ratib, O., Roduit, N., Nidup, D. et al., CC BY 4.0, https://commons.wikimedia.org/wiki/File:PACS_server_in_a_radiology_department.png
+- `hl-radiology-suite.jpg` — Goleisureintl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Diagnostic_Imaging_and_Radiology_Facility_in_Navi_Mumbai,_Maharashtra,_India.jpg
+- `hl-reading-hands.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woman_enjoys_coffee_while_reading_a_book_at_home_in_the_morning.jpg
+- `hl-robot-arms.jpg` — Kemberly Groue, Public domain, https://commons.wikimedia.org/wiki/File:Air_Force's_first_robotic_surgery_training_course_established_at_Keesler_161021-F-BD983-031.jpg
+- `hl-roc-curve.jpg` — Kognos, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ROC_Curve_Youden_J.png
+- `hl-rural-clinic.jpg` — USDAgov, Public domain, https://commons.wikimedia.org/wiki/File:RD_CFDL-Lytle_Community_Health_Center_-_Community_Facility_Direct_Loan_(20171205-RD-LSC-0374).jpg
+- `hl-safe-vault.jpg` — Hallsafe, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hall's_Safe_&_Lock_Co_Vault_Door.jpg
+- `hl-satellite-dish.jpg` — Vsatinet, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Assembling_of_big_satellite_dish_01.jpg
+- `hl-scatter-regression.jpg` — Wendy S. W. Wong, Benjamin D. Solomon, Dale L. Bodian, Prachi Kothiyal, Greg Eley, Kathi, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Scatter_plots_with_linear_regression_line_on_parental_ages_and_their_respective_number_of_de_novo_mutations.jpg
+- `hl-security-camera.jpg` — Kent Madsen, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:UC_Syd,_CCTV_camera.jpg
+- `hl-security-ops.jpg` — Masdestructive, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Batelco_Network_Operations_Centre_(NOC).JPG
+- `hl-server-rack.jpg` — Christopher Bowns, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Virginia_tech_xserve_cluster.jpg
+- `hl-server-room.jpg` — Wikimedia Commons contributor, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Knams-15-knsq-4.jpg
+- `hl-shredder.jpg` — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Paper_shredder_-_detail-9839.jpg
+- `hl-simulation-lab.jpg` — Quintanarroan, CC0, https://commons.wikimedia.org/wiki/File:MannequinDCSUQROO.jpg
+- `hl-smart-card.jpg` — Sezeruludag, CC BY 4.0, https://commons.wikimedia.org/wiki/File:BioAffix_Cardreader_Wall.png
+- `hl-smart-scale.jpg` — Qurren, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dretec_digital_bathroom_scale_BS-164.jpg
+- `hl-smartphone-desk.jpg` — www.Pixel.la Free Stock Photos, CC0, https://commons.wikimedia.org/wiki/File:Apple-iphone-smartphone-desk_(24243796611).jpg
+- `hl-smartwatch.jpg` — Eschenzweig, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Smartwatch-health2.png
+- `hl-spreadsheet-screen.jpg` — MikeRun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lab-notebook-spreadsheet-simulation.jpg
+- `hl-stethoscope-books.jpg` — Kiruthikapalani, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stethoscope(medical).jpg
+- `hl-sticky-notes.jpg` — Stussll, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Valencia_Bikeway_Improvements_Open_House_and_Public_Hearing.jpg
+- `hl-study-desk-lamp.jpg` — Yuyudevil, Public domain, https://commons.wikimedia.org/wiki/File:Bookstand_with_desk_lamp.jpg
+- `hl-surgical-robot.jpg` — Rick C. Slater, Nicholas J. Farber, Julie M. Riley, Yaniv Shilo, Michael C. Ost, CC BY 4.0, https://commons.wikimedia.org/wiki/File:DaVinci-robotic-Si-surgical-platform-port-placement.jpg
+- `hl-tablet-desk.jpg` — Niklas Veenhuis niklasveenhuis, CC0, https://commons.wikimedia.org/wiki/File:Gadgets_on_a_desk_(Unsplash).jpg
+- `hl-target-arrow.jpg` — Wacky1976, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Archery_Arrows_Target_WA_80z.jpg
+- `hl-telemedicine-cart.jpg` — USDAgov, Public domain, https://commons.wikimedia.org/wiki/File:Hope_Family_Health_High_Speed_Broadband_to_Patients_(20180927-RD-LSC-0147).jpg
+- `hl-test-tubes.jpg` — Frank Markesteijn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:3D_printed_test_tube_rack_in_use.jpg
+- `hl-textbooks.jpg` — Bergholt, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stack_of_Prolog_programming_textbooks_and_Derrida_and_Joyce.jpg
+- `hl-timeline-graphic.jpg` — Daredeviil, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Timeline_of_shutdown_events_in_Iran16sep-16oct.jpg
+- `hl-trophy.jpg` — Baku Flames International Festival of Creativity and Effectiveness, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Baku_Flames_award_–_Gold_Flame.png
+- `hl-ultrasound.jpg` — Harrison Keely, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_modern_medical_ultrasound_scanner.jpg
+- `hl-university-campus.jpg` — Daderot, CC0, https://commons.wikimedia.org/wiki/File:Students,_Engineering_Building_2_-_Hongo_Campus,_the_University_of_Tokyo_-_DSC05011.jpg
+- `hl-ups-battery.jpg` — Work With Sounds, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:UPS_-_uninterruptible_power_supply.JPG
+- `hl-usb-drive.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Usb_flash_drive_on_a_laptop_closeup.jpg
+- `hl-venn-diagram.jpg` — No machine-readable author provided. Dando Dangerslice assumed (based on copyright, Public domain, https://commons.wikimedia.org/wiki/File:Knowledge_venn_diagram.png
+- `hl-ventilator.jpg` — IDF Spokesperson's Unit photographer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ventilators_developed_by_IDF_Unit_81_and_Sheba_Medical_Center_for_corona_patients._XXII.jpg
+- `hl-waiting-chairs.jpg` — Infrogmation of New Orleans, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Social_Distanced_Waiting_Room,_LSU_Healthcare,_New_Orleans,_Sept_2022_01.jpg
+- `hl-wall-clock.jpg` — DanielPenfield, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:UnitedStatesPostOfficeNiagaraFalls2020InteriorClock.jpg
+- `hl-wearable-wrist.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:A_child_wears_a_smartwatch_on_her_wrist_while_picking_grass.jpg
+- `hl-webcam-desk.jpg` — Peterhcharlton, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Webcam_on_computer_screen.jpg
+- `hl-wheelchair.jpg` — Ibex73, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wheelchairs_in_a_hospital_corridor.jpg
+- `hl-whiteboard.jpg` — Wikimedia Finland, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Planning_the_strategy_(15009726734).jpg
+- `hl-wifi-router.jpg` — Mbrickn, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Outdoors_Wireless_Access_Point.jpg
+- `hl-world-map.jpg` — ChristianPluto, CC0, https://commons.wikimedia.org/wiki/File:World_Map_with_continents_and_borders.png
+- `hl-xray-machine.jpg` — Ptrump16, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dedicated_chest_x-ray_room.jpg
+- `hw-access-point.jpg` — Mbrickn, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Outdoors_Wireless_Access_Point.jpg
+- `hw-accessible-keyboard.jpg` — Humanblocks, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Assistive_keyboard_and_Joystick.jpg
+- `hw-ai-server.jpg` — Lawrence Systems, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_08.png
+- `hw-antenna.jpg` — LordOider, CC0, https://commons.wikimedia.org/wiki/File:Yagi-Uda_antenna_for_Wi-Fi_on_Router.jpg
+- `hw-antistatic-mat.jpg` — Toniperis, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Anti_static_mat.png
+- `hw-arduino.jpg` — Arduino SA, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Arduino_Esplora.jpg
+- `hw-assembly-line-car.jpg` — User: Anonyme, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg
+- `hw-battery-aa.jpg` — Multicherry, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Golden_Power_Power_Plus_AA_alkaline_batteries.jpg
+- `hw-bench-psu.jpg` — Derrick Parker, CC0, https://commons.wikimedia.org/wiki/File:Bench_power_supply.jpg
+- `hw-binary.jpg` — Graph+sas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Binary-code.png
+- `hw-bios-chip.jpg` — Siarhei Besarab, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BIOS_chip_MXIC_25L6406E_on_a_ThinkPad_X220_motherboard_(FRU_04W3286).jpg
+- `hw-blueprint.jpg` — Seattle Municipal Archives from Seattle, WA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Seattle_-_University_Bridge_blueprint,_1915_(49781358396).jpg
+- `hw-bluetooth-module.jpg` — Suyash Dwivedi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bluetooth_trans-receiver_module_(1).jpg
+- `hw-breadboard.jpg` — Chuck, Public domain, https://commons.wikimedia.org/wiki/File:BreadBoard_Circuit_Example.jpg
+- `hw-cable-management.jpg` — Tim Sheerman-Chase, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Back_of_Be_Quiet_PC_Case_Interior.jpg
+- `hw-cable-tester.jpg` — Adamantios, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cable-tester-and-analyzer-0d.jpg
+- `hw-calculator.jpg` — Joost J. Bakker IJmuiden, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Prinztronic_SR99M_pocket_calculator_made_in_Japan_(51878786866).jpg
+- `hw-capacitor.jpg` — Retired electrician, CC0, https://commons.wikimedia.org/wiki/File:Samsung_electrolytic_capacitors,_2001_01.jpg
+- `hw-case-fan.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Close_view_of_a_computer_component_with_a_fan_inside_a_case_under_blue_light.jpg
+- `hw-case-interior-rgb.jpg` — Tim Sheerman-Chase, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Be_Quiet_PC_Case_Interior_with_GTX_3060_and_P40.jpg
+- `hw-cell-tower.jpg` — Tony Webster, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cellular_5G_Equipment_-_Cell_Tower_Antennas.jpg
+- `hw-certificate.jpg` — Gpkp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Diploma_certificate,_Karnataka,_India_(2008)_01.jpg
+- `hw-checklist.jpg` — US Air Force from USA, Public domain, https://commons.wikimedia.org/wiki/File:Preflight_checklist_(14443492762).jpg
+- `hw-chess.jpg` — Andreas Kontokanis from Piraeus, Greece, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Hou_Yifan_(29762728494)_(cropped).jpg
+- `hw-chipset.jpg` — Jernej Furman from Slovenia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:GPT4_Chipset_Heatsink_On_Motherboard_(52917076439).jpg
+- `hw-clamp-meter.jpg` — Harke, Public domain, https://commons.wikimedia.org/wiki/File:Clampmeter_Fluke_337.jpg
+- `hw-clock-timing.jpg` — Glosome, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Quartz_Watch_Mechanism_Closeup.jpg
+- `hw-cmos-battery.jpg` — Kent Madsen, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:CMOS_Battery,_Motherboard.jpg
+- `hw-color-calibration.jpg` — © Ra Boe / Wikipedia Create the proper attribution for your usage by clicking on this button! This file is licensed unde, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Monitor_Calibration_2010-by-RaBoe-20.jpg
+- `hw-compressed-air.jpg` — drb400atx, Public domain, https://commons.wikimedia.org/wiki/File:Air_Duster_blowing_in_PC.jpg
+- `hw-controller.jpg` — Multicherry, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trust_GM-1500_gamepad_controller_1.jpg
+- `hw-corrosion-pcb.jpg` — Untergeek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Polysix_Battery_corroded_KLM367A_board_n.jpg
+- `hw-cpu-cooler.jpg` — D-Kuru, CC BY-SA 3.0 at, https://commons.wikimedia.org/wiki/File:Alpenf%C3%B6hn_Nordwand_%E2%80%93_CPU_tower_cooler-front_oblique_PNr%C2%B00303.jpg
+- `hw-cpu-die.jpg` — Martijn Boer, Public domain, https://commons.wikimedia.org/wiki/File:DEC_Alpha_21066-AA_CPU_die_shot_-_27776409539.jpg
+- `hw-cpu-install.jpg` — Porsche 911GT2, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ASUS_MainBoard_with_CPU_and_CPU_cooler_and_Memories.JPG
+- `hw-cpu-socket.jpg` — 极客湾Geekerwan, CC BY 3.0, https://commons.wikimedia.org/wiki/File:AMD_Epyc_9754_in_Dual-CPU-Socket-Serversystem_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_07.png
+- `hw-cpu.jpg` — Mister rf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Intel_SB80486DX2-50.jpg
+- `hw-crimp-tool.jpg` — www.heimnetzwerke.net, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Cable_stripper,_cable_tester_(RJ45,_RJ11),_LSA-Tool_and_crimping_tool.jpg
+- `hw-customer-desk.jpg` — Fumikas Sagisavas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:A_Simple_Computer_Repair_Shop.jpg
+- `hw-data-recovery.jpg` — Mk2010, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Actuator_arm_assembly_of_a_hard_disk_drive.jpg
+- `hw-datacenter.jpg` — Intel Free Press, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Energy_Efficient_Processors.jpg
+- `hw-dc-motor.jpg` — Retired electrician, CC0, https://commons.wikimedia.org/wiki/File:%D0%94%D0%9F-25-2,5-4-27-1%D0%9C3681-%D0%A011-%D0%A33_Soviet_DC_motor_01.jpg
+- `hw-desk-ergonomic.jpg` — ScriptDoggie, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Steelcase_Leap_V2_office_chair_with_headrest.jpg
+- `hw-diode.jpg` — me, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Electronic_component_diodes.jpg
+- `hw-dock.jpg` — Ximeg, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Thinkpad_docking_station_with_T61_laptop.JPG
+- `hw-dram-chip.jpg` — ArnoldReinhold, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:16K_DRAM_array.agr.jpg
+- `hw-dual-monitor.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dual_monitor_setup_in_a_gaming_room_with_keyboard_and_mouse_in_focus.jpg
+- `hw-dust-pc.jpg` — McZusatz, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Dusty_computer_cooling_fan.JPG
+- `hw-ear-hearing.jpg` — BIT0865, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Close_up_of_man%27s_ear.jpg
+- `hw-engineer-desk.jpg` — U.S. Air Force AFRL by Keith C Lewis, Public domain, https://commons.wikimedia.org/wiki/File:Dr_Emily_Heckman,_Principal_Electronics_Engineer_from_the_Sensors_Directorate_of_the_Air_Force_Research_Laboratory,_leads_a_team_of_engineers_and_scientists_in_the_development_of_new_products_for_the_warfighter_(8215689).jpg
+- `hw-eniac.jpg` — The original uploader was TexasDex at English Wikipedia ., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ENIAC_Penn1.jpg
+- `hw-esd-strap.jpg` — Kms, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Antistatic_wrist_strap.jpg
+- `hw-ethernet-cable.jpg` — www.heimnetzwerke.net, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Patch_cable_with_RJ45_connector.jpg
+- `hw-ethernet-port.jpg` — Pittigrilli, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:RJ-45_Ethernet_socket_on_Lenovo_T410_Laptop_(cropped).jpg
+- `hw-ethernet-switch-home.jpg` — Photeka, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Netgear_5-port_Gigabit_Desktop_Switch_GS105.jpg
+- `hw-exam-paper.jpg` — N509FZ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chinese_braille_exam_paper_in_2014_National_College_Entrance_Examination_(20171015160506).jpg
+- `hw-external-drive.jpg` — Editor182 ( talk ), Public domain, https://commons.wikimedia.org/wiki/File:Toshiba_1_TB_External_USB_Hard_Drive.jpg
+- `hw-eye-vision.jpg` — che (Please credit as "Petr Novák, Wikipedia" in case you use this outside Wikimedia projects.), CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Eye_iris.jpg
+- `hw-factory-assembly.jpg` — Bananovaya, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Huaptec_manufacture.jpg
+- `hw-fence-gate.jpg` — Acabashi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Boundary_gate_and_fence.jpg
+- `hw-fiber-optic.jpg` — Asurnipal, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Optical_fiber_connectors-optical_patch_cable-01ASD.jpg
+- `hw-fiber-splice.jpg` — U.S. Air Force photo by Senior Airman Greydon Furstenau, Public domain, https://commons.wikimedia.org/wiki/File:Connecting_Incirlik_Air_Base,_one_cable_at_a_time_(9241109).jpg
+- `hw-fingerprint.jpg` — Rachmaninoff, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Fingerprint_scanner_identification.jpg
+- `hw-fire-heat.jpg` — MarcusObal, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:FIRE_01.JPG
+- `hw-firewall.jpg` — Zuzu, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Netgear_ProSafe_Dual_WAN_VPN_Gigabit_Firewall_FVS336G_opening.jpeg
+- `hw-flash-chip.jpg` — Cmuelle8, CC0, https://commons.wikimedia.org/wiki/File:MK809III_V1.0_130606_inside_NAND_AP6210-WIFI.jpg
+- `hw-gaming-pc.jpg` — Jacek Halicki, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Wn%C4%99trze_komputera_PC.jpg
+- `hw-gloves-esd.jpg` — BlueThunderTechnologies, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nitrile_Glove_for_Clean_Room.jpg
+- `hw-gpu-install.jpg` — Chris Whytehead, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Iyonix_motherboard.jpg
+- `hw-gpu.jpg` — Advanced Micro Devices, Inc. (AMD), CC BY (Attribution), https://commons.wikimedia.org/wiki/File:ATI_Radeon_HD_5970_Graphics_Card-oblique_view.jpg
+- `hw-graph-paper.jpg` — Konto na chwilę, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Plotting_paper.jpg
+- `hw-hdd.jpg` — Mk2010, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg
+- `hw-heatsink.jpg` — Sebastian high, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Moderate-Pin-Fin-Heatsink-Aluminium-.jpg
+- `hw-helmet-safety.jpg` — Peachyeung316, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:White_Hard_hat_and_grey_gloves.jpg
+- `hw-ic-chip.jpg` — Tobias "ToMar" Maier, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Integrated_sound_chip_and_digital_audio_pin_header_in_comparison_to_M3_screw_head.jpg
+- `hw-inductor.jpg` — ArnoldReinhold, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tank_coil_inductor.agr.jpg
+- `hw-infrared-thermometer.jpg` — Ph0705, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Infrared_thermometer_(Innovo).jpg
+- `hw-keyboard.jpg` — Thanasis Termitzoglou, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mechanical_keyboard_example.jpg
+- `hw-led-circuit.jpg` — Trougnouf, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_through-hole_LED_on_a_breadboard.jpg
+- `hw-library.jpg` — Andy Li, CC0, https://commons.wikimedia.org/wiki/File:Bookshelves_in_Hove_Library_2025-08-20.jpg
+- `hw-liquid-cooling.jpg` — The original uploader was Grezur at Polish Wikipedia ., CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Processor-water_cooling_unit.jpg
+- `hw-lock-chain.jpg` — Lacz02, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg
+- `hw-logic-analyzer.jpg` — Dilshan Jayakody from Maharagama, Sri Lanka, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:8_Channel_USB_logic_analyzer_(5172098966).jpg
+- `hw-lora-antenna.jpg` — Fabian Horst, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018-08-15_-_DIY_LoRaWAN_Gateway_(1).jpg
+- `hw-map-network.jpg` — NASA's Scientific Visualization Studio - USRA/Kel Elkins, NASA/GSFC/William Putman, Public domain, https://commons.wikimedia.org/wiki/File:Spinning_Earth_with_clouds,_atmosphere,_and_night_lights_(SVS5570_-_5500_still).jpg
+- `hw-maze.jpg` — Sillerkiil, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aerial_view_of_labyrinth_in_a_hemp_field_in_Kanepi_parish,_Estonia.jpg
+- `hw-mesh-wifi.jpg` — Haydn Blackey from Cardiff, Wales, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mesh_WiFi_System_Router_(50551414866).jpg
+- `hw-microcontroller.jpg` — Profpcde, CC0, https://commons.wikimedia.org/wiki/File:Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg
+- `hw-microscope-pcb.jpg` — Psychlist1972, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Soldering_Bench_with_Microscope.jpg
+- `hw-mini-pc.jpg` — Bruno413, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Trigkey_S5_Mini_PC.jpg
+- `hw-monitor.jpg` — Markus Spiske markusspiske, CC0, https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg
+- `hw-motherboard.jpg` — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Asus_P8H61-MX_USB3_-_uATX_motherboard-6071.jpg
+- `hw-mouse.jpg` — F ASTILY, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Computer_mouse_1_2015-02-28.JPG
+- `hw-multimeter.jpg` — Cyril Mechkov -- Circuit-fantasist, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Biasing_battery_diode_vom_1000.jpg
+- `hw-nas.jpg` — Hämmerle S, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Network_Attached_Storage.jpg
+- `hw-network-ops.jpg` — Courtesy of NASA-JPL, JPL Public Affairs Office, Public domain, https://commons.wikimedia.org/wiki/File:Interior_View_of_the_Network_Operations_Control_Center-jpl.jpg
+- `hw-network-switch.jpg` — Dsimic, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg
+- `hw-notebook-notes.jpg` — Federal Bureau of Investigation, Public domain, https://commons.wikimedia.org/wiki/File:EFTA00002061_-_Notebook_with_handwritten_entries_detailing_daily_tasks_and_activities_on_July_31_2019_including_work_hours_vessel_inspections_and_crew_assignments.jpg
+- `hw-nvme.jpg` — User5515, CC0, https://commons.wikimedia.org/wiki/File:256GB_2230_NVME_SSD_%2B_256GB_NGFF_SSD.jpg
+- `hw-old-computer.jpg` — Swtpc6800 en:User:Swtpc6800 Michael Holley, Public domain, https://commons.wikimedia.org/wiki/File:Processor_Technology_SOL_20_Computer.jpg
+- `hw-opamp.jpg` — Mister rf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LM358N.jpg
+- `hw-oscilloscope-wave.jpg` — Pittigrilli, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sine_wave_10_kHz_displayed_on_analog_oscilloscope.jpg
+- `hw-oscilloscope.jpg` — Wikimedia Commons contributor, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Waveform_monitor.jpg
+- `hw-padlock.jpg` — Trougnouf, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg
+- `hw-patch-panel.jpg` — Kbh3rd, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ethernet_Patch_Panel_20171121_130458.jpg
+- `hw-pc-build-hands.jpg` — Georgia National Guard from United States, CC BY 2.0, https://commons.wikimedia.org/wiki/File:25B_course_student_installs_a_motherboard_(5393709565).jpg
+- `hw-pc-open.jpg` — F ASTILY, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Custom_Computer_with_Open_Case_1_2018-05-06.jpg
+- `hw-pcb-schematic.jpg` — pipol74, Public domain, https://commons.wikimedia.org/wiki/File:Circuit_serie.jpg
+- `hw-pcb-traces.jpg` — Siarhei V, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flipper_Zero_official_WiFi_Devboard_Module_v1.1_PCB.jpg
+- `hw-pcb.jpg` — DiscoA340, CC0, https://commons.wikimedia.org/wiki/File:Close-up_of_a_VHS_Player_Circuit_Board_2.jpg
+- `hw-printer.jpg` — Solomon203, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sharp_MX-M465_of_Aurora_Office_Equipment_20161029.jpg
+- `hw-prism-light.jpg` — Nikk, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Beam_splitting_prisms_with_blue_laser.jpg
+- `hw-psu-cables.jpg` — Project Kei, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Full_modular_ATX_power_supply_unit.jpg
+- `hw-psu.jpg` — Dmitry Makeev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ATX_Computer_power_supply_unit.jpg
+- `hw-quality-inspection.jpg` — Bujojohn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Quality_control_laboroatory_inside.jpg
+- `hw-quantum.jpg` — Ragsxl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg
+- `hw-queue.jpg` — Torstein Frogner, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:People_standing_in_ticket_queue_at_Gare_du_Nord,_Paris.jpg
+- `hw-rack-cables.jpg` — BrokenSphere, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Panduit_Pan-Net_Cable_Management_System_front.JPG
+- `hw-ram-install.jpg` — Siarhei Besarab, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lenovo_ThinkPad_X220_Motherboard_(FRU_04W3286)_with_16GB_Crucial_RAM.jpg
+- `hw-ram.jpg` — Bretwa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2*8Go_DDR4_Corsair_-_2018-05-08.jpg
+- `hw-raspberry-pi.jpg` — Laserlicht, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg
+- `hw-recycle-ewaste.jpg` — Syced, CC0, https://commons.wikimedia.org/wiki/File:Electronic_junk_separation_in_view_of_recycling_2.jpg
+- `hw-repair-bench.jpg` — germanium from Eichwalde, Germany, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Guitar_effects_units_workbench_-_building_a_JRC386_or_LM386-based_distortion_(2007-01-21_12.00.44_by_germanium).jpg
+- `hw-resistor.jpg` — Afrank99, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:3_Resistors.jpg
+- `hw-rework.jpg` — Krzysztof Popławski, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:8_%C5%9Al%C4%85ski_Festiwal_Nauki,_MCK,_Katowice,,_09.12.2024,_1234.jpg
+- `hw-road-junction.jpg` — Maame1Yaa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mango_road_and_Horticulture_Department_intersection,_KNUST.jpg
+- `hw-robot-arm.jpg` — Oleg Yunakov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg
+- `hw-router-home.jpg` — Hayden Schiff, CC BY 4.0, https://commons.wikimedia.org/wiki/File:TP-Link_TL-WR740N_router_HS1_transparent.png
+- `hw-sata-cable.jpg` — Gpkp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:SATA_cables_(2026).jpg
+- `hw-scales-balance.jpg` — Nikodem Nijaki, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg
+- `hw-sd-card.jpg` — Afrank99, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:MicroSD_card_2GB_focus-stacked.jpg
+- `hw-sensor-temp.jpg` — Suyash Dwivedi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DHT22_digital_temperature_and_humidity_sensor_module_pcb.jpg
+- `hw-server-board.jpg` — deksor, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:IBM_PC_Server_320_motherboard_front.jpg
+- `hw-server-rack.jpg` — Derrick Coetzee from Berkeley, CA, USA, CC0, https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
+- `hw-servo.jpg` — Suyash Dwivedi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tower_Pro_SG90_micro_servo_motor.jpg
+- `hw-seven-segment.jpg` — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Technoline_WT_495_-_board_-_seven_segment_LED_display_SY-YA49402-10GH-0185.jpg
+- `hw-sff-pc.jpg` — F ASTILY, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cooler_Master_Elite_Midnight_Black_Mini-ITX_Case_4_2019-02-16.jpg
+- `hw-signal-generator.jpg` — bengt-re, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Tektronix_FG_504_Function_generator_with_DC_503_Universal_Counter_a.jpg
+- `hw-silicon-wafer.jpg` — Sangitiana Fararano, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Wafer_20110212.jpg
+- `hw-smart-home.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woman_adjusts_temperature_on_smart_thermostat_with_remote_control_at_home.jpg
+- `hw-soc.jpg` — htomari, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Large_chip_on_IBM_69X6294_System_36_38_workstation_emulation_Adapter_A_(15364951144).jpg
+- `hw-solder-station.jpg` — James Bastow, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Electronics_workbench.jpg
+- `hw-soldering.jpg` — U.S. Navy photo by Mass Communication Specialist Seaman John Wagner, Public domain, https://commons.wikimedia.org/wiki/File:US_Navy_070129-N-3038W-059_Electronics_Technician_3rd_Class_Christopher_Ralph_uses_a_soldering_iron_to_make_repairs_on_a_circuit_board_in_the_micro-miniature_electronics_repair_shop_aboard_the_Nimitz-class_aircraft_carrier_USS.jpg
+- `hw-sound-meter.jpg` — Jean-Etienne Minh-Duy Poirrier from USA, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:DB_meter_(3593475816).jpg
+- `hw-speaker-driver.jpg` — Mega Voice San Isidro, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Woofer_extend_sublow_8.jpg
+- `hw-square-wave.jpg` — User:Xato, CC0, https://commons.wikimedia.org/wiki/File:Triangular_wave_and_square_wave_on_oscilloscope_screen.jpg
+- `hw-ssd.jpg` — D-Kuru, CC BY-SA 3.0 at, https://commons.wikimedia.org/wiki/File:Vertex_2_Solid_State_Drive_by_OCZ-top_oblique_PNr%C2%B00307.jpg
+- `hw-static-electricity.jpg` — UCL Mathematical & Physical Sciences from London, UK, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Van_de_Graaff_(25112074267).jpg
+- `hw-stepper.jpg` — DotEagle, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arduino_UNO_compatible_board,_CNC_shield_stepper_motor_controller,_and_a_NEMA_17_stepper_motor.jpg
+- `hw-stopwatch.jpg` — U.S. Navy photo by Chief Photographer's Mate Chris Desmond., Public domain, https://commons.wikimedia.org/wiki/File:Stopwatch_in_a_Physical_Fitness_Test.jpg
+- `hw-tape-drive.jpg` — Mister rf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Magnetic-tape_data_storage.jpg
+- `hw-thermal-camera.jpg` — Jonathan Clemens ( Jclemens ( talk )), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Thermal_imaging_camera_side.jpg
+- `hw-thermal-paste.jpg` — FxJ, Public domain, https://commons.wikimedia.org/wiki/File:Thermal_compound_pl.jpg
+- `hw-thermometer-lab.jpg` — Lilly_M, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Laboratory_thermometer-02.jpg
+- `hw-toolkit.jpg` — oomlout, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Precision_Screwdriver_Set_2.jpg
+- `hw-tpu.jpg` — Zinskauf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tensor_Processing_Unit_3.0.jpg
+- `hw-traffic-jam.jpg` — NOMAD, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Trafficjamdelhi.jpg
+- `hw-transformer.jpg` — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Philips_N4422_-_power_supply_transformer-2098.jpg
+- `hw-transistor.jpg` — ArnoldReinhold, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Transistors.agr.jpg
+- `hw-tuning-fork.jpg` — K.Venkataramana, CC0, https://commons.wikimedia.org/wiki/File:Tuning_forks_-_Various_frequencies.jpg
+- `hw-ultrasonic-sensor.jpg` — SparkFun, CC BY 2.0, https://commons.wikimedia.org/wiki/File:SparkFun_HC-SR04_Ultrasonic-Sensor_13959-01a.jpg
+- `hw-ultrawide.jpg` — Lipsbaterando, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Monitor_ultrawide_21_9.jpg
+- `hw-ups.jpg` — MSDN.WhiteKnight, CC0, https://commons.wikimedia.org/wiki/File:APC_Back-UPS_ES525.jpg
+- `hw-usb-cable.jpg` — Logant547, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Two_USB-C_connectors_being_held.jpg
+- `hw-usb-flash.jpg` — Jacek Halicki, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Pendrive%27y_Verbatim_Store_%E2%80%98n%E2%80%99_Click_16_GB_(1).jpg
+- `hw-vacuum-tube.jpg` — Mister rf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CK512AX_vs_standard_vacuum_tubes.jpg
+- `hw-vrm.jpg` — Raiden, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Socket_VRM.JPG
+- `hw-watt-meter.jpg` — Gareth.randall, Public domain, https://commons.wikimedia.org/wiki/File:Plug-in_Power_%26_Energy_Monitor_in_UK_Domestic_Mains_Socket.jpeg
+- `hw-wearable.jpg` — Jiri Brozovsky from Ostrava, Czech Republic, CC BY 2.0, https://commons.wikimedia.org/wiki/File:The_smallest_Palm_PDA_(34651142366).jpg
+- `hw-whiteboard-design.jpg` — Phil Manker, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Modern_Architectural_Details-_brightcove_Glass_Dry_Marker_Panel_System_by_Phil_Manker_(7349701020).jpg
+- `hw-workstation.jpg` — Wikimedia Commons contributor, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dual_Dell_monitor_workstation_setup.jpg
+- `swa-abacus.jpg` — Aliva Sahoo, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Red_Bead_Abacus_Display.jpg
+- `swa-accessibility-desktop.jpg` — Humanblocks, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Assistive_keyboard_and_Joystick.jpg
+- `swa-accessibility-phone.jpg` — https://www.myupchar.com/en, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Depiction_of_a_visually_impaired_person_finding_their_way_using_a_white_cane.png
+- `swa-adaptive-controller.jpg` — InclusiveGameLab, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Using-Proteus-Controller_03_CC-BY-SA.jpg
+- `swa-airport-travel.jpg` — Akbarali, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cochin_international_airport_seating_arrangements_for_travelers_2.jpg
+- `swa-analytics-monitor.jpg` — Ldecola, CC0, https://commons.wikimedia.org/wiki/File:Titanic_survivor_by_class_bar_charts.png
+- `swa-app-testing-lab.jpg` — Zuko.io Images, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Split_Testing_-_Analysing_AB_Test_Results_on_Mobile_Device.jpg
+- `swa-arcade-cabinet.jpg` — PattayaPatrol, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DFC_0797_Close-up_of_a_row_of_retro_arcade_game_joysticks_glowing_with_neon_blue_and_pink_lights.jpg
+- `swa-architecture-drawing.jpg` — Richard Dielmann, Public domain, https://commons.wikimedia.org/wiki/File:Physikalischer_Verein_(1899),_draft_of_floor_0_by_Dielmann.jpg
+- `swa-archive-documents.jpg` — mooncow, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Documents_on_shelves_in_the_archive_store_(History_Centre)_at_the_Herbert.jpg
+- `swa-assembly-line.jpg` — Marek Ślusarczyk ( Tupungato ) Photo portfolio, CC BY 3.0, https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg
+- `swa-backup-generator.jpg` — Cantons-de-l'Est, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BSPS_backup_power_system.jpg
+- `swa-backup-snapshot.jpg` — Evan-Amos, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:35-Desktop-Hard-Drive.jpg
+- `swa-badge-reader.jpg` — Globetrotter19, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Krusp%C3%A9rstrasse_2,_Fl%C3%BCgel_A,_Zutrittskontrolle,_2024_L%C3%A1gym%C3%A1nyos.jpg
+- `swa-bell-curve.jpg` — Ajay Raavi MD JD, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bell_curve.jpg
+- `swa-blueprint-plan.jpg` — Answir, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hugman-Silber-Architects-blueprint-1.jpg
+- `swa-board-game.jpg` — Crumpylicious Blog, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Table_Taft_Board_Game_Caf%C3%A9_interior.jpg
+- `swa-brain-scan.jpg` — Bobjgalindo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:MRI_brain_tumor.jpg
+- `swa-bridge-engineering.jpg` — Derek Jensen ( Tysto ), Public domain, https://commons.wikimedia.org/wiki/File:Cincinnati-roebling-suspension-bridge.jpg
+- `swa-btree-diagram.jpg` — Grundprinzip, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Bplustree.png
+- `swa-cafe-laptop.jpg` — Muhammad Raufan Yusup muhraufan, CC0, https://commons.wikimedia.org/wiki/File:Man_sitting_with_laptop_(Unsplash).jpg
+- `swa-calculator-cost.jpg` — Artsy Crafty, CC0 1.0, https://stocksnap.io/photo/bank-finance-OLL4BSGLBE
+- `swa-calculator-data.jpg` — Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Laptop,_Small_notebook,_Netbook,_Rostov-on-Don,_Russia.jpg
+- `swa-camera-vision.jpg` — Rishabh Varshney rishabh, CC0, https://commons.wikimedia.org/wiki/File:Outdoor_cctv_(Unsplash).jpg
+- `swa-card-index.jpg` — Michael Holley Swtpc6800, Public domain, https://commons.wikimedia.org/wiki/File:Copyright_Card_Catalog_Drawer.jpg
+- `swa-cctv-monitors.jpg` — Mark Yeomans, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CCTV_control_room_monitor_wall.jpg
+- `swa-cell-tower.jpg` — Tony Webster, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Antenna_in_Jeffrey_City,_Wyoming.jpg
+- `swa-charts-wall.jpg` — Evaugartechea, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Clusters_of_graphs_on_the_wall.jpg
+- `swa-chatbot-phone.jpg` — Unknown author Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png
+- `swa-checklist-clipboard.jpg` — This image was released by the United States Marine Corps with the ID 100914-M-0646Q-45 (n, Public domain, https://commons.wikimedia.org/wiki/File:USMC-100914-M-0646Q-45.jpg
+- `swa-chess-board.jpg` — Wilfredo Rodríguez (Wilfredor), CC0, https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg
+- `swa-chess-computer.jpg` — Morn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mephisto_Bistro_chess_computer.jpg
+- `swa-code-monitor.jpg` — Markus Spiske markusspiske, CC0, https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg
+- `swa-code-review.jpg` — Matthew (WMF), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Code_Review_photos-6.jpg
+- `swa-code-screen.jpg` — Ilya Pavlov ilyapavlov, CC0, https://commons.wikimedia.org/wiki/File:Colorful_lines_of_code_(Unsplash).jpg
+- `swa-coder-desk.jpg` — Anita Peeples, CC0 1.0, https://stocksnap.io/photo/guy-man-DO1KKRFQMB
+- `swa-control-room.jpg` — Siarhei Besarab, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Diagnostic_monitors_in_the_control_room_of_Wendelstein_7-X.jpg
+- `swa-copyright-books.jpg` — Falls, C. B. (Charles Buckles), 1874-1960, artist, Public domain, https://commons.wikimedia.org/wiki/File:Soldier_with_stack_of_books_from_1918_Bookplate_of_War_Service_Library_LCCN2016646251_(cropped).jpg
+- `swa-courtroom.jpg` — Michael D Beckwith, CC0, https://commons.wikimedia.org/wiki/File:Beverley_Guildhall_Courtroom.jpg
+- `swa-cpu-chip.jpg` — Thomas Schanz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:HP-HP9000-PARISC-PA7100-CPU-Chip.jpg
+- `swa-credit-card.jpg` — Hloom Templates, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Paying_with_a_Credit_Card_(28886645201).jpg
+- `swa-dashboard-screens.jpg` — UrusHyby, CC0, https://commons.wikimedia.org/wiki/File:Real-time_bus_tracking_control_room_in_Lebanon.jpg
+- `swa-data-center-aisle.jpg` — ItsNyoty, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Datacenter_cold_aisle.jpg
+- `swa-data-center-cables.jpg` — Federal Bureau of Investigation, Public domain, https://commons.wikimedia.org/wiki/File:EFTA00002005_-_Server_rack_filled_with_networking_equipment_and_cables_including_blue_Ethernet_connections_and_orange_wires_in_a_data_center_environment.jpg
+- `swa-data-center-cooling.jpg` — Rsparks3, CC0, https://commons.wikimedia.org/wiki/File:Data_center_cooling_tower.jpg
+- `swa-data-labeling.jpg` — Nacho Kamenov and Humans in the Loop, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Data_annotators_labeling_data_by_Nacho_Kamenov_%26_Humans_in_the_Loop.jpg
+- `swa-data-racks-row.jpg` — , CSIRO, CC BY 3.0, https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2042_A_row_of_computer_servers_in_a_server_rack.jpg
+- `swa-database-server.jpg` — Abigor, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
+- `swa-debugging-desk.jpg` — PhotographyEdits, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Android_Debug_Bridge_in_GNOME_terminal.png
+- `swa-developer-office.jpg` — DFID - UK Department for International Development, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mariam_and_Uche,_a_statistician_and_a_software_developer_in_Lagos_(8102029130).jpg
+- `swa-dice-game.jpg` — JuliaC2006 from Rochester, UK, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dice!_(53251753675).jpg
+- `swa-dice-probability.jpg` — Nø, CC0, https://commons.wikimedia.org/wiki/File:Probability_distributions_casting_two_dice_or_10_coins.png
+- `swa-door-lock.jpg` — Belchers Albert, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Stainless_steel_room_door_handle_lock_keys_Oct-2011_HK_Ip4.jpg
+- `swa-drawing-tablet.jpg` — Iwan Gabovitch from Berlin, Germany, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Drawing_Cats_on_Wacom_Intuos3_A5_graphics_tablet_-_Global_Game_Jam_Berlin_2014.jpg
+- `swa-drone.jpg` — Josh Sorenson, CC0, https://commons.wikimedia.org/wiki/File:Quadcopter_camera_drone_in_flight.jpg
+- `swa-elderly-computer.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Senior_woman_using_laptop_at_home.jpg
+- `swa-embedding-diagram.jpg` — Singerep, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Word_vector_illustration.jpg
+- `swa-eniac.jpg` — Ik T from Kanagawa, Japan, CC BY 2.0, https://commons.wikimedia.org/wiki/File:ENIAC_%E3%83%BC_Computer_History_Museum_(30861732086).jpg
+- `swa-enigma-machine.jpg` — Museum für Kommunikation Berlin, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Enigma_I_cipher_machine_Museum_of_Communication_Berlin_cropped.jpg
+- `swa-enterprise-office.jpg` — Adam Jones, Ph.D., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Old_Town_Architecture_Reflected_in_Modern_Facade_-_Geneva_-_Switzerland.jpg
+- `swa-er-diagram.jpg` — Hagay Galay, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:An_example_of_entity_relationship_diagram_in_Hebrew.jpg
+- `swa-esports-arena.jpg` — DJTechYT, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Riot_Games_Arena_VCT_Americas_February_2024.jpg
+- `swa-ethernet-cable-home.jpg` — Santeri Viinamäki, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Network_cables_plugged_to_router_20170903.jpg
+- `swa-ethics-scales.jpg` — Globetrotter19, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Bajcsy-Zsilinszky_Stra%C3%9Fe_3,_Statue,_2021_Kaposv%C3%A1r.jpg
+- `swa-evidence-bags.jpg` — IAEA Imagebank, CC BY 2.0, https://commons.wikimedia.org/w/index.php?curid=92341250
+- `swa-external-drive.jpg` — Editor182 ( talk ), Public domain, https://commons.wikimedia.org/wiki/File:Toshiba_1_TB_External_USB_Hard_Drive.jpg
+- `swa-family-computer.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Child_playing_while_parent_works_on_laptop_at_home_during_daytime.jpg
+- `swa-fiber-optic.jpg` — Asurnipal, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Optical_fiber_cable-01ASD.jpg
+- `swa-file-folders.jpg` — Federal Bureau of Investigation, Public domain, https://commons.wikimedia.org/wiki/File:EFTA00000041_-_Cluttered_office_storage_area_featuring_black_filing_cabinets_hanging_folders_a_FedEx_package_and_various_boxes.jpg
+- `swa-filing-cabinet.jpg` — Credits to Mourad Ben Abdallah / Wikimedia Commons, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:UNOG_Library_Filing_Cabinet.JPG
+- `swa-fingerprint-dusting.jpg` — Spc. Mark VanGerpen, Public domain, https://commons.wikimedia.org/wiki/File:Afghan_investigators_sharpen_forensic_skills_130610-Z-LN227-098.jpg
+- `swa-fingerprint-phone.jpg` — Raimond Spekking, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Huawei_Mate_10_Lite_-_fingerprint_sensor-5003.jpg
+- `swa-flowchart.jpg` — National Heart, Lung, and Blood Institute, Public domain, https://commons.wikimedia.org/wiki/File:Assessment_and_treatment_algorithm_for_overweight_and_obesity.png
+- `swa-foldable-phone.jpg` — Ka Kit Pang, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Foldable_Smartphones.jpg
+- `swa-forensic-lab.jpg` — CID Command Public Affairs, Public domain, https://commons.wikimedia.org/wiki/File:US_Army_51869_CID_lab_processes_evidence.jpg
+- `swa-game-controller.jpg` — InclusiveGameLab, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-with-PS5-Controller_04_CC-BY-SA.jpg
+- `swa-game-dev-desk.jpg` — Official GDC, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Jonatan_S%C3%B6derstr%C3%B6m_(Cactus)_-_Game_Developers_Conference_2010.jpg
+- `swa-gaming-pc.jpg` — Benlisquare, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ricer_gaming_PC_with_CPU_watercooler.jpg
+- `swa-gate-padlock.jpg` — Bich Tran, CC0, https://commons.wikimedia.org/wiki/File:Closeup-photography-of-white-gate-with-brass-colored-padlock-846288.jpg
+- `swa-gears-machine.jpg` — Diacritica, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Abandoned_concrete_factory_mechanism.jpg
+- `swa-go-board.jpg` — Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Go_(13%C3%9713)_--_2021_--_6741.jpg
+- `swa-governance-meeting.jpg` — Breather, CC0 1.0, https://stocksnap.io/photo/interior-design-N3DP51WC97
+- `swa-gpu-server.jpg` — Lawrence Systems, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_08.png
+- `swa-graph-diagram.jpg` — Logan Essex, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:NetworkGraph.png
+- `swa-hard-drive-open.jpg` — Mk2010, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Hard_disk_drive_platter,_Samsung_MP0402H.jpg
+- `swa-hard-drives.jpg` — epSos.de, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Computer_Memory_Hard_Drive_Disk_HDD_Storage_Technology.jpg
+- `swa-hazmat-team.jpg` — U.S. Navy photo by Chief Photographer's Mate Johnny Bivera., Public domain, https://commons.wikimedia.org/wiki/File:US_Navy_030326-N-2383B-555_Chief_Petty_Officer_Mike_Cooper_inspects_the_material_for_a_chemical_protective_suit_at_a_static_display.jpg
+- `swa-home-camera.jpg` — Ring, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ring_video_doorbell.jpg
+- `swa-home-pc-desk.jpg` — Robert Nelson from Brooksville, Florida, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:24_inch_iMac_monitor.jpeg
+- `swa-human-robot.jpg` — European Space Agency, CC BY-SA 3.0 igo, https://commons.wikimedia.org/wiki/File:Controlling_robots_ESA376864.jpg
+- `swa-humanoid-robot.jpg` — U.S. Navy photo by John F. Williams, Public domain, https://commons.wikimedia.org/wiki/File:US_Navy_100531-N-7676W-075_Visitors_interact_with_the_mobile,_dexterous,_social_(MDS)_robot_Octavia_at_the_Office_of_Naval_Research_(ONR)_exhibit_during_Fleet_Week_New_York_2010.jpg
+- `swa-incident-meeting.jpg` — Salud Carbajal, Public domain, https://commons.wikimedia.org/wiki/File:COVID-19_Incident_Management_Team_meeting_at_Vanderberg_Air_Force_Base_-_2020-05-08.jpg
+- `swa-index-cards.jpg` — Pittigrilli, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Filing_box_with_index_cards_containing_customer_data_of_a_small_business_(2022).jpg
+- `swa-industrial-pipeline.jpg` — Hermann Luyken, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1998.11.16_Pipes.jpg
+- `swa-key-ring.jpg` — Pittigrilli, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Various_keys_on_keyring.jpg
+- `swa-keyboard-close.jpg` — Subhashish Panigrahi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Artwork_of_typing_using_a_computer_keyboard.jpg
+- `swa-laptop-code.jpg` — Slashme, CC0, https://commons.wikimedia.org/wiki/File:RustCodeOnScreen.jpg
+- `swa-lecture-hall.jpg` — https://wiki.alumni.net/wiki/Special:Contributions/Tomacruz, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Pimentel_Hall,_University_of_California,_Berkeley_2009-07-03-08-33-43.jpg
+- `swa-level-sketch.jpg` — I G, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Video_Game_Design_on_Paper_at_Game_Jam.jpg
+- `swa-library-catalog.jpg` — MarkBuckawicki, CC0, https://commons.wikimedia.org/wiki/File:Wooden_Card_Catalog_Furniture.jpg
+- `swa-library-search.jpg` — Asturio Cantabrio, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hamamatsu_Municipal_Sakuma_Library_reading_room_ac_(1).jpg
+- `swa-linked-list-diagram.jpg` — Vhcomptech, Public domain, https://commons.wikimedia.org/wiki/File:LinkedList.jpg
+- `swa-linux-desktop.jpg` — Solijon Solayev, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arch_Linux_system_update_via_pacman_on_an_Acer_laptop.jpg
+- `swa-load-balancing-diagram.jpg` — Gorgonzola-oh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:AgensSQL_HA_Clustering.png
+- `swa-log-screens.jpg` — U.S. Navy photo, Public domain, https://commons.wikimedia.org/wiki/File:US_Navy_050616-N-0000P-073_Commander,_Carrier_Strike_Group_Five_(CSG-5),_Rear_Adm._Jamie_D._Kelly,_left,_and_personnel_monitor_computer_screens_in_the_Combat_Direction_Center_aboard_USS_Kitty_Hawk_(CV_63).jpg
+- `swa-magnifying-code.jpg` — Heptagon, Public domain, https://commons.wikimedia.org/wiki/File:Magnifying_glass2.jpg
+- `swa-mail-letters.jpg` — Matt Bango, CC0 1.0, https://stocksnap.io/photo/mail-boxes-RH5QXQF076
+- `swa-mainframe.jpg` — Pargon, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mainframe_Computer.jpg
+- `swa-map-data.jpg` — Sdkb, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wikimania_2025_world_map.jpg
+- `swa-marbles-sampling.jpg` — Mohamed Y. Hassanein, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Playing_with_glass_marbles.jpg
+- `swa-maze-aerial.jpg` — Lewis Clarke, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Longleat_,_Hedge_Maze_-_geograph.org.uk_-_1225441.jpg
+- `swa-microscope-lab.jpg` — Adam Cuerden, Public domain, https://commons.wikimedia.org/wiki/File:Marie_Stopes_in_her_laboratory,_1904_-_Restoration.jpg
+- `swa-mobile-payment.jpg` — Richard Tanzer Fotografie / VeroPay, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mobile_Payment.jpg
+- `swa-mobile-typing.jpg` — Nenad Stojkovic, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Businesswoman_with_beautiful_curly_hair_in_black_uniform_typing_messages_on_her_smartphone_near_window_at_home._(51533296489).jpg
+- `swa-modern-laptop.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Person_writing_in_notebook_while_using_laptop_at_a_modern_workspace.jpg
+- `swa-motion-capture.jpg` — Ma1ted, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:SIGGRAPH_2023_Mocap.jpg
+- `swa-multiplayer-gamers.jpg` — Nenad Stojkovic, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Friends_are_playing_video_games_at_home_sitting_on_sofa_and_having_pizza_with_popcorn._(49613910247).jpg
+- `swa-network-cables.jpg` — Dsimic, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg
+- `swa-network-switch.jpg` — Sub, Public domain, https://commons.wikimedia.org/wiki/File:Ethernet_switch_Atlantis_A02-F5P_5_ports_frontend.jpg
+- `swa-neural-diagram.jpg` — Irisbox, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Convolutional_Neural_Network.png
+- `swa-noc-screens.jpg` — USAID Pakistan, Public domain, https://commons.wikimedia.org/wiki/File:U.S._Ambassador_and_Power_Information_Technology_Company_CEO_Commemorate_Opening_of_Network_Operations_Center_in_Lahore_(15239202330).jpg
+- `swa-notebook-planning.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Working_on_a_planning_session_with_stationery_items,_notebook,_and_colorful_pencils_on_a_wooden_desk.jpg
+- `swa-old-computer.jpg` — Ethan Long, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:IBM_Personal_Computer_XT_with_5153_Color_Monitor_(53998049768).jpg
+- `swa-open-source-meeting.jpg` — Enrique Ayesta Perojo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:FOSDEM%2712_-_Opening_Talk.jpg
+- `swa-padlock.jpg` — cogdogblog, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Extra_Security_(17326353162).jpg
+- `swa-pair-programming.jpg` — Calqui, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pair_Programming.jpg
+- `swa-paper-shredder.jpg` — Dru Bloomfield from Scottsdale, Arizona, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mobile_Shredding_Unit_-_Ready_in_Scottsdale_(5151388272).jpg
+- `swa-password-typing.jpg` — Intel Free Press, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:No_typing_passwords_with_facial_recognition_login.jpg
+- `swa-patch-panel.jpg` — Yann, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Computer_rack_with_switches_and_cables.jpg
+- `swa-pc-inside.jpg` — Tiia Monto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ATX_computer_case.jpg
+- `swa-pendulum-physics.jpg` — slinkstercat, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Foucault_pendulum_in_University_of_Oklahoma.jpg
+- `swa-penguin-colony.jpg` — W. Bulach, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:00_0018_Breeding_colony_of_Gentoo_Penguins_(Antarctica).jpg
+- `swa-phone-apps.jpg` — Elexfedi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fediverse_smartphone_apps_(photo_by_Elena_Rossini).jpg
+- `swa-phone-charging.jpg` — Huwanglaimtangms, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:HK_mobile_Iphone_power_charging_USB_cable_connectors_Sept-2013_One_to_Many_n_Samsung.JPG
+- `swa-phone-navigation.jpg` — Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Olkhon_Island,_GPS_navigation,_Smartphone,_Lake_Baikal,_Russia.jpg
+- `swa-phone-notification.jpg` — Acabashi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Blackview_A60_Smartphone_Android_mobile_phone_front_face_lock_screen.jpg
+- `swa-phone-store-shelf.jpg` — AahseemlAU 300, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:HK_%E6%A8%82%E5%AF%8C_Lok_Fu_Place_Plaza_%E6%A9%AB%E9%A0%AD%E7%A3%A1_Wang_Tau_Hom_mall_shop_Telecom_Digital_smartphones_display_December_2021_SS2_02.jpg
+- `swa-phone-teardown.jpg` — Jan Helebrant, CC0, https://commons.wikimedia.org/wiki/File:Electronics_PCB_circuit_board_004_(51131861131).jpg
+- `swa-phones-row.jpg` — Jeremy Keith, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cuddling_with_multiple_devices.jpg
+- `swa-pixel-art.jpg` — Copyleft, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gataga_sprite_with_flower_Pixel_Art_Jean.jpg
+- `swa-police-tape.jpg` — Kidfly182, CC BY 4.0, https://commons.wikimedia.org/wiki/File:NYPD_Crime_Scene_Tape_007.jpg
+- `swa-presentation-chart.jpg` — National Museum of the U.S. Navy, Public domain, https://commons.wikimedia.org/wiki/File:330-PS-1116_(USN_705110)_(19136481179).jpg
+- `swa-programming-books.jpg` — Bergholt, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stack_of_Prolog_programming_textbooks_and_Derrida_and_Joyce.jpg
+- `swa-quality-inspection.jpg` — USDAgov, Public domain, https://commons.wikimedia.org/wiki/File:20190417-PJK-APHIS-0721_TONED.jpg
+- `swa-ram-sticks.jpg` — Matt Kieffer, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Kingston_DDR_Memory_Module.jpg
+- `swa-release-rocket.jpg` — Photo credit: NASA /Tony Gray, Regina Mitchell-Ryall, Public domain, https://commons.wikimedia.org/wiki/File:Delta_rocket_No._333_just_before_liftoff_with_GLAST_on_Launch_Pad_17B.jpg
+- `swa-retro-console.jpg` — Evan-Amos, Public domain, https://commons.wikimedia.org/wiki/File:RetroUSB-AVS-Console-FL.jpg
+- `swa-river-stream.jpg` — Danjuma Anthony, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Flowing_channel_stream_and_River_rocks_in_Damakasuwa_clean_water_stream_13.jpg
+- `swa-robot-arm.jpg` — Maggie Bartlett, National Human Genome Research Institute, Public domain, https://commons.wikimedia.org/wiki/File:Chemical_Genomics_Robot.jpg
+- `swa-router-home.jpg` — Hayden Schiff, CC BY 4.0, https://commons.wikimedia.org/wiki/File:TP-Link_TL-WR740N_router_HS5.jpg
+- `swa-safe-vault.jpg` — Beyond My Ken, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Manufacturers_Trust_Company_Building_bank_vault_door.jpg
+- `swa-satellite-dish.jpg` — Satopsnz, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Antennas_at_Awarua_Satellite_Ground_Station.jpg
+- `swa-scam-phone.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Worried_woman_talking_on_the_phone_by_the_window.jpg
+- `swa-scatter-plot.jpg` — Yayaati Chachan, Paul A. Dalba, Heather A. Knutson, Benjamin J. Fulton, Daniel Thorngren, , CC BY 4.0, https://commons.wikimedia.org/wiki/File:Protoplanetary_disk_radius_vs._solid_mass_scatter_plot.jpg
+- `swa-security-fence.jpg` — M J Roscoe, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Gates_by_perimeter_security_fence_-_geograph.org.uk_-_8090443.jpg
+- `swa-security-key.jpg` — Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0, https://commons.wikimedia.org/wiki/File:U2F_Hardware_Authentication_Security_Keys_(Yubico_Yubikey_4_and_Feitian_MultiPass_FIDO)_(42286852310).jpg
+- `swa-self-driving.jpg` — U.S. Department of State from United States, Public domain, https://commons.wikimedia.org/wiki/File:Google_Co-Founder_Brin_Shows_Secretary_Kerry_the_Sensors_Inside_a_Self-Driving_Car_at_the_2016_Global_Entrepreneurship%27s_Innovation_Marketplace_at_Stanford_University_(27786623161).jpg
+- `swa-server-admin.jpg` — Lawrence Systems, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Client_Project_Hashcat_Testing_With_an_AMD_Epyc_Supermicro_Nvidia_GPU_Server_Using_Proxmox_(Lawrence_Systems)_03.png
+- `swa-server-corridor.jpg` — Indrajit Das, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg
+- `swa-server-rack.jpg` — Victorgrigas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg
+- `swa-server-technician.jpg` — U.S. Navy photo by Mass Communication Specialist 3rd Class Josue L. Escobosa, Public domain, https://commons.wikimedia.org/wiki/File:US_Navy_090902-N-9928E-009_Information_Systems_Technician_2nd_Class_Piotr_Zelaskowski,_from_San_Antonio,_Texas,_re-attaches_the_hard_drive_of_a_computer_in_the_automated_data_processing_server_room.jpg
+- `swa-shipping-containers.jpg` — Brian Harris, Public domain, https://commons.wikimedia.org/wiki/File:Aerial_view_of_shipping_containers,_and_big_container_cranes_at_Tacoma%27s_container_port_-a.jpg
+- `swa-smart-card.jpg` — kuhnmi, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Credit_Card_Chip_(34684294971).jpg
+- `swa-smart-home.jpg` — Carl-Johan Sveningsson from Tallinn, Estonia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Yoga_Home_Control_Panel_and_the_Smart_Switch_prototype.jpg
+- `swa-smartphone-desk.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Focused_individual_working_on_a_laptop_at_a_desk_with_a_planner_and_smartphone_in_a_cozy_indoor_setting.jpg
+- `swa-smartphone-hand.jpg` — Purism, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Librem_5_-_AppLauncher.jpg
+- `swa-soc-team.jpg` — U.S. Army photo by Staff Sgt. Nicholas Goodman, Public domain, https://commons.wikimedia.org/wiki/File:RCC-K_Hosts_Humphreys_High_School_Students_for_Inaugural_Cyber_Operations_Tour_(10048368).jpg
+- `swa-software-team.jpg` — JarrahTree, CC BY 2.5 au, https://commons.wikimedia.org/wiki/File:WikiClubWest_78th_meeting_and_Hackathon2023_meetup_in_Fremantle_21_May_2023.jpg
+- `swa-solar-panels.jpg` — U.S. Department of Energy, Public domain, https://commons.wikimedia.org/wiki/File:Stanton_Chrysanthi_Vervenioti_Kritikou_Creative_Interpretation_(54264725238).jpg
+- `swa-sorting-diagram.jpg` — Mhombach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BubbleSort.jpg
+- `swa-sound-studio.jpg` — PPandM from Orleans, FRANCE, CC BY 2.0, https://commons.wikimedia.org/wiki/File:AMS_Neve_VXS72,_Apogee,_Effects_rack,_and_Patchbay,_Gravity_Slaves_recording,_Studio_Contrepoint,_May_2010.jpg
+- `swa-speech-microphone.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Close_up_view_of_a_microphone_set_up_in_a_recording_studio.jpg
+- `swa-spreadsheet-laptop.jpg` — Kalsau, CC BY 2.0, https://commons.wikimedia.org/wiki/File:DesignEthnographyStudioLifeAnalysis5.jpg
+- `swa-ssd-drive.jpg` — Jacek Halicki, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Dysk_SSD_Patriot_P210_1TB_wewn%C4%85trz.jpg
+- `swa-state-machine-diagram.jpg` — Maggyero, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Finite-state_machine_state-diagram.png
+- `swa-sticky-notes.jpg` — Chris McKenna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Post-it_note_wall_in_the_Barbican_Conservatory_03.jpg
+- `swa-stopwatch.jpg` — Jeremyida002, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Analog_Stop_Watch.jpg
+- `swa-storyboard.jpg` — Vancouver Film School, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Inside_the_Classical_Animation_Campus_(3592770527).jpg
+- `swa-supercomputer.jpg` — NASA's Scientific Visualization Studio - Ryan Tanner, Francis Reddy, Scott Wiessinger, Amo, Public domain, https://commons.wikimedia.org/wiki/File:Creating_Black_Hole_Jets_With_a_NASA_Supercomputer_(SVS14217).png
+- `swa-survey-clipboard.jpg` — Joshua Tree National Park, Public domain, https://commons.wikimedia.org/wiki/File:Visitor_Use_Survey_(54424532671).jpg
+- `swa-tablet-use.jpg` — MIKI Yoshihito, CC BY 2.0, https://commons.wikimedia.org/wiki/File:A_young_girl_drawing_by_using_graphics_tablet;_August_2020_(01).jpg
+- `swa-tape-library.jpg` — The National Library of Medicine believes this item to be in the public domain., Public domain, https://commons.wikimedia.org/wiki/File:John_Smith_arranges_cannisters_of_magnetic_tape_for_computer_storage_at_the_National_Library_of_Medicine.jpg
+- `swa-team-laptops.jpg` — Direct Media, CC0 1.0, https://stocksnap.io/photo/business-people-DUXISHKTT3
+- `swa-terminal-screen.jpg` — OpenAI ChatGPT (AI image generation), Public domain, https://commons.wikimedia.org/wiki/File:Linux_Terminal_and_Programming_for_ROS2_Robotics_Development.png
+- `swa-test-lab.jpg` — U.S. Navy photo by Mass Communication Specialist 3rd Class Patrick Heil, Public domain, https://commons.wikimedia.org/wiki/File:US_Navy_090116-N-3946H-004_Aviation_Electronics_Technician_3rd_Class_Tony_Jackson_calibrates_an_oscilloscope_in_the_aircraft_intermediate_maintenance_department_calibration_laboratory_aboard_the_aircraft_carrier_USS_Nimitz_(CVN.jpg
+- `swa-time-series-chart.jpg` — Oceanflynn, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Graph_Medallion_2015.jpg
+- `swa-timeline-board.jpg` — Fabrice Florin, Aaron Arcos, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Media_Viewer_Launch_Retrospective_Whiteboard_-_April_11_2014_03.jpg
+- `swa-toolbox-workshop.jpg` — ColinMB, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gerstner_92XL_and_RB90.jpg
+- `swa-traffic-intersection.jpg` — formulanone, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Camp_Creek_at_I-285_Aerial_(50924270112).jpg
+- `swa-transformer-diagram.jpg` — Cosmia Nebula, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Transformer_architecture_-_Multiheaded_Attention_module.png
+- `swa-uml-diagram.jpg` — BenTels at Dutch Wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:Class_Diagram_Wikipedia_Wikipedia.class.png
+- `swa-undersea-cable.jpg` — Ocean Observatories Initiative, Public domain, https://commons.wikimedia.org/wiki/File:ROV_Jason_works_on_ocean_observing_equipment_on_the_seafloor_(OOI_223).jpg
+- `swa-university-students.jpg` — mattbuck ( category ), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:University_Park_MMB_%C2%ABQ4_Students%27_Union_Elections_2013.jpg
+- `swa-ups-batteries.jpg` — Kecko from Switzerland (Rheintal SG, the border valley between Switzerland and Austria), CC BY 2.0, https://commons.wikimedia.org/w/index.php?curid=23531548
+- `swa-usb-install.jpg` — R. Henrik Nilsson, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Late_2000s_Buffalo_RUF2_E_4GB_USB_2_flash_drive_made_in_Taiwan.jpg
+- `swa-version-branch-diagram.jpg` — KostaDinkov, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:GitFlowDiagramBG.jpg
+- `swa-virtualization-diagram.jpg` — Sony Computer Entertainment Inc., 2006 Sony Corp., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:PS3_Linux_kernel_overview_fig._1.png
+- `swa-vr-headset.jpg` — InclusiveGameLab, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:InclusiveGameLab_Person-Playing-Virtual-Reality_9_CC-BY-SA.jpg
+- `swa-warehouse-shelves.jpg` — U.S. Department of Agriculture, Public domain, https://commons.wikimedia.org/wiki/File:20170922-OSEC-LSC-0197_(36625258914).jpg
+- `swa-warning-sign.jpg` — Ralf Schulze from Koblenz, Germany, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Quicksand_warning_sign_Texel_2004.jpg
+- `swa-wearable-watch.jpg` — Tyler Hendy tylerhendy, CC0, https://commons.wikimedia.org/wiki/File:Businessman_with_a_smartwatch_(Unsplash).jpg
+- `swa-weather-forecast.jpg` — Unknown author Unknown author, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Photo_Ciampino._Weather_forecast_office_of_the_Lazio_regional_meteorological_centre_1959_-_Touring_Club_Italiano_07_0494.jpg
+- `swa-whiteboard-algorithm.jpg` — Lucia Obst (WMDE), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Virtual_Meeting_Program_Shadowing_sharing_whiteboard_brainstorming.png
+- `swa-whiteboard-charts.jpg` — PattayaPatrol, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DZ6_1917_A_woman_in_a_red_sleeveless_top_marks_off_items_on_a_whiteboard_with_a_blue_marker_while_holding_a_small_notebook.jpg
+- `swa-whiteboard-design.jpg` — Stéphane Vial, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Alain_Findeli.jpg
+- `swa-wind-turbines.jpg` — Tony Webster from Minneapolis, Minnesota, United States, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Wind_Turbines_at_Pioneer_Prairie_Renewable_Energy_Wind_Farm,_Iowa_(36670573605).jpg
+- `swa-world-network-map.jpg` — cable data by Greg Mahlknecht , map by Openstreetmap contributors, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Submarine_cable_map_umap.png
+- `swa-writing-desk.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Person_writing_in_a_notebook_while_sitting_at_a_desk.jpg
+- `swb-agile-board.jpg` — orcmid, CC BY 2.0, https://www.flickr.com/photos/91555706@N00/3853823229
+- `swb-airplane-cockpit.jpg` — Hp.Baumeler, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Aerial_view_of_Klinghardt_Mountains_April_2018.jpg
+- `swb-apple-store.jpg` — Chris Olszewski, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Apple_Store,_Brisbane,_2025.jpg
+- `swb-archive-boxes.jpg` — Samuel Zeller samuelzeller, CC0, https://commons.wikimedia.org/wiki/File:Archive_storage_(Unsplash).jpg
+- `swb-arduino.jpg` — Thomas_leister, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Arduino_Leonardo_2.jpg
+- `swb-assembly-line.jpg` — Unknown author Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:Airacobra_P39_Assembly_LOC_02902u.jpg
+- `swb-braille.jpg` — Marcin Wichary, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Braille_keyboard_DASA_museum_Germany.jpg
+- `swb-bridge.jpg` — Unknown photographer; article by T. Kennard Thomson, Public domain, https://commons.wikimedia.org/wiki/File:Grand_Street_Swing_Bridge,_Queens,_The_Engineering_Magazine_1909.jpg
+- `swb-burndown.jpg` — Agile Chris, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Agile_EVM_-_Release_Burndown_Chart.png
+- `swb-calculator.jpg` — Coyau, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Aurora_electronic_calculator_DT210_01.jpg
+- `swb-calendar-planner.jpg` — Generationbass.com, CC BY 2.0, https://www.flickr.com/photos/46959536@N04/4827013488
+- `swb-case-interior.jpg` — Tim Sheerman-Chase, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Back_of_Be_Quiet_PC_Case_Interior.jpg
+- `swb-cctv.jpg` — Santeri Viinamäki, CC BY 4.0, https://commons.wikimedia.org/wiki/File:CCTV_Security_cameras.jpg
+- `swb-cell-tower.jpg` — mikecogh, CC BY-SA 2.0, https://www.flickr.com/photos/89165847@N00/5047039173
+- `swb-certificate.jpg` — Unknown (see source page), CC0 1.0, https://www.rawpixel.com/image/13959991/image-background-paper-crown
+- `swb-chain-links.jpg` — siaronj, CC BY 2.0, https://www.flickr.com/photos/59489479@N08/9049938355
+- `swb-chalkboard-math.jpg` — Manuelzapata04, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Example_absolute_value.jpg
+- `swb-checklist.jpg` — Kristin Hardwick, CC0 1.0, https://stocksnap.io/photo/clipboard-hand-TRKNLIGFAJ
+- `swb-chess-computer.jpg` — Famartin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025-06-24_18_02_22_Large_floor_chess_board_(with_a_few_pieces_damaged_or_missing)_at_the_Oxford_Valley_Mall_in_Middletown_Township,_Bucks_County,_Pennsylvania.jpg
+- `swb-circuit-board.jpg` — DiscoA340, CC0, https://commons.wikimedia.org/wiki/File:Close-up_of_a_VHS_Player_Circuit_Board.jpg
+- `swb-classroom-computers.jpg` — 褒忠國中 雲端網, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Acer_desktop_computers_in_computer_classroom_of_Baozhong_Junior_High_School_20121009.jpg
+- `swb-clock-wall.jpg` — Amitbalani, CC0, https://commons.wikimedia.org/wiki/File:Antique_Wooden_SEC_Wall_Clock.jpg
+- `swb-cloud-diagram.jpg` — COSCUP, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=41061534
+- `swb-coding-laptop.jpg` — Negative Space, CC0 1.0, https://stocksnap.io/photo/code-coding-FSPLFPQBCZ
+- `swb-coffee-cup.jpg` — Lia Leslie, CC0 1.0, https://stocksnap.io/photo/macbook-laptop-DWLWL9USBG
+- `swb-color-swatches.jpg` — Doug Waldron, CC BY-SA 2.0, https://www.flickr.com/photos/96713863@N00/2303814304
+- `swb-compass-map.jpg` — marionvolt, CC0 1.0, https://www.flickr.com/photos/154957955@N07/35029817375
+- `swb-compass.jpg` — vastateparksstaff, CC BY 2.0, https://www.flickr.com/photos/37922399@N05/50436752222
+- `swb-confusion-matrix.jpg` — Qiongjx, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=169531143
+- `swb-contract-signing.jpg` — Visual Content, CC BY 2.0, https://www.flickr.com/photos/143601516@N03/27571322193
+- `swb-control-room.jpg` — PEO ACWA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Blue_Grass_Chemical_Agent-Destruction_Pilot_Plant_Control_Room_(24360392907).jpg
+- `swb-cooling-fans.jpg` — William Hook, CC BY-SA 2.0, https://www.flickr.com/photos/83542829@N00/486320847
+- `swb-courtroom.jpg` — Joe Gratz, CC0, https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg
+- `swb-cpu.jpg` — PantheraLeo1359531, CC BY 4.0, https://commons.wikimedia.org/wiki/File:ASRock_TRX50_WS_20240406_HOF1812-HDR_RAW-Export_000182.png
+- `swb-curtains-privacy.jpg` — www.trek.today, CC BY 2.0, https://www.flickr.com/photos/34107995@N00/3455697097
+- `swb-data-center-aisle.jpg` — cbowns, CC BY-SA 2.0, https://www.flickr.com/photos/15417585@N00/2414578731
+- `swb-database-diagram.jpg` — Thomas Leuthard, CC BY 2.0, https://www.flickr.com/photos/41346951@N05/14146090516
+- `swb-decision-tree.jpg` — JBranaa (WMF), CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=61455357
+- `swb-delivery-truck.jpg` — Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is lic, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:-2019-07-05_Iceland_home_delivery_truck,_Cromer,_Norfolk.JPG
+- `swb-desktop-pc.jpg` — William Hook, CC BY-SA 2.0, https://www.flickr.com/photos/83542829@N00/1982667653
+- `swb-dice.jpg` — Donald Olszewski, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Backgammon_Board,_Close-up.jpg
+- `swb-dictionary.jpg` — greeblie, CC BY 2.0, https://www.flickr.com/photos/29598412@N00/3338710223
+- `swb-document-stack.jpg` — FeatheredTar, CC BY 2.0, https://www.flickr.com/photos/55915190@N00/2302651444
+- `swb-door-lock.jpg` — Wolfmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Domkirken_Kristiansand_NORWAY_nygotisk_Thrap-Meyer_1885_Cathedral_Neo-Gothic_church_2023-10-18_Portal_d%C3%B8r_l%C3%A5s_d%C3%B8rh%C3%A5ndtak_door_lock_handle_etc_IMG_3985.jpg
+- `swb-enigma.jpg` — Bill Abbott, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Commercial_Enigma_machine_(6685109759).jpg
+- `swb-envelope-letters.jpg` — Anizotropia, Public domain, https://commons.wikimedia.org/wiki/File:Envelopes_001_ua0018.jpg
+- `swb-ethernet-cables.jpg` — Dsimic, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:19-inch_rackmount_Ethernet_switches_and_patch_panels.jpg
+- `swb-exam-hall.jpg` — Queensland State Archives, Public domain 1.0, https://www.flickr.com/photos/60455048@N02/39678911284
+- `swb-external-drive.jpg` — Santeri Viinamäki, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DVD,_USB_flash_drive_and_external_hard_drive.jpg
+- `swb-eye-closeup.jpg` — Ivan Radic, CC BY 2.0, https://www.flickr.com/photos/26344495@N05/49443584791
+- `swb-factory-automation.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Robot_arm_picks_up_cylindrical_objects_in_a_factory_setting.jpg
+- `swb-fan-heatsink.jpg` — Blackcat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Arctic_Freezer_13_heatsink.jpg
+- `swb-fiber-optic.jpg` — Tony Webster from Minneapolis, Minnesota, United States, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Buried_Fiber_Optic_Cable_Warning_Sign_(42393234911).jpg
+- `swb-filing-cabinet.jpg` — FOTO:Fortepan — ID 105769: Adományozó/Donor: Archiv für Zeitgeschichte ETH Zürich / Agnes Hirschi. archive copy, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=51673102
+- `swb-fingerprint.jpg` — David Shankbone, CC BY 3.0, https://commons.wikimedia.org/w/index.php?curid=6328275
+- `swb-finish-line.jpg` — A1C Justin Veazie, Public domain, https://commons.wikimedia.org/wiki/File:A_Special_Olympics_(SO)_athlete_crosses_the_finish_line_after_completing_the_last_leg_of_a_400_meter_relay_race_during_the_Kadena_Air_Base_SO_event_in_Okinawa,_Japan,_Nov_111105-F-FL863-002.jpg
+- `swb-firewall-diagram.jpg` — Personal_firewall.svg : Harald Mühlböck derivative work: η eon Z ERO, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Externe_Firewall_-_Authentifizierungsproxy_-_M%C3%B6glichkeiten_und_Grenzen.jpg
+- `swb-flowchart-board.jpg` — Startup Stock Photos, CC0 1.0, https://stocksnap.io/photo/flowchart-whiteboard-CDC8HFPYWR
+- `swb-gears.jpg` — danielfowler, CC BY 2.0, https://www.flickr.com/photos/47453763@N02/15320236324
+- `swb-generator.jpg` — U. S. Fish and Wildlife Service - Northeast Region, Public domain 1.0, https://www.flickr.com/photos/43322816@N08/14624898791
+- `swb-globe.jpg` — Peter Bellerby, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=34207167
+- `swb-go-board.jpg` — HermanHiddema at en.wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Go-Equipment.png
+- `swb-gpu.jpg` — PantheraLeo1359531, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2026-02-12_NVIDIA_Quadro_400_HOF6313_RAW-Export.png
+- `swb-graph-network.jpg` — Logan Essex, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:NetworkGraph.png
+- `swb-hdd-open.jpg` — Gunnar Wolf, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:3.5_inch_hard_disk_drive,_side_view.jpg
+- `swb-headphones.jpg` — FOCA Stock, CC0 1.0, https://stocksnap.io/photo/headphones-desk-KKOQ2ZWHO1
+- `swb-highway-interchange.jpg` — Coolcaesar, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Aerial_View_of_Interchange_Between_Ontario_Highways_401,_403,_and_410.jpg
+- `swb-histogram.jpg` — Einhellag, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chart_Umsatz_Einhell_2011-2021.jpg
+- `swb-home-office.jpg` — midiman, CC BY 2.0, https://www.flickr.com/photos/41611970@N00/1199943011
+- `swb-hourglass.jpg` — TOMUWN 2sreimoa HUNGAI, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:HK_CWB_%E9%8A%85%E9%91%BC%E7%81%A3_Causeway_Bay_%E6%9F%8F%E5%AF%A7%E9%85%92%E5%BA%97_Park_Lane_Hotel_basement_%E5%AE%9C%E5%AE%B6%E5%AE%B6%E5%B1%85_IKEA_shop_%E9%80%8F%E6%98%8E%E7%8E%BB%E7%92%83_%E6%B2%99%E7%B2%92_%E6%BC%8F%E6%96%97_sand_hourglass_September_2022_Px3_01.jpg
+- `swb-industrial-plc.jpg` — Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Control_panel_displays_settings_and_data_for_industrial_equipment.jpg
+- `swb-iphone.jpg` — Jonathan Velasquez, CC0 1.0, https://stocksnap.io/photo/iphone-hand-D30C71F529
+- `swb-keyboard.jpg` — Maksym Kozlenko, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Adler_Typewriter_Keyboard_Close-up.jpg
+- `swb-keys.jpg` — Unknown (see source page), CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=691559
+- `swb-laboratory.jpg` — U.S. Air Force AFRL by Keith C Lewis, Public domain, https://commons.wikimedia.org/wiki/File:Dr_Emily_Heckman,_Principal_Electronics_Engineer_from_the_Sensors_Directorate_of_the_Air_Force_Research_Laboratory,_leads_a_team_of_engineers_and_scientists_in_the_development_of_new_products_for_the_warfighter_(8215687).jpg
+- `swb-laptop-desk.jpg` — Coffee-Channel.com, CC BY 2.0, https://www.flickr.com/photos/158790927@N08/39667701721
+- `swb-large-print.jpg` — GollyGforce - Living My Worst Nightmare, CC BY 2.0, https://www.flickr.com/photos/20581458@N00/5827220004
+- `swb-ledger.jpg` — Keith Williamson, CC BY 2.0, https://www.flickr.com/photos/34673186@N03/4737933662
+- `swb-library-books.jpg` — brewbooks from near Seattle, USA, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Bookshelves_-_Seattle_Central_Library_-_Flickr_-_brewbooks.jpg
+- `swb-magnifying-glass.jpg` — Todd Chandler, CC BY-SA 2.0, https://www.flickr.com/photos/46864401@N07/10120260443
+- `swb-mailbox.jpg` — Lothar Weber, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1990-XX-XX_Berlin-Reinickendorf_Flughafen_Berlin-Tegel_(West-Berlin)_a.jpg
+- `swb-mainframe.jpg` — Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994, Public domain, https://commons.wikimedia.org/wiki/File:A_computer_operator_works_at_an_IBM_4381_four-window_work_station_in_a_computer_room_at_the_Arnold_Engineering_Development_Center,_where_numerous_mainframe_and_super_computers_are_u_-_DPLA_-_b8ef28c4e9b101b7ccc7f2e5ee1a68ed.jpeg
+- `swb-map-pins.jpg` — mac9416, CC BY 2.0, https://www.flickr.com/photos/91685380@N05/24846483643
+- `swb-microphone.jpg` — rafabendo, CC0 1.0, https://commons.wikimedia.org/w/index.php?curid=75147043
+- `swb-microscope.jpg` — Smithsonian Institution /Science Service; Restored by Adam Cuerden, Public domain, https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg
+- `swb-motherboard.jpg` — Kurt Kaiser, CC0, https://commons.wikimedia.org/wiki/File:Computer_motherboard_11.jpg
+- `swb-mountain-summit.jpg` — Famartin, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2013-06-27_12_28_59_View_east-southeast_from_the_summit_of_Spruce_Mountain_in_Nevada.jpg
+- `swb-mouse.jpg` — Charlie Smith FDTB, Public domain, https://commons.wikimedia.org/wiki/File:A_computer_mouse,_black_and_white,_retouched,_keyboard_visible_in_background.jpg
+- `swb-multimeter.jpg` — Medvedev, CC BY-SA 3.0, https://commons.wikimedia.org/w/index.php?curid=30005783
+- `swb-nas.jpg` — Simon Wüllhorst, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Asus_EEE_Station_NAS_(3333045218).jpg
+- `swb-network-diagram.jpg` — Sangre viento at English Wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:DMZ_network_diagram_2.png
+- `swb-network-switch.jpg` — RAIL P ( RAIL.PHOTOGRAPHY ), CC0, https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_on_a_network_switch.jpg
+- `swb-neural-network.jpg` — fdecomite, CC BY 2.0, https://www.flickr.com/photos/21649179@N00/3237967443
+- `swb-newspaper.jpg` — Daniel R. Blume from Orange County, California, USA, CC BY-SA 2.0, https://commons.wikimedia.org/w/index.php?curid=6699783
+- `swb-noc.jpg` — cogdogblog, CC0 1.0, https://www.flickr.com/photos/37996646802@N01/537486932
+- `swb-notebook-sketch.jpg` — adactio, CC BY 2.0, https://www.flickr.com/photos/74105777@N00/2889005400
+- `swb-office-desk.jpg` — anantal, CC BY 2.0, https://www.flickr.com/photos/33088287@N00/16916258456
+- `swb-packages.jpg` — erix!, CC BY 2.0, https://www.flickr.com/photos/68387408@N00/6306715646
+- `swb-padlock.jpg` — Ivan Radic, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Close-up_of_a_rusty_chain_and_padlock_on_a_rusty_fence._High_contrast_(51137701114).jpg
+- `swb-pair-programming.jpg` — Lisamarie Babik, CC BY 2.0, https://commons.wikimedia.org/w/index.php?curid=9546406
+- `swb-patch-panel.jpg` — dmitrybarsky, CC BY 2.0, https://www.flickr.com/photos/84816487@N00/2262194456
+- `swb-presentation.jpg` — International Conference Intelligent Transportation, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Fiammetta_Diani_keynote_(20892645654).jpg
+- `swb-printer.jpg` — Mr.ちゅらさん, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=111210259
+- `swb-printing-press.jpg` — Blue Mountains Library, Local Studies, CC BY-SA 2.0, https://www.flickr.com/photos/26602074@N06/2672973607
+- `swb-probability-dice.jpg` — jacqui.brown33, CC BY-SA 2.0, https://www.flickr.com/photos/120600995@N07/13651195063
+- `swb-python-snake.jpg` — Charles J. Sharp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Angolan_python_(Python_anchietae)_head.jpg
+- `swb-queue-people.jpg` — PDAgrl, CC BY 2.0, https://www.flickr.com/photos/43487578@N00/199507247
+- `swb-raid-drives.jpg` — Friedrich Haag, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=120610265
+- `swb-ram.jpg` — Open Grid Scheduler / Grid Engine, CC0, https://commons.wikimedia.org/wiki/File:AMDRadeonMemory.JPG
+- `swb-raspberry-pi.jpg` — Sam Radmall, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Beeb@30-_Raspberry_Pi_beta_board.jpg
+- `swb-regression-line.jpg` — Jclai6959, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=116253960
+- `swb-remote-worker.jpg` — Microbiz Mag, CC BY 2.0, https://commons.wikimedia.org/w/index.php?curid=99234727
+- `swb-road-signs.jpg` — Jaggery, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:A4540_Ring_Road_direction_signs,_Birmingham_-_geograph.org.uk_-_5660842.jpg
+- `swb-robot.jpg` — Steve Jurvetson from Los Altos, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:High-five_with_a_Humanoid_Robot_(13023077404).jpg
+- `swb-roc-curve.jpg` — Sumit.iitp, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Drafttopic_roc_auc.jpg
+- `swb-router.jpg` — Michael32710, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023-11-30_TibberBridge.jpg
+- `swb-safe.jpg` — Photo by Joe Mabel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bouldering_Project_(old_University_National_Bank)_30_-_sauna_(vault)_area.jpg
+- `swb-satellite.jpg` — Martin Brown, Public domain, https://commons.wikimedia.org/wiki/File:COMMUNICATIONS_TECHNOLOGY_SATELLITE_CTS_FIELD_UNIT_-_NARA_-_17448311.jpg
+- `swb-scales-justice.jpg` — DP Singh Bhullar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg
+- `swb-screwdriver-pc.jpg` — Accretion Disc, CC BY 2.0, https://www.flickr.com/photos/23642145@N00/13120237513
+- `swb-server-blades.jpg` — Julian Herzog ( Website ), CC BY 4.0, https://commons.wikimedia.org/wiki/File:High_Performance_Computing_Center_Stuttgart_HLRS_2015_04_Cray_XC40_Hazel_Hen_blades.jpg
+- `swb-server-motherboard.jpg` — Phiarc, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=117556700
+- `swb-server-rack.jpg` — bugeaters, CC BY 2.0, https://www.flickr.com/photos/45778851@N00/3025911233
+- `swb-server-technician.jpg` — U.S. Naval Forces Central Command/U.S. Fifth Fleet, CC BY 2.0, https://www.flickr.com/photos/48776503@N05/16144063788
+- `swb-sign-language.jpg` — Unknown (see source page), CC0 1.0, https://www.rawpixel.com/image/5967572/sign-language-hands
+- `swb-small-business.jpg` — U.S. Department of Agriculture, Public domain, https://commons.wikimedia.org/wiki/File:20171027-AMS-LSC-1031_(38037043622).jpg
+- `swb-smart-card.jpg` — Shwangtianyuan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Card_and_QR_Code_reader_on_a_Higer_KLQ6106GAEV_bus_in_Suzhou-20260329.jpg
+- `swb-smartphone.jpg` — CCØBAY, CC0 1.0, https://www.flickr.com/photos/151198978@N08/31572507974
+- `swb-smartwatch.jpg` — Pete Brown from Gambrills, MD, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:AGENT_smartwatch_prototype_by_Secret_Labs_-_WP_20130627_031_(15837480416).jpg
+- `swb-solar-panels.jpg` — Partonez, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Field_of_Solar_Panels_near_Ogwell.jpg
+- `swb-speedometer.jpg` — storem, CC BY-SA 2.0, https://www.flickr.com/photos/12949199@N00/129963685
+- `swb-ssd.jpg` — IrisChronomia, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Assortment_solid-state_computer-storage_mediums.jpg
+- `swb-stack-books.jpg` — Nenad Stojkovic, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Close-up_of_stacked_books._(51539890528).jpg
+- `swb-statistics-chart.jpg` — mattlemmon, CC BY-SA 2.0, https://www.flickr.com/photos/49416631@N00/3203403730
+- `swb-sticky-notes.jpg` — juhansonin, CC BY 2.0, https://www.flickr.com/photos/38869431@N00/3703735824
+- `swb-stopwatch.jpg` — VSchagow, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019120304_Casio_ProTrek_PRW_60Y-1AER_display_stopwatch_2019.jpg
+- `swb-students-laptops.jpg` — Kallie Hagel, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Discussing_Wikipedia_in_a_Library.jpg
+- `swb-supercomputer.jpg` — NASA Goddard Space Flight Center, CC BY 2.0, https://www.flickr.com/photos/35278629@N08/6559334995
+- `swb-tablet.jpg` — UBBielefeld, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017-03-30_Person-mit-Tablet.jpg
+- `swb-tape-backup.jpg` — Government & Heritage Library, State Library of NC from Raleigh, NC, United States, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Travan%E2%84%A2TR-3_Magnetic_Tape_Cartridge_(8744993952).jpg
+- `swb-team-meeting.jpg` — startupphotos, CC BY 2.0, https://www.flickr.com/photos/120262924@N05/13133855813
+- `swb-telescope.jpg` — Photograph by Mike Peel ( www.mikepeel.net )., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:At_Jodrell_Bank_Observatory_2024_004.jpg
+- `swb-terminal.jpg` — Swtpc6800 en:User:Swtpc6800 Michael Holley, Public domain, https://commons.wikimedia.org/wiki/File:Processor_Technology_SOL_20_Computer.jpg
+- `swb-test-tubes.jpg` — Håkan Dahlström, CC BY 2.0, https://www.flickr.com/photos/93755244@N00/3945656390
+- `swb-toolbox.jpg` — el cajon yacht club, CC BY 2.0, https://www.flickr.com/photos/60944636@N00/13791480554
+- `swb-traffic-light.jpg` — Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Darwin_(AU),_Knuckey_St-Mitchell_St,_Traffic_Light_--_2019_--_4328.jpg
+- `swb-tree-branches.jpg` — Kambai Akau, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=129317549
+- `swb-trophy.jpg` — Ank Kumar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:FA_Cup_Trophy_at_Manchester_National_Football_Museum_(Ank_Kumar)_01.jpg
+- `swb-typewriter.jpg` — mikeymckay, CC BY-SA 2.0, https://www.flickr.com/photos/41894141496@N01/5146778302
+- `swb-typography.jpg` — Michellecornelison, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wood_letterpress_type.jpg
+- `swb-usb-drive.jpg` — Peter Hosey, CC BY 2.0, https://www.flickr.com/photos/46546251@N00/2388242386
+- `swb-vintage-computer.jpg` — Swtpc6800 en:User:Swtpc6800 Michael Holley, Public domain, https://commons.wikimedia.org/wiki/File:Altair_8800b_Computer.jpg
+- `swb-virtualization-diagram.jpg` — Sony Computer Entertainment Inc., 2006 Sony Corp., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:PS3_Linux_kernel_overview_fig._1.png
+- `swb-voice-assistant.jpg` — Asivechowdhury, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Amazon_Echo_Plus.jpg
+- `swb-warehouse.jpg` — angsthase., CC BY 2.0, https://www.flickr.com/photos/37270356@N08/6720879311
+- `swb-webcam.jpg` — gruntzooki, CC BY-SA 2.0, https://www.flickr.com/photos/37996580417@N01/2907468686
+- `swb-wheelchair-desk.jpg` — SFU - Communications & Marketing, CC BY 2.0, https://www.flickr.com/photos/45160304@N02/8981968330
+- `swb-whiteboard-meeting.jpg` — fabola, CC BY-SA 2.0, https://www.flickr.com/photos/44124339301@N01/23262670060
+- `swb-window-blinds.jpg` — ПОКА ТУТ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2011-05-05_Window_cleaning_IMG_6215.jpg
+- `swb-windows-building.jpg` — PattayaPatrol, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:DFC_3488_Modern_high-rise_office_building_framed_against_a_bright_blue_sky_with_scattered_clouds.jpg
+- `swb-workstation.jpg` — Federal Bureau of Investigation, Public domain, https://commons.wikimedia.org/wiki/File:EFTA00000884_-_Computer_workstation_featuring_a_laptop_keyboard_mouse_and_multiple_monitors_on_a_light-colored_desk.jpg
+- `swb-world-map.jpg` — Hans Georg Bodenehr, Public domain, https://commons.wikimedia.org/wiki/File:1682_map_of_the_world_by_Hans_Georg_Bodenehr.jpg
