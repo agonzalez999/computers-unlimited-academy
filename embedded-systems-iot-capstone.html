@@ -689,8 +689,6 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 })();
 </script>
 
-
-
 <style id="cu-academy-print-style">
 .cu-print-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:14px 16px;margin:0 0 22px}
 .cu-print-bar button{background:var(--volt,#c6ff00);color:#0b1118;border:none;border-radius:10px;padding:11px 20px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit}
@@ -1066,6 +1064,117 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  new MutationObserver(build).observe(document.body,{attributes:true,attributeFilter:['class']});
  new MutationObserver(build).observe(box,{childList:true});
  build();
+})();
+</script>
+
+<style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
+<script id="cu-academy-module-art">
+(function(){
+ var IMGS=[{"src":"module-art/hw-smart-home.jpg","alt":"Smart thermostat being adjusted by phone","caption":"Smart thermostat being adjusted by phone, shown here for “Embedded Systems and the Internet of Things — capstone”."},{"src":"module-art/hw-raspberry-pi.jpg","alt":"Raspberry Pi single-board computer","caption":"Raspberry Pi single-board computer — a concrete example for “Embedded Systems and the Internet of Things — capstone”."},{"src":"module-art/hw-robot-arm.jpg","alt":"Industrial robot arm","caption":"Industrial robot arm, shown here for “Embedded Systems and the Internet of Things — capstone”."}],HOME="embedded-systems-iot.html",done=false;
+ function fix(){
+  document.querySelectorAll('a').forEach(function(a){
+    if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
+  });
+  if(done||!document.body.classList.contains('unlocked'))return;
+  var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
+  done=true;
+  grid.innerHTML=IMGS.map(function(im){
+    var d=document.createElement('div');
+    var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
+    img.src=im.src;img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);return d.innerHTML;
+  }).join('');
+ }
+ new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
+ var box=document.querySelector('.locked-content');
+ if(box)new MutationObserver(fix).observe(box,{childList:true});
+ fix();
+})();
+</script>
+
+<style id="cu-academy-qa-style">
+html,body{overflow-x:hidden}
+.cu-submit table{display:block;overflow-x:auto}
+.course-visual,.visual-flow{max-width:100%}
+img{max-width:100%}
+.cu-qa-note{background:#0b1118;border:1px solid #262B31;border-radius:14px;padding:18px 22px;margin:28px 0;color:#E6EDF3}
+</style>
+<script id="cu-academy-qa">
+(function(){
+ var KIND="capstone",COURSE={"title":"Embedded Systems and the Internet of Things","price":"54.99","modules":22},done=false;
+ function shuffleQuiz(){
+  document.querySelectorAll('form.quiz').forEach(function(form){
+   if(form.dataset.cuShuffled)return; form.dataset.cuShuffled='1';
+   var correct=[];
+   form.querySelectorAll('fieldset').forEach(function(fs){
+    var labels=[].slice.call(fs.querySelectorAll('label'));
+    var exp=fs.querySelector('.explanation');
+    var m=exp?exp.innerHTML.match(/Correct answer:\s*([A-D])\./):null;
+    var orig=m?m[1]:'A';
+    // deterministic shuffle seeded by question text
+    var seed=0,t=fs.textContent; for(var i=0;i<t.length;i++)seed=(seed*31+t.charCodeAt(i))>>>0;
+    function rnd(){seed=(seed*1103515245+12345)>>>0;return seed/4294967296;}
+    for(var j=labels.length-1;j>0;j--){var k=Math.floor(rnd()*(j+1));var tmp=labels[j];labels[j]=labels[k];labels[k]=tmp;}
+    var letters=['A','B','C','D'],newCorrect='A';
+    labels.forEach(function(lab,idx){
+      var input=lab.querySelector('input'),strong=lab.querySelector('strong');
+      if(input){if(input.value===orig)newCorrect=letters[idx];input.value=letters[idx];input.checked=false;}
+      if(strong)strong.textContent=letters[idx]+'.';
+      if(exp)fs.insertBefore(lab,exp); else fs.appendChild(lab);
+    });
+    if(exp&&m)exp.innerHTML=exp.innerHTML.replace(/Correct answer:\s*[A-D]\./,'Correct answer: '+newCorrect+'.');
+    correct.push(newCorrect);
+   });
+   form.addEventListener('submit',function(ev){
+    ev.preventDefault();ev.stopImmediatePropagation();
+    var score=0;
+    correct.forEach(function(ans,i){var p=form.querySelector('input[name="q'+i+'"]:checked');if(p&&p.value===ans)score++;});
+    form.classList.add('graded');
+    var r=form.querySelector('.quiz-result');
+    if(r)r.textContent='Score: '+score+' of '+correct.length+(score/correct.length>=.7?' — mastery standard met.':' — review the explanations and retake.');
+   },true);
+  });
+ }
+ function cleanText(){
+  document.querySelectorAll('.explanation').forEach(function(e){
+    e.innerHTML=e.innerHTML.replace(/\s---\s*(<|$)/g,'$1');
+  });
+  document.querySelectorAll('h1,h2,h3').forEach(function(h){
+    if(/\bwith with\b/i.test(h.textContent))h.textContent=h.textContent.replace(/\bwith with\b/i,'with');
+  });
+ }
+ function ensureLines(){
+  var box=document.querySelector('.locked-content')||document.querySelector('main'); if(!box)return;
+  var text=box.textContent||'';
+  if(KIND==='final'&&!/40 questions|forty questions/i.test(text)){
+    var p=document.createElement('p');
+    p.textContent='This final examination contains 40 questions covering all '+COURSE.modules+' modules of '+COURSE.title+'. A score of 70% or above meets the mastery standard.';
+    var vis=box.querySelector('.course-visual');
+    if(vis&&vis.parentNode)vis.parentNode.insertBefore(p,vis.nextSibling); else box.insertBefore(p,box.firstChild);
+  }
+  if(KIND==='capstone'&&text.indexOf('$'+COURSE.price)<0){
+    var p2=document.createElement('p');
+    p2.textContent=COURSE.title+' — '+COURSE.modules+' modules, final examination, capstone and thesis. Enrollment is $'+COURSE.price+' through PayPal only.';
+    box.appendChild(p2);
+  }
+  if(KIND==='hub'&&!document.querySelector('.cu-qa-note')){
+    var sec=document.createElement('section');sec.className='cu-qa-note';
+    sec.innerHTML='<h2>Enrollment terms</h2><p>Your unique student login code remains active for <strong>12 months from enrollment</strong>. Computers Unlimited Academy awards a certificate of completion only; it is not accreditation, college credit, continuing-education units, professional certification, licensure, or state approval.</p>'
+      +(COURSE.modules?'<p>This course contains '+COURSE.modules+' modules, a 40-question final examination, and a capstone with thesis work.</p>':'');
+    box.appendChild(sec);
+  }
+ }
+ function fix(){
+  if(KIND==='hub'){ensureLines();return;}
+  if(done||!document.body.classList.contains('unlocked'))return;
+  var box=document.querySelector('.locked-content');
+  if(!box||(box.textContent||'').length<200)return;
+  done=true;shuffleQuiz();cleanText();ensureLines();
+ }
+ new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
+ var box=document.querySelector('.locked-content');
+ if(box)new MutationObserver(fix).observe(box,{childList:true});
+ fix();
 })();
 </script>
 </body></html>
