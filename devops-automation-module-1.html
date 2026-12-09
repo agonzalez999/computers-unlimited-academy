@@ -995,7 +995,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
 <script id="cu-academy-module-art">
 (function(){
- var IMGS=[{"src":"module-art/swa-team-laptops.jpg","alt":"colleagues meeting around a laptop — illustration for What DevOps Is: History, Culture, and Scope","caption":"Colleagues meeting around a laptop, pictured for what DevOps Is: the subject in its real setting."},{"src":"module-art/swa-server-technician.jpg","alt":"a technician maintaining servers — illustration for What DevOps Is: History, Culture, and Scope","caption":"A technician maintaining servers. In what DevOps Is, this is the thing itself, not an abstraction."},{"src":"module-art/swa-assembly-line.jpg","alt":"an automated assembly line — illustration for What DevOps Is: History, Culture, and Scope","caption":"An automated assembly line — a concrete reference point for what DevOps Is."}],HOME="devops-automation.html",done=false;
+ var IMGS=[{"file":"swa-team-laptops.jpg","part":18,"alt":"colleagues meeting around a laptop — illustration for What DevOps Is: History, Culture, and Scope","caption":"Colleagues meeting around a laptop, pictured for what DevOps Is: the subject in its real setting."},{"file":"swa-server-technician.jpg","part":17,"alt":"a technician maintaining servers — illustration for What DevOps Is: History, Culture, and Scope","caption":"A technician maintaining servers. In what DevOps Is, this is the thing itself, not an abstraction."},{"file":"swa-assembly-line.jpg","part":14,"alt":"an automated assembly line — illustration for What DevOps Is: History, Culture, and Scope","caption":"An automated assembly line — a concrete reference point for what DevOps Is."}],HOME="devops-automation.html",done=false;
  function fix(){
   document.querySelectorAll('a').forEach(function(a){
     if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
@@ -1003,12 +1003,26 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   if(done||!document.body.classList.contains('unlocked'))return;
   var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
   done=true;
-  grid.innerHTML=IMGS.map(function(im){
+  var nodes=IMGS.map(function(im){
     var d=document.createElement('div');
     var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
-    img.src=im.src;img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
-    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);return d.innerHTML;
-  }).join('');
+    img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);
+    return{html:d.innerHTML,file:im.file,part:im.part};
+  });
+  grid.innerHTML=nodes.map(function(n){return n.html;}).join('');
+  var els=grid.querySelectorAll('img');
+  var parts=[...new Set(nodes.map(function(n){return n.part;}))];
+  Promise.all(parts.map(function(p){
+    return fetch('module-art-data/part-'+p+'.json',{cache:'force-cache'})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .catch(function(){return {};});
+  })).then(function(maps){
+    var map=Object.assign.apply(null,[{}].concat(maps));
+    nodes.forEach(function(n,i){
+      if(map[n.file])els[i].src='data:image/'+(/\.png$/i.test(n.file)?'png':'jpeg')+';base64,'+map[n.file];
+    });
+  });
  }
  new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
  var box=document.querySelector('.locked-content');
