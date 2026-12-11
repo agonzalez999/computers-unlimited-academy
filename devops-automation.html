@@ -369,7 +369,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <li>Then start with Module 1, and continue through the modules in order when you can.</li>
 <li>Read each lesson, complete the lab or project work, and write the analysis in your own words.</li>
 <li>Take each module quiz after studying that module, and revisit any idea you missed.</li>
-<li>Use Ask Sparky AI Tutor for explanations and planning help; do the graded work yourself.</li>
+<li>Use Ask Sparky SI Tutor for explanations and planning help; do the graded work yourself.</li>
 <li>When you are ready, take the final examination and complete the capstone and thesis work.</li>
 </ol>
 <p>Suggested preparation in the syllabus is recommended preparation, not an enrollment requirement.</p>
@@ -544,9 +544,9 @@ Login email: you@example.com</pre>
     if(running&&!reduce)requestAnimationFrame(frame);
   });
 })();
-</script><button class="console-fab" id="consoleFab" type="button" aria-expanded="false" aria-controls="consoleDrawer">⚡ Ask Sparky AI Tutor</button>
+</script><button class="console-fab" id="consoleFab" type="button" aria-expanded="false" aria-controls="consoleDrawer">⚡ Ask Sparky SI Tutor</button>
 <div class="console-drawer" id="consoleDrawer" aria-hidden="true">
-  <div class="console-head"><span>⚡ ASK SPARKY AI TUTOR</span><span class="console-head-btns"><button type="button" id="consoleSpeak" aria-label="Read replies aloud" aria-pressed="false">🔊</button><span id="consoleSpeakState" class="speak-state">Off</span><button type="button" id="consoleClose" aria-label="Close Sparky">✕</button></span></div>
+  <div class="console-head"><span>⚡ ASK SPARKY SI TUTOR</span><span class="console-head-btns"><button type="button" id="consoleSpeak" aria-label="Read replies aloud" aria-pressed="false">🔊</button><span id="consoleSpeakState" class="speak-state">Off</span><button type="button" id="consoleClose" aria-label="Close Sparky">✕</button></span></div>
   <div class="console-out" id="consoleOut" aria-live="polite"></div>
   <div class="console-chips" id="consoleChips"></div>
   <div class="console-in"><span class="console-prompt">you →</span><input id="consoleInput" type="text" placeholder="Ask about this lesson…" aria-label="Message Sparky" autocomplete="off" spellcheck="false"><button type="button" id="consoleMic" aria-label="Speak instead of typing">🎤</button></div>
@@ -573,9 +573,9 @@ Login email: you@example.com</pre>
 })();
 </script>
 <script>
-/* ------- Ask Sparky AI Tutor: CU Academy tutor (GitHub course pages) ------- */
+/* ------- Ask Sparky SI Tutor: CU Academy tutor (GitHub course pages) ------- */
 (function(){
-  var CFG={"greeting":"Hello! I'm Ask Sparky AI Tutor, your CU Academy tutor for DevOps and Automation — you're on the course home. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","chips":["Explain CI vs CD","Tutor me on containers vs virtual machines","How do error budgets work?"],"system":"You are Ask Sparky AI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Current course: DevOps and Automation (90–120 hours, $54.99). Current page: course home. Course subject matter: CI/CD pipelines, containers, infrastructure as code, observability, and reliability. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Never provide graded quiz or final-examination answers, and do not complete graded work for the student; coach the reasoning instead. Academy facts: enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval. Payment or login problems go to computersunlimited@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken.","course":"DevOps and Automation","page":"course home"};
+  var CFG={"greeting":"Hello! I'm Ask Sparky SI Tutor, your CU Academy tutor for DevOps and Automation — you're on the course home. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","chips":["Explain CI vs CD","Tutor me on containers vs virtual machines","How do error budgets work?"],"system":"You are Ask Sparky SI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Computers Unlimited calls this technology Synthetic Intelligence (SI): artificial implies imitation; synthetic denotes genuine intelligence, deliberately engineered — as a synthetic diamond is a real diamond. If a student asks why SI, explain that briefly; course titles keep their original names. Current course: DevOps and Automation (90–120 hours, $54.99). Current page: course home. Course subject matter: CI/CD pipelines, containers, infrastructure as code, observability, and reliability. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Never provide graded quiz or final-examination answers, and do not complete graded work for the student; coach the reasoning instead. Academy facts: enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval. Payment or login problems go to computersunlimited@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken.","course":"DevOps and Automation","page":"course home"};
   var fab=document.getElementById('consoleFab'), dr=document.getElementById('consoleDrawer'),
       out=document.getElementById('consoleOut'), inp=document.getElementById('consoleInput'),
       chipsBox=document.getElementById('consoleChips');
@@ -620,7 +620,7 @@ Login email: you@example.com</pre>
     if(!c)return null;
     if(c==='clear')return{cmd:'clear'};
     if(/^(hi|hey|hello|yo)\b/.test(c))return esc(CFG.greeting);
-    if(c.indexOf('who are you')!==-1||c.indexOf('your name')!==-1)return 'I am <b>Ask Sparky AI Tutor</b>, your CU Academy tutor for '+esc(CFG.course)+'. I explain lessons, coach labs, and help plan capstone and thesis work.';
+    if(c.indexOf('who are you')!==-1||c.indexOf('your name')!==-1)return 'I am <b>Ask Sparky SI Tutor</b>, your CU Academy tutor for '+esc(CFG.course)+'. I explain lessons, coach labs, and help plan capstone and thesis work.';
     if(/enroll|login code|course access|pay for the course|after payment/.test(c))return 'Enrollment is PayPal only. After payment is verified, your private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Payment or login problems go to that same address.';
     if(/accredit|college credit|ceu|certificate/.test(c))return 'Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval.';
     if(/quiz answer|final exam answer|answer key|do my (quiz|final|homework|capstone|thesis)/.test(c))return 'I will not hand over graded quiz or final-examination answers or complete graded work for you. Tell me the concept underneath it and I will coach you through the reasoning.';
