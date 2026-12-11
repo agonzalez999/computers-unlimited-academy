@@ -469,9 +469,9 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     if(running&&!reduce)requestAnimationFrame(frame);
   });
 })();
-</script><button class="console-fab" id="consoleFab" type="button" aria-expanded="false" aria-controls="consoleDrawer">⚡ Ask Sparky AI Tutor</button>
+</script><button class="console-fab" id="consoleFab" type="button" aria-expanded="false" aria-controls="consoleDrawer">⚡ Ask Sparky SI Tutor</button>
 <div class="console-drawer" id="consoleDrawer" aria-hidden="true">
-  <div class="console-head"><span>⚡ ASK SPARKY AI TUTOR</span><span class="console-head-btns"><button type="button" id="consoleSpeak" aria-label="Read replies aloud" aria-pressed="false">🔊</button><span id="consoleSpeakState" class="speak-state">Off</span><button type="button" id="consoleClose" aria-label="Close Sparky">✕</button></span></div>
+  <div class="console-head"><span>⚡ ASK SPARKY SI TUTOR</span><span class="console-head-btns"><button type="button" id="consoleSpeak" aria-label="Read replies aloud" aria-pressed="false">🔊</button><span id="consoleSpeakState" class="speak-state">Off</span><button type="button" id="consoleClose" aria-label="Close Sparky">✕</button></span></div>
   <div class="console-out" id="consoleOut" aria-live="polite"></div>
   <div class="console-chips" id="consoleChips"></div>
   <div class="console-in"><span class="console-prompt">you →</span><input id="consoleInput" type="text" placeholder="Ask about this lesson…" aria-label="Message Sparky" autocomplete="off" spellcheck="false"><button type="button" id="consoleMic" aria-label="Speak instead of typing">🎤</button></div>
@@ -498,9 +498,9 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 })();
 </script>
 <script>
-/* ------- Ask Sparky AI Tutor: CU Academy tutor (GitHub course pages) ------- */
+/* ------- Ask Sparky SI Tutor: CU Academy tutor (GitHub course pages) ------- */
 (function(){
-  var CFG={"greeting":"Hello! I'm Ask Sparky AI Tutor, your CU Academy tutor for Computer Networks — you're on the Module 2: Physical Layer and Signals. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","chips":["Explain TCP vs UDP","Tutor me on subnetting","How does DNS resolution work?"],"system":"You are Ask Sparky AI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Current course: Computer Networks (100–140 hours, $49.99). Current page: Module 2: Physical Layer and Signals. Course subject matter: layering, Ethernet, IP addressing, routing, TCP and UDP, congestion, DNS, HTTP, and network security. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Never provide graded quiz or final-examination answers, and do not complete graded work for the student; coach the reasoning instead. Academy facts: enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval. Payment or login problems go to computersunlimited@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken.","course":"Computer Networks","page":"Module 2: Physical Layer and Signals"};
+  var CFG={"greeting":"Hello! I'm Ask Sparky SI Tutor, your CU Academy tutor for Computer Networks — you're on the Module 2: Physical Layer and Signals. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","chips":["Explain TCP vs UDP","Tutor me on subnetting","How does DNS resolution work?"],"system":"You are Ask Sparky SI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Computers Unlimited calls this technology Synthetic Intelligence (SI): artificial implies imitation; synthetic denotes genuine intelligence, deliberately engineered — as a synthetic diamond is a real diamond. If a student asks why SI, explain that briefly; course titles keep their original names. Current course: Computer Networks (100–140 hours, $49.99). Current page: Module 2: Physical Layer and Signals. Course subject matter: layering, Ethernet, IP addressing, routing, TCP and UDP, congestion, DNS, HTTP, and network security. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Never provide graded quiz or final-examination answers, and do not complete graded work for the student; coach the reasoning instead. Academy facts: enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval. Payment or login problems go to computersunlimited@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken.","course":"Computer Networks","page":"Module 2: Physical Layer and Signals"};
   var fab=document.getElementById('consoleFab'), dr=document.getElementById('consoleDrawer'),
       out=document.getElementById('consoleOut'), inp=document.getElementById('consoleInput'),
       chipsBox=document.getElementById('consoleChips');
@@ -545,7 +545,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     if(!c)return null;
     if(c==='clear')return{cmd:'clear'};
     if(/^(hi|hey|hello|yo)\b/.test(c))return esc(CFG.greeting);
-    if(c.indexOf('who are you')!==-1||c.indexOf('your name')!==-1)return 'I am <b>Ask Sparky AI Tutor</b>, your CU Academy tutor for '+esc(CFG.course)+'. I explain lessons, coach labs, and help plan capstone and thesis work.';
+    if(c.indexOf('who are you')!==-1||c.indexOf('your name')!==-1)return 'I am <b>Ask Sparky SI Tutor</b>, your CU Academy tutor for '+esc(CFG.course)+'. I explain lessons, coach labs, and help plan capstone and thesis work.';
     if(/enroll|login code|course access|pay for the course|after payment/.test(c))return 'Enrollment is PayPal only. After payment is verified, your private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Payment or login problems go to that same address.';
     if(/accredit|college credit|ceu|certificate/.test(c))return 'Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval.';
     if(/quiz answer|final exam answer|answer key|do my (quiz|final|homework|capstone|thesis)/.test(c))return 'I will not hand over graded quiz or final-examination answers or complete graded work for you. Tell me the concept underneath it and I will coach you through the reasoning.';
@@ -1051,228 +1051,6 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 })();
 </script>
 
-<style id="cu-academy-packet-style">
-.cu-packet{background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:24px 26px;margin:28px 0;color:#E6EDF3}
-.cu-packet h2{margin:0 0 12px}.cu-packet h3{margin:22px 0 8px}
-.cu-packet p,.cu-packet li{color:#E6EDF3}
-.cu-packet textarea,.cu-packet input[type=text]{width:100%;box-sizing:border-box;background:#16222e;color:#E6EDF3;border:1px solid #262B31;border-radius:10px;padding:12px 14px;font:inherit;margin:8px 0}
-.cu-packet textarea{min-height:220px;line-height:1.55}
-.cu-packet .cu-packet-count{font-size:.9em;opacity:.85}
-.cu-packet ul{margin:10px 0;padding-left:24px}.cu-packet li{margin:6px 0}
-.cu-packet a{color:var(--volt,#c6ff00);font-weight:700}
-.cu-packet button{background:var(--volt,#c6ff00);color:#0b1118;border:0;border-radius:10px;padding:13px 22px;font:inherit;font-weight:800;cursor:pointer;margin:14px 0}
-.cu-packet button[disabled]{opacity:.4;cursor:not-allowed}
-.cu-packet .cu-packet-ok{color:var(--volt,#c6ff00);font-weight:700}
-@media(max-width:640px){.cu-packet{padding:18px 16px}}
-@media print{.cu-packet{display:none!important}}
-</style>
-<script id="cu-academy-packet">
-(function(){
- var SLUG="computer-networks",COURSE={"title":"Computer Networks","modules":22},KIND="module",MOD=2,TITLES=["Network models and layering","Physical layer and signals","Link layer and framing","Ethernet and switching","Wireless networks","IP addressing and subnetting","IPv6","Routing algorithms","OSPF and BGP concepts","Transport layer: TCP","Transport layer: UDP and datagram applications","Congestion control","DNS: the naming system","HTTP and the web","Email and file-transfer protocols","TLS and network security services","NAT and firewalls","Quality of service and queueing","Network measurement and diagnosis","Datacentre and cloud networks","IoT and 5G concepts","Network design and research method"];
- var KEY='cu-packet-'+SLUG;
- function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){return{}}}
- function save(d){try{localStorage.setItem(KEY,JSON.stringify(d))}catch(e){}}
- function words(t){return (t||'').trim()? (t||'').trim().split(/\s+/).length:0}
- function clean(t){return (t||'').replace(/\s+/g,' ').trim()}
- function esc(t){return (t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
- function paras(t){return (t||'').split(/\n\s*\n/).map(function(p){return '<p>'+esc(p).replace(/\n/g,'<br>')+'</p>'}).join('')}
- // ---- capture quiz / final answers at submit (runs before QA grader) ----
- function capture(form){
-  var items=[],score=0;
-  form.querySelectorAll('fieldset').forEach(function(fs){
-   var legend=fs.querySelector('legend');
-   var exp=fs.querySelector('.explanation');
-   var m=exp?exp.textContent.match(/Correct answer:\s*([A-D])\./):null;
-   var correct=m?m[1]:'';
-   var picked=fs.querySelector('input:checked');
-   var chosen=picked?picked.value:'';
-   function labelText(letter){
-    var lab=null;
-    fs.querySelectorAll('label').forEach(function(l){var i=l.querySelector('input');if(i&&i.value===letter)lab=l;});
-    return lab?clean(lab.textContent).replace(/^[A-D]\.\s*/,''):'';
-   }
-   if(chosen&&chosen===correct)score++;
-   items.push({q:legend?clean(legend.textContent):'',chosen:chosen,chosenText:labelText(chosen),
-     correct:correct,correctText:labelText(correct),
-     explanation:exp?clean(exp.textContent).replace(/^Correct answer:\s*[A-D]\.\s*/,''):''});
-  });
-  var d=load();
-  var rec={score:score,total:items.length,items:items,at:new Date().toISOString()};
-  if(KIND==='final')d.final=rec;
-  else{d.quizzes=d.quizzes||{};d.quizzes[MOD]=rec;}
-  save(d);
- }
- function wireQuizzes(){
-  document.querySelectorAll('form.quiz').forEach(function(form){
-   if(form.dataset.cuPacket)return;form.dataset.cuPacket='1';
-   form.addEventListener('submit',function(){capture(form);},true);
-  });
- }
- // ---- module page: written-analysis entry under the prompt ----
- function analysisBox(){
-  if(document.querySelector('.cu-packet-analysis'))return;
-  var heads=[].slice.call(document.querySelectorAll('.locked-content h3'));
-  var head=null;
-  heads.forEach(function(h){if(/written analysis/i.test(h.textContent))head=h;});
-  if(!head)return;
-  var promptEl=head.nextElementSibling;
-  var prompt=promptEl?clean(promptEl.textContent):'';
-  var d=load();d.analyses=d.analyses||{};
-  var sec=document.createElement('section');
-  sec.className='cu-packet cu-packet-analysis';
-  sec.innerHTML='<h3>Your written analysis — Module '+MOD+'</h3>'
-   +'<p>Write or paste your analysis here. It saves automatically in this browser and is included in your submission packet on the capstone page. Nothing is uploaded.</p>'
-   +'<textarea aria-label="Written analysis for module '+MOD+'" placeholder="Your written analysis (see the prompt above)…"></textarea>'
-   +'<p class="cu-packet-count"></p>';
-  var ta=sec.querySelector('textarea'),count=sec.querySelector('.cu-packet-count');
-  ta.value=(d.analyses[MOD]&&d.analyses[MOD].text)||'';
-  function show(){var n=words(ta.value);count.textContent=n+' words'+(n>=100?' — saved for your submission packet.':' — 100+ words required for the packet.');}
-  ta.addEventListener('input',function(){
-   var d2=load();d2.analyses=d2.analyses||{};
-   d2.analyses[MOD]={prompt:prompt,text:ta.value};save(d2);show();
-  });
-  show();
-  var quizHead=null;
-  heads.forEach(function(h){if(/module quiz/i.test(h.textContent))quizHead=h;});
-  if(quizHead)quizHead.parentNode.insertBefore(sec,quizHead);
-  else head.parentNode.appendChild(sec);
- }
- // ---- capstone page: packet builder ----
- function gate(d){
-  var missing=[];
-  d.quizzes=d.quizzes||{};d.analyses=d.analyses||{};
-  for(var i=1;i<=COURSE.modules;i++){
-   var q=d.quizzes[i];
-   if(!q)missing.push('Module '+i+' quiz — not recorded (take or retake it so your answers are saved)');
-   else if(q.total&&q.score/q.total<0.7)missing.push('Module '+i+' quiz — '+q.score+'/'+q.total+', below the 70% mastery standard (retake it)');
-   var a=d.analyses[i];
-   if(!a||words(a.text)<100)missing.push('Module '+i+' written analysis — '+(a?words(a.text):0)+' of 100+ words entered');
-  }
-  if(!d.final)missing.push('Final examination — not recorded');
-  else if(d.final.total&&d.final.score/d.final.total<0.7)missing.push('Final examination — '+d.final.score+'/'+d.final.total+', below the 70% mastery standard (retake it)');
-  if(words(d.capstone)<500)missing.push('Capstone paper — '+words(d.capstone)+' of 500+ words entered below');
-  if(words(d.thesis)<500)missing.push('Thesis paper — '+words(d.thesis)+' of 500+ words entered below');
-  if(!clean(d.name))missing.push('Your full name');
-  if(!d.attest)missing.push('Own-work attestation');
-  return missing;
- }
- function packetHTML(d){
-  var date=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
-  var quizTotal=0,quizScore=0;
-  for(var i=1;i<=COURSE.modules;i++){var q=d.quizzes[i];if(q){quizScore+=q.score;quizTotal+=q.total;}}
-  var h='<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+esc(COURSE.title)+' — Submission Packet</title>'
-   +'<style>@page{margin:2cm}body{font-family:Georgia,serif;color:#111;line-height:1.55;max-width:760px;margin:0 auto;padding:24px}'
-   +'h1{font-size:26px}h2{font-size:20px;border-bottom:2px solid #111;padding-bottom:6px;margin-top:36px;page-break-after:avoid}'
-   +'h3{font-size:16px;margin-top:26px;page-break-after:avoid}.meta{color:#333}.q{margin:14px 0;page-break-inside:avoid}'
-   +'.ans{margin-left:18px}.prompt{font-style:italic;color:#333}</style></head><body>'
-   +'<h1>Computers Unlimited Academy — Student Submission Packet</h1>'
-   +'<p class="meta"><strong>Course:</strong> '+esc(COURSE.title)+'<br><strong>Student:</strong> '+esc(d.name)
-   +'<br><strong>Date:</strong> '+date+'<br><strong>Module quizzes:</strong> '+quizScore+'/'+quizTotal
-   +' &nbsp; <strong>Final examination:</strong> '+(d.final?d.final.score+'/'+d.final.total:'—')+'</p>'
-   +'<p>This packet contains the student\'s own coursework only: module quizzes, written analyses, the final examination, the capstone paper, and the thesis paper. It does not contain lesson content or a certificate.</p>';
-  function quizBlock(title,rec){
-   var s='<h2>'+esc(title)+' — '+rec.score+'/'+rec.total+'</h2>';
-   rec.items.forEach(function(it,idx){
-    s+='<div class="q"><p><strong>'+(idx+1)+'.</strong> '+esc(it.q.replace(/^\d+\.\s*/,''))+'</p>'
-     +'<p class="ans">Student answer: <strong>'+esc(it.chosen||'(none)')+'.</strong> '+esc(it.chosenText)
-     +'<br>Correct answer: <strong>'+esc(it.correct)+'.</strong> '+esc(it.correctText)
-     +(it.explanation?'<br>'+esc(it.explanation):'')+'</p></div>';
-   });
-   return s;
-  }
-  for(var m=1;m<=COURSE.modules;m++){
-   var title='Module '+m+(TITLES[m-1]?': '+TITLES[m-1]:'');
-   if(d.quizzes[m])h+=quizBlock(title+' — Quiz',d.quizzes[m]);
-   var a=d.analyses[m];
-   if(a)h+='<h2>'+esc(title)+' — Written Analysis</h2>'
-     +(a.prompt?'<p class="prompt">'+esc(a.prompt)+'</p>':'')+paras(a.text);
-  }
-  if(d.final)h+=quizBlock('Final Examination',d.final);
-  h+='<h2>Capstone Paper</h2>'+paras(d.capstone);
-  h+='<h2>Thesis Paper</h2>'+paras(d.thesis);
-  h+='<h2>Attestation</h2><p>I, '+esc(d.name)+', attest that the work in this packet is my own reasoning in my own words, and that any artificial-intelligence assistance permitted by the course is disclosed in the work itself.</p>';
-  h+='<p class="meta">Computers Unlimited Academy certificate of completion only upon acceptance; not accreditation, college credit, continuing-education units, professional certification, licensure, or state approval.</p></body></html>';
-  return h;
- }
- function builder(){
-  if(document.querySelector('.cu-packet-builder'))return;
-  var box=document.querySelector('.locked-content');if(!box)return;
-  var sec=document.createElement('section');
-  sec.className='cu-packet cu-packet-builder';
-  sec.setAttribute('aria-label','Build your submission packet');
-  sec.innerHTML='<h2>Build your submission packet (PDF)</h2>'
-   +'<p>When you have taken this course from beginning to end, generate one PDF of <strong>your own work</strong> for submission: every module quiz with your answers, every written analysis, the final examination, your capstone paper, and your thesis paper. The packet contains <strong>no lesson content and no certificate</strong> — the certificate is issued only after your papers are graded and accepted.</p>'
-   +'<p>Your work saves automatically in this browser as you go. Use the same browser for the whole course; clearing browser data erases saved work.</p>'
-   +'<label>Your full name<input type="text" class="cu-packet-name" autocomplete="name"></label>'
-   +'<h3>Capstone paper</h3><textarea class="cu-packet-capstone" aria-label="Capstone paper" placeholder="Write or paste your complete capstone paper…"></textarea><p class="cu-packet-count cu-packet-capstone-count"></p>'
-   +'<h3>Thesis paper</h3><textarea class="cu-packet-thesis" aria-label="Thesis paper" placeholder="Write or paste your complete thesis paper…"></textarea><p class="cu-packet-count cu-packet-thesis-count"></p>'
-   +'<label><input type="checkbox" class="cu-packet-attest"> I attest this packet is my own reasoning in my own words, and any AI assistance the course permits is disclosed in the work itself.</label>'
-   +'<h3>Completion checklist</h3><div class="cu-packet-checklist"></div>'
-   +'<button type="button" class="cu-packet-generate" disabled>Generate submission packet (PDF)</button>'
-   +'<p>Generating opens a print window — choose <strong>Save as PDF</strong> as the destination. Then email the PDF to <a href="mailto:computersunlimited@atomicmail.io">computersunlimited@atomicmail.io</a> with subject “CU Academy Paper — '+esc(COURSE.title)+' — [Your Full Name]”.</p>';
-  var submit=document.querySelector('.cu-submit');
-  if(submit)submit.parentNode.insertBefore(sec,submit);
-  else box.appendChild(sec);
-  var nameEl=sec.querySelector('.cu-packet-name'),
-      capEl=sec.querySelector('.cu-packet-capstone'),
-      theEl=sec.querySelector('.cu-packet-thesis'),
-      attEl=sec.querySelector('.cu-packet-attest'),
-      listEl=sec.querySelector('.cu-packet-checklist'),
-      btn=sec.querySelector('.cu-packet-generate');
-  var d=load();
-  nameEl.value=d.name||'';capEl.value=d.capstone||'';theEl.value=d.thesis||'';attEl.checked=!!d.attest;
-  function refresh(){
-   var d2=load();
-   sec.querySelector('.cu-packet-capstone-count').textContent=words(capEl.value)+' words (500+ required)';
-   sec.querySelector('.cu-packet-thesis-count').textContent=words(theEl.value)+' words (500+ required)';
-   var missing=gate(d2);
-   if(!missing.length){
-    listEl.innerHTML='<p class="cu-packet-ok">Complete — every requirement is recorded. Your packet is ready to generate.</p>';
-    btn.disabled=false;
-   }else{
-    var shown=missing.slice(0,12);
-    listEl.innerHTML='<p>'+missing.length+' requirement(s) remaining:</p><ul>'
-     +shown.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')
-     +(missing.length>shown.length?'<li>…and '+(missing.length-shown.length)+' more</li>':'')+'</ul>';
-    btn.disabled=true;
-   }
-  }
-  function bind(el,field,isCheck){
-   el.addEventListener('input',function(){
-    var d2=load();d2[field]=isCheck?el.checked:el.value;save(d2);refresh();
-   });
-   el.addEventListener('change',function(){
-    var d2=load();d2[field]=isCheck?el.checked:el.value;save(d2);refresh();
-   });
-  }
-  bind(nameEl,'name');bind(capEl,'capstone');bind(theEl,'thesis');bind(attEl,'attest',true);
-  btn.addEventListener('click',function(){
-   var d2=load();
-   if(gate(d2).length)return;
-   var w=window.open('','_blank');
-   if(!w){alert('Please allow pop-ups for this site so the packet print window can open.');return;}
-   w.document.open();w.document.write(packetHTML(d2));w.document.close();
-   w.focus();setTimeout(function(){w.print();},350);
-  });
-  refresh();
- }
- var done=false;
- function fix(){
-  if(KIND==='hub')return;
-  if(!document.body.classList.contains('unlocked'))return;
-  var box=document.querySelector('.locked-content');
-  if(!box||(box.textContent||'').length<200)return;
-  wireQuizzes();
-  if(KIND==='module')analysisBox();
-  if(KIND==='capstone')builder();
-  done=true;
- }
- new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
- var box=document.querySelector('.locked-content');
- if(box)new MutationObserver(fix).observe(box,{childList:true});
- fix();
-})();
-</script>
 <style id="cu-academy-qa-style">
 html,body{overflow-x:hidden}
 .cu-submit table{display:block;overflow-x:auto}
