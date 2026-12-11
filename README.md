@@ -7,8 +7,8 @@ H2. Build Your First PC — $44.99
 H3. Computer Architecture: Processors, Graphics, Memory, and Storage — $54.99
 H4. PC Diagnostics, Repair, and the 72-Hour Burn-In — $59.99
 S1. Windows 11 Administration and Troubleshooting — $49.99
-S2. Local AI and Private Computing — $54.99
-S3. Artificial Intelligence Foundations: Models, Tokens, Agents, and Limits — $59.99
+S2. Local SI and Private Computing — $54.99
+S3. Synthetic Intelligence (SI) Foundations: Models, Tokens, Agents, and Limits — $59.99
 H5. Home and Small-Office Networking — $54.99
 S4. Cybersecurity and Privacy for Everyday Computing — $54.99
 S5. Linux Foundations for PC Owners — $49.99
@@ -39,7 +39,7 @@ H9. Electronics and Circuit Fundamentals — $49.99
 H10. Embedded Systems and the Internet of Things — $54.99
 S21. Game Development — $49.99
 S22. Digital Forensics and Incident Response — $54.99
-S23. Applied Generative AI and AI Agents — $59.99
+S23. Applied Generative SI and SI Agents — $59.99
 S24. Machine Learning — $59.99
 S25. Ethical Hacking and Penetration Testing — $54.99
 S26. DevOps and Automation — $54.99
@@ -51,7 +51,7 @@ F9. Information Theory — $44.99
 F10. Cryptography and Number Theory — $49.99
 HC1. Health Information Systems and Electronic Health Records — $59.99
 HC2. Healthcare Cybersecurity and HIPAA Privacy — $59.99
-HC3. AI in Healthcare — $59.99
+HC3. Synthetic Intelligence (SI) in Healthcare — $59.99
 HC4. Medical Data Analytics — $54.99
 HC5. Telehealth and Remote Patient Monitoring Technology — $54.99
 HC6. Computer Skills for Nursing Students — $44.99
