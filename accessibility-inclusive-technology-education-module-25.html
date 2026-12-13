@@ -316,7 +316,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 .certificate input{width:min(480px,100%);padding:14px;border-radius:10px;border:1px solid #3A4148;background:#10161c;color:#fff;font:inherit;font-size:20px;text-align:center;margin:16px 0}
 @media print{*{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}nav,footer,.console-fab,.console-drawer,.gate-box,.module-nav,.no-print,.cu-listen,.cu-print-bar{display:none!important}.lesson{padding:0}.locked-content{display:block!important}}
 </style>
-</head>
+<style id="cu-copypaste-style">.console-out,.console-out .msg,.chat-log,.chat-log .msg,#consoleInput,#chatInput,#term{user-select:text!important;-webkit-user-select:text!important}.console-out ::selection,.chat-log ::selection{background:#C6FF00;color:#000}</style></head>
 <body>
 <canvas id="cu-flow-bg" aria-hidden="true"></canvas><div id="cu-flow-shade" aria-hidden="true"></div>
 
@@ -504,28 +504,49 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 <script>
 /* ------- Ask Sparky SI Tutor: CU Academy tutor (GitHub course pages) ------- */
 (function(){
-  var CFG={"greeting":"Hello! I'm Ask Sparky SI Tutor, your CU Academy tutor for Accessibility & Inclusive Technology in Education — you're on the Module 25: Assistive Technology: An Educator&#x27;s Overview. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","chips":["Tutor me on UDL","Explain WCAG in plain language","How do I audit a document for access?"],"system":"You are Ask Sparky SI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Computers Unlimited calls this technology Synthetic Intelligence (SI): artificial implies imitation; synthetic denotes genuine intelligence, deliberately engineered — as a synthetic diamond is a real diamond. If a student asks why SI, explain that briefly; course titles use the SI names. Current course: Accessibility & Inclusive Technology in Education (100–150 hours, $44.99). Current page: Module 25: Assistive Technology: An Educator&#x27;s Overview. Course subject matter: universal design for learning, WCAG, assistive technology, accessible documents, and inclusive assessment. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Never provide graded quiz or final-examination answers, and do not complete graded work for the student; coach the reasoning instead. Academy facts: enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval. Payment or login problems go to computersunlimited@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken.","course":"Accessibility & Inclusive Technology in Education","page":"Module 25: Assistive Technology: An Educator&#x27;s Overview"};
+  var CFG={"greeting":"Hello! I'm Ask Sparky SI Tutor, your CU Academy tutor for Accessibility & Inclusive Technology in Education — you're on the Module 25: Assistive Technology: An Educator&#x27;s Overview. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","chips":["Tutor me on UDL","Explain WCAG in plain language","How do I audit a document for access?"],"system":"You are Ask Sparky SI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Synthetic Intelligence. Artificial implies imitation. Synthetic denotes genuine intelligence, deliberately engineered. Computers Unlimited builds for Synthetic Intelligence: the technology the world calls AI. If a student asks why SI, explain that briefly; course titles use the SI names. Current course: Accessibility & Inclusive Technology in Education (100–150 hours, $44.99). Current page: Module 25: Assistive Technology: An Educator&#x27;s Overview. Course subject matter: universal design for learning, WCAG, assistive technology, accessible documents, and inclusive assessment. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Use **bold** sparingly, short \"- \" lists, and links as [text](https://...) when they help. Never provide graded quiz or final-examination answers — including answers to a numbered question, an answer key, or solving a graded item — and do not complete graded work for the student; coach the underlying concept and reasoning instead. Explaining the concept a question tests, without revealing its answer, is good tutoring. Academy facts: Computers Unlimited Academy (Vinemont, Alabama, run by Anthony Gonzalez) offers 77 courses across eight tracks, exceeding 8,000 hours. It is not affiliated with Computers Unlimited of Billings, Montana (cu.net) or any career-training or job-placement program. Prospective students start at Before You Enroll (https://computersunlimited.neocities.org/before-you-enroll.html); the catalog is at https://computersunlimited.neocities.org/courses.html. Enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Enrollment is final and tuition is non-refundable; access lasts 12 months from enrollment. Completion earns a Computers Unlimited Certificate of Completion and a Transcript of Studies only — no accreditation, CEUs, college credit, industry certification, licensure, or state approval. The Academy Library (https://computersunlimited.neocities.org/library.html) indexes 1,275 unique works cited across the 77 courses, with legal links only. Student Services (https://computersunlimited.neocities.org/student-services.html) lists the offices — Admissions, Academic Advising, Tuition & Payment, Registrar & Records, IT Help Desk, Career Services, Accessibility, Tutoring & Writing Center, and Conduct/Integrity/Appeals — each reachable by email with the subject line shown there. Payment, login, or office questions go to computersunlimited@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken.","course":"Accessibility & Inclusive Technology in Education","page":"Module 25: Assistive Technology: An Educator&#x27;s Overview"};
   var fab=document.getElementById('consoleFab'), dr=document.getElementById('consoleDrawer'),
       out=document.getElementById('consoleOut'), inp=document.getElementById('consoleInput'),
       chipsBox=document.getElementById('consoleChips');
   if(!fab||!dr||!out||!inp||!chipsBox) return;
   window.__academyTutor=CFG;
-  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function renderMd(text){
+    var s=esc(text);
+    s=s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|mailto:[^\s)]+)\)/g,function(m,label,url){
+      var ext=url.indexOf('http')===0?' target="_blank" rel="noopener noreferrer"':'';
+      return '<a class="console-chip" href="'+url+'"'+ext+'>'+label+'</a>';
+    });
+    s=s.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
+    var lines=s.split('\n'),html='',inList=false;
+    lines.forEach(function(line){
+      var li=line.match(/^\s*-\s+(.*)$/);
+      if(li){if(!inList){html+='<ul>';inList=true;}html+='<li>'+li[1]+'</li>';return;}
+      if(inList){html+='</ul>';inList=false;}
+      if(html&&html.slice(-5)!=='</ul>')html+='<br>';
+      html+=line;
+    });
+    if(inList)html+='</ul>';
+    return html;
+  }
+  var tutorStyle=document.createElement('style');
+  tutorStyle.textContent='.msg ul{margin:4px 0 4px 18px;padding:0}.msg li{margin:2px 0}.msg a.console-chip{display:inline-block;text-decoration:none;margin:2px 2px 2px 0}.console-chip:focus-visible{outline:2px solid #111;outline-offset:2px}';
+  document.head.appendChild(tutorStyle);
   function addMsg(cls,html){var d=document.createElement('div');d.className='msg '+cls;d.innerHTML=html;out.appendChild(d);out.scrollTop=out.scrollHeight;return d;}
   var voiceOn=false, recog=null, micErr=false;
-  function plainText(html){var t=String(html||'').replace(/<[^>]*>/g,' ');var ta=document.createElement('textarea');ta.innerHTML=t;return ta.value.replace(/\s+/g,' ').trim();}
+  function plainText(html){var t=String(html||'').replace(/<[^>]*>/g,' ').replace(/\[([^\]]+)\]\([^)]+\)/g,'$1').replace(/\*\*/g,'');var ta=document.createElement('textarea');ta.innerHTML=t;return ta.value.replace(/\s+/g,' ').trim();}
   function stopSpeech(){if('speechSynthesis' in window){try{window.speechSynthesis.cancel();}catch(e){}}}
   function pickVoice(){try{var vs=window.speechSynthesis.getVoices()||[];for(var i=0;i<vs.length;i++){if(vs[i].name==='Google US English')return vs[i];}}catch(e){}return null;}
   function speakReply(html){if(!voiceOn||!('speechSynthesis' in window))return;var t=plainText(html);if(!t)return;try{window.speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='en-US';var v=pickVoice();if(v)u.voice=v;window.speechSynthesis.speak(u);}catch(e){}}
   function botSay(text){var t=addMsg('bot typing','● ● ●');setTimeout(function(){t.classList.remove('typing');t.innerHTML=text;out.scrollTop=out.scrollHeight;speakReply(text);},350);}
   var FALLBACK='My tutor brain is not answering right now. Try again in a moment, or email computersunlimited@atomicmail.io for payment or login help.';
   var history=[];
-  function messages(q){var m=[{role:'system',content:CFG.system}];history.slice(-6).forEach(function(x){m.push(x);});m.push({role:'user',content:q});return m;}
+  function messages(q){var m=[{role:'system',content:CFG.system}];history.slice(-16).forEach(function(x){m.push(x);});m.push({role:'user',content:q});return m;}
   function askBrain(q,bubble){
     var done=false, controller=new AbortController();
     var timer=setTimeout(function(){controller.abort();},45000);
-    function finish(text){if(done)return;done=true;clearTimeout(timer);bubble.classList.remove('typing');bubble.innerHTML=text?esc(text):FALLBACK;out.scrollTop=out.scrollHeight;speakReply(text||FALLBACK);if(text){history.push({role:'user',content:q},{role:'assistant',content:text});if(history.length>6)history=history.slice(-6);}}
-    function plain(){fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai-fast',max_tokens:400,messages:messages(q)})}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var t=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;finish(t?t.trim():null);}).catch(function(){finish(null);});}
+    function finish(text){if(done)return;done=true;clearTimeout(timer);bubble.classList.remove('typing');bubble.innerHTML=text?renderMd(text):FALLBACK;out.scrollTop=out.scrollHeight;speakReply(text||FALLBACK);if(text){history.push({role:'user',content:q},{role:'assistant',content:text});if(history.length>16)history=history.slice(-16);}}
+    function plain(){fetch('https://text.pollinations.ai/openai',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({model:'openai-fast',max_tokens:800,messages:messages(q)})}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(j){var t=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;finish(t?t.trim():null);}).catch(function(){finish(null);});}
     function stream(url,body,onFail){
       fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body),signal:controller.signal}).then(function(res){
         if(!res.ok||!res.body)throw new Error(res.status);
@@ -534,14 +555,14 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
         function pump(){return reader.read().then(function(r){
           if(r.done){finish(text.trim()||null);return;}
           buf+=dec.decode(r.value,{stream:true});var parts=buf.split('\n');buf=parts.pop();
-          parts.forEach(function(line){if(line.indexOf('data:')!==0)return;var d=line.slice(5).trim();if(!d||d==='[DONE]')return;try{var j=JSON.parse(d);var c=j.choices&&j.choices[0]&&j.choices[0].delta&&j.choices[0].delta.content;if(c){text+=c;bubble.innerHTML=esc(text);out.scrollTop=out.scrollHeight;}}catch(e){}});
+          parts.forEach(function(line){if(line.indexOf('data:')!==0)return;var d=line.slice(5).trim();if(!d||d==='[DONE]')return;try{var j=JSON.parse(d);var c=j.choices&&j.choices[0]&&j.choices[0].delta&&j.choices[0].delta.content;if(c){text+=c;bubble.innerHTML=renderMd(text);out.scrollTop=out.scrollHeight;}}catch(e){}});
           return pump();
         });}
         return pump();
       }).catch(function(){if(!done)onFail();});
     }
     stream('https://cu-sparky-brain.agon999.workers.dev',{messages:messages(q)},function(){
-      stream('https://text.pollinations.ai/openai',{model:'openai-fast',stream:true,max_tokens:400,messages:messages(q)},plain);
+      stream('https://text.pollinations.ai/openai',{model:'openai-fast',stream:true,max_tokens:800,messages:messages(q)},plain);
     });
   }
   function localReply(raw){
@@ -550,9 +571,12 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     if(c==='clear')return{cmd:'clear'};
     if(/^(hi|hey|hello|yo)\b/.test(c))return esc(CFG.greeting);
     if(c.indexOf('who are you')!==-1||c.indexOf('your name')!==-1)return 'I am <b>Ask Sparky SI Tutor</b>, your CU Academy tutor for '+esc(CFG.course)+'. I explain lessons, coach labs, and help plan capstone and thesis work.';
-    if(/enroll|login code|course access|pay for the course|after payment/.test(c))return 'Enrollment is PayPal only. After payment is verified, your private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Payment or login problems go to that same address.';
-    if(/accredit|college credit|ceu|certificate/.test(c))return 'Completion earns a Computers Unlimited certificate of completion only — no accreditation, CEUs, college credit, industry certification, or state approval.';
-    if(/quiz answer|final exam answer|answer key|do my (quiz|final|homework|capstone|thesis)/.test(c))return 'I will not hand over graded quiz or final-examination answers or complete graded work for you. Tell me the concept underneath it and I will coach you through the reasoning.';
+    if(/enroll|login code|course access|pay for the course|after payment|refund|how long.*access|access.*(last|expire)/.test(c))return 'Enrollment is PayPal only. After payment is verified, your private GitHub course link and unique expiring login code are emailed only from computersunlimited@atomicmail.io. Enrollment is final, tuition is non-refundable, and access lasts 12 months from enrollment. New here? Start with <a class="console-chip" href="https://computersunlimited.neocities.org/before-you-enroll.html" target="_blank" rel="noopener noreferrer">Before You Enroll</a>';
+    if(/accredit|college credit|ceu|certificate|transcript/.test(c))return 'Completion earns a Computers Unlimited Certificate of Completion and a Transcript of Studies only — no accreditation, CEUs, college credit, industry certification, licensure, or state approval.';
+    if(/library|find a book/.test(c))return 'The Academy Library indexes 1,275 unique works cited across all 77 courses, with legal links only: <a class="console-chip" href="https://computersunlimited.neocities.org/library.html" target="_blank" rel="noopener noreferrer">Academy Library</a>';
+    if(/student services|registrar|advising|tuition office|help desk|career services|accessibility office/.test(c))return 'Student Services lists every office — Admissions, Academic Advising, Tuition &amp; Payment, Registrar &amp; Records, IT Help Desk, Career Services, Accessibility, Tutoring &amp; Writing Center, and Conduct/Integrity/Appeals — with the email subject line for each: <a class="console-chip" href="https://computersunlimited.neocities.org/student-services.html" target="_blank" rel="noopener noreferrer">Student Services</a>';
+    if(/montana|billings|cu\.net|affiliated/.test(c))return 'Computers Unlimited Academy is in Vinemont, Alabama, run by Anthony Gonzalez. We are <b>not affiliated</b> with Computers Unlimited of Billings, Montana (cu.net), nor with any career-training or job-placement program.';
+    if(/answer key|quiz answers?|final( exam)? answers?|exam answers?|answers? (to|for) (question|q\.?|#)\s*\d+|question \d+ answers?|answer (question|q\.?)\s*\d+|what('s| is) the answer|give me the answers?|just tell me the answer|which (answer|option|choice) is correct|solve (this |the )?(quiz|final|exam|question|q\.?\s*\d+)|(do|finish) (question|q\.?)\s*\d+|do my (quiz|final|exam|homework|capstone|thesis)|write my (capstone|thesis|paper|essay) for me|complete my (quiz|final|exam|capstone|thesis)/.test(c))return 'I will not hand over graded quiz or final-examination answers or complete graded work for you. Tell me the concept underneath it — for example, ask me to explain the idea a question is testing — and I will coach you through the reasoning so the answer is your own.';
     if(c==='help'||c==='topics')return 'Ask me about '+esc(CFG.course)+' lessons, labs, written analysis, source evaluation, capstone planning, or thesis questions — or tap a topic below.';
     return{cmd:'brain'};
   }
@@ -561,7 +585,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     stopSpeech(); if(!text||!text.trim())return;
     addMsg('user',esc(text.trim()));
     var r=localReply(text);
-    if(r&&r.cmd==='clear'){out.innerHTML='';addMsg('bot','Cleared. Ask me about the lesson when you are ready.');return;}
+    if(r&&r.cmd==='clear'){history=[];out.innerHTML='';addMsg('bot','Cleared. Ask me about the lesson when you are ready.');return;}
     if(r&&r.cmd==='brain'){askBrain(text,addMsg('bot typing','● ● ●'));return;}
     if(r)botSay(r);
   }
@@ -585,6 +609,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
     try{recog.start();micBtn.classList.add('listening');}catch(e){recog=null;micBtn.classList.remove('listening');addMsg('bot','Voice input could not start — type instead.');}
   });
   chipsBox.innerHTML='';
+  /* Three course-specific chips only: generic starters would add rows and crowd the drawer on phones. Native buttons: Tab-focusable, Enter/Space sends. */
   CFG.chips.forEach(function(q){var b=document.createElement('button');b.className='console-chip';b.type='button';b.textContent=q;b.addEventListener('click',function(){send(q);});chipsBox.appendChild(b);});
   fab.addEventListener('click',function(){
     var open=dr.classList.toggle('open');
@@ -594,7 +619,7 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   });
   document.getElementById('consoleClose').addEventListener('click',function(){stopSpeech();dr.classList.remove('open');fab.setAttribute('aria-expanded','false');dr.setAttribute('aria-hidden','true');});
   inp.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var v=inp.value;inp.value='';send(v);});
-  dr.addEventListener('click',function(){inp.focus();});
+  dr.addEventListener('click',function(e){var s=window.getSelection&&window.getSelection();if(s&&!s.isCollapsed)return;if(e.target.closest&&e.target.closest('a,button,input,textarea,select'))return;inp.focus();});
 })();
 </script>
 
