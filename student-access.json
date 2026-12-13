@@ -698,6 +698,318 @@
           "wrappedKey": "fyH9+ltKuoVbtKf66+xYX4cGJrqGxLhn0rZKUt61C5RZtvCUKmqjL1RQCJIHBi6U"
         }
       ]
+    },
+    "si-tools-for-the-office": {
+      "students": [
+        {
+          "id": "5VYM72",
+          "course": "si-tools-for-the-office",
+          "expires": "2036-12-10T14:29:15.316Z",
+          "iterations": 600000,
+          "salt": "w0miSuxQbTGmSrW2x/qbXA==",
+          "iv": "ZWon16Oj58gmoMK0",
+          "wrappedKey": "4d9cbSOGFKUMHDQ9BkA+TwHzPAnqtxUV+/Dr9Xjpu9aZA1DFRQSEg9XYYdt/XOAN"
+        }
+      ]
+    },
+    "prompt-engineering-for-professionals": {
+      "students": [
+        {
+          "id": "LD632J",
+          "course": "prompt-engineering-for-professionals",
+          "expires": "2036-12-10T14:29:15.579Z",
+          "iterations": 600000,
+          "salt": "9grjgrWKpEO+pqJFr566rA==",
+          "iv": "uSTTWqKzyXdf6Apt",
+          "wrappedKey": "TV2TM4MQ8LvBPACqdy3NQpmGfg+d49SvZHIA4Ep7U4PbqpRmwzPrBwU46yUfoNXO"
+        }
+      ]
+    },
+    "si-agents-and-automation": {
+      "students": [
+        {
+          "id": "U62J42",
+          "course": "si-agents-and-automation",
+          "expires": "2036-12-10T14:29:15.821Z",
+          "iterations": 600000,
+          "salt": "TycPeLkxsJpIL+pJDFrCAA==",
+          "iv": "VHUlkMzaYubJbILP",
+          "wrappedKey": "vK2fRyJp7AIWAelSuEM231cpCj+V/cjzlSNJKf5McP2VFaxq/tcj5aKDubuhGkhz"
+        }
+      ]
+    },
+    "si-for-small-business": {
+      "students": [
+        {
+          "id": "BHM2CX",
+          "course": "si-for-small-business",
+          "expires": "2036-12-10T14:29:16.065Z",
+          "iterations": 600000,
+          "salt": "/kLt5vyJzQDITnrnBSKTXQ==",
+          "iv": "nUSkcFTMRXY8IuZL",
+          "wrappedKey": "G/Xd4uNXwn336oQdBCPCURtK/R71nO4VLdNaQZ9mce8FAALqfeFWKeZ6tQN8MU2c"
+        }
+      ]
+    },
+    "data-analytics-excel-power-bi": {
+      "students": [
+        {
+          "id": "2XQ5XS",
+          "course": "data-analytics-excel-power-bi",
+          "expires": "2036-12-10T14:29:16.314Z",
+          "iterations": 600000,
+          "salt": "EdAsjmL/lZQcG3fJb6lCFQ==",
+          "iv": "Oc9A3Sj44cTay0Rg",
+          "wrappedKey": "lmQa1E8IsBu/yj22bHeG4SSRkJb1lf5JARiFBz6wpcvYE8cSe+9NrQmEaBYDgK77"
+        }
+      ]
+    },
+    "digital-marketing-seo-with-si": {
+      "students": [
+        {
+          "id": "LWX3QP",
+          "course": "digital-marketing-seo-with-si",
+          "expires": "2036-12-10T14:29:16.629Z",
+          "iterations": 600000,
+          "salt": "mvRFoeN0jrecHgwkcQsMNA==",
+          "iv": "EutqqWnCHQiG8RR1",
+          "wrappedKey": "pRajWXzZaK1pOryj+5UcnlIDhgXZiq0RQe7zTTQ/qu8EhrLElCKGKUo2BEcB4ks7"
+        }
+      ]
+    },
+    "robotics-foundations": {
+      "students": [
+        {
+          "id": "CTSB85",
+          "course": "robotics-foundations",
+          "expires": "2036-12-10T14:29:16.907Z",
+          "iterations": 600000,
+          "salt": "gg1vMg+NKraotXKZT0ws0w==",
+          "iv": "hp2qS0ylndcvaKv+",
+          "wrappedKey": "3JX2VsxcM929SZoewK8IlPXXUTXoM43nf/NHhZc0bqxwFJADmCWTWPuAtfgetNZ4"
+        }
+      ]
+    },
+    "arduino-microcontrollers-in-practice": {
+      "students": [
+        {
+          "id": "6Q5WDT",
+          "course": "arduino-microcontrollers-in-practice",
+          "expires": "2036-12-10T14:29:17.145Z",
+          "iterations": 600000,
+          "salt": "6NdRBNZEQYzBv7GLBEbAYg==",
+          "iv": "n3eKwkQBLsCET/IJ",
+          "wrappedKey": "c27Mwu/6LT4v9XpgpzE9epmdN5nT6xkW7D/Cbc/3s0toPmZlFU3woauXjaRYAxpO"
+        }
+      ]
+    },
+    "raspberry-pi-single-board-computing": {
+      "students": [
+        {
+          "id": "C5923T",
+          "course": "raspberry-pi-single-board-computing",
+          "expires": "2036-12-10T14:29:17.381Z",
+          "iterations": 600000,
+          "salt": "7mCazgYdkf90dnE7q5rTdQ==",
+          "iv": "BSwcrMlhwplhEj3M",
+          "wrappedKey": "aqpZnNqOqMAoF2WVnwETRIuloQwLtULZJsGYjn9JUbn4IPX4Qjf9Q14LE8y7dXBI"
+        }
+      ]
+    },
+    "drone-technology-and-operations": {
+      "students": [
+        {
+          "id": "RDEHQG",
+          "course": "drone-technology-and-operations",
+          "expires": "2036-12-10T14:29:17.625Z",
+          "iterations": 600000,
+          "salt": "Wj011vjCQUOjbxMTy47WvQ==",
+          "iv": "kGZFTOzvTze8qyYX",
+          "wrappedKey": "alrNmVWx2E90qEciAJaMZKmEl2vE246Ub45ZHMo3TpS/8+4nq8cdStGsAiMPfW8u"
+        }
+      ]
+    },
+    "sensors-motors-control-systems": {
+      "students": [
+        {
+          "id": "C3WWAL",
+          "course": "sensors-motors-control-systems",
+          "expires": "2036-12-10T14:29:17.871Z",
+          "iterations": 600000,
+          "salt": "0Mo1qaCgDyo4f5uco4mTGw==",
+          "iv": "MQbMAUO2Yu3nHWrz",
+          "wrappedKey": "9udT3G5JRfbBu5AXQc9I3zX7BtfbLLg3uR+AlYC+y2+3izhGENFKgeeykoofTTpz"
+        }
+      ]
+    },
+    "computer-vision-for-robotics": {
+      "students": [
+        {
+          "id": "YLVTWK",
+          "course": "computer-vision-for-robotics",
+          "expires": "2036-12-10T14:29:18.113Z",
+          "iterations": 600000,
+          "salt": "+G/1FOUcDt4RRLa1ISJ1Hw==",
+          "iv": "rYt7QJDzYUxsxaqR",
+          "wrappedKey": "pCcXa67FVXzTiEaN0gIsS7mQjGSVmdcWmZValcj2RWRIeHddbAAjYqd6EFxDFmxr"
+        }
+      ]
+    },
+    "professional-typing-keyboarding-mastery": {
+      "students": [
+        {
+          "id": "3HMQWA",
+          "course": "professional-typing-keyboarding-mastery",
+          "expires": "2036-12-10T14:29:18.355Z",
+          "iterations": 600000,
+          "salt": "z7xZO1M2IWLiC4+2iMElQQ==",
+          "iv": "CExINvrGOwdVTqTv",
+          "wrappedKey": "qjzrOOPRV9M6dTSdWMrwBn7xjlCs2pkgXrYAM1/s4MBWvDbwrCQI401BkU5u9dAw"
+        }
+      ]
+    },
+    "data-entry-fundamentals": {
+      "students": [
+        {
+          "id": "UM5M7X",
+          "course": "data-entry-fundamentals",
+          "expires": "2036-12-10T14:29:18.604Z",
+          "iterations": 600000,
+          "salt": "k/9DSfkJig5Be55PDTqGcg==",
+          "iv": "wavF7Vl5m2bl28xY",
+          "wrappedKey": "jCq0m93eggfUNvU8WDo+HcqxHPde6kHzgHxJqCQcBH2i3x7TsLiwNUlwweuB7g6L"
+        }
+      ]
+    },
+    "spreadsheet-careers-excel-workplace": {
+      "students": [
+        {
+          "id": "BTX36P",
+          "course": "spreadsheet-careers-excel-workplace",
+          "expires": "2036-12-10T14:29:18.884Z",
+          "iterations": 600000,
+          "salt": "7HROnVNs8Le0u+mn5K+Z5A==",
+          "iv": "iERMygFj3oaiLuzu",
+          "wrappedKey": "CfyOWf0FScyrddlpKmIfMDe/77XcDyzaySq5eFwQ3MOY/Axc6hhrUo7b9jAF+lI+"
+        }
+      ]
+    },
+    "office-administration-document-management": {
+      "students": [
+        {
+          "id": "G8ALJB",
+          "course": "office-administration-document-management",
+          "expires": "2036-12-10T14:29:19.125Z",
+          "iterations": 600000,
+          "salt": "UcEvVNigwcsScvWVseIexg==",
+          "iv": "u6T8QEGPp536j/Bz",
+          "wrappedKey": "DvRKtTYl0l0UvzfxuwapjcmiHQKzdb6VJNaVmfTDEsVJhZqV7gXzg86YAh20p/3y"
+        }
+      ]
+    },
+    "customer-service-call-center-skills": {
+      "students": [
+        {
+          "id": "5U4DWQ",
+          "course": "customer-service-call-center-skills",
+          "expires": "2036-12-10T14:29:19.437Z",
+          "iterations": 600000,
+          "salt": "9gNo56Ng2b8i7T6WDJoWig==",
+          "iv": "WMlfqjd3v2KxwVbU",
+          "wrappedKey": "b7vcBf1KwwT7nGeOM/LHvIZ3uXuAjOoebrMig5Z9KfQthPvkbBnntWscImt+FXSi"
+        }
+      ]
+    },
+    "remote-work-virtual-assistant-careers": {
+      "students": [
+        {
+          "id": "GZRYAD",
+          "course": "remote-work-virtual-assistant-careers",
+          "expires": "2036-12-10T14:29:19.992Z",
+          "iterations": 600000,
+          "salt": "xuPPOCR3b6hOAEfRNv3UTQ==",
+          "iv": "xdXeoJ+Lah68q2LU",
+          "wrappedKey": "u3LCxPKyIhfcp879DtskuJ3TWZowjbrUcBdkO22ArYaYk/9+BzExKrNY4mgEc0IO"
+        }
+      ]
+    },
+    "teaching-with-computers-foundations": {
+      "students": [
+        {
+          "id": "4PQSA5",
+          "course": "teaching-with-computers-foundations",
+          "expires": "2036-12-10T14:29:20.256Z",
+          "iterations": 600000,
+          "salt": "0mAJBtPNhgGWY2dxFAlcuw==",
+          "iv": "cJtzoHnteZcXMRbf",
+          "wrappedKey": "XDWBNfxBY4CQtu3XlL+tUwru4oprERHmOVzILej44ZsLvF+tP1JBdP5kAnfhq8Me"
+        }
+      ]
+    },
+    "classroom-technology-learning-platforms": {
+      "students": [
+        {
+          "id": "BYNKMA",
+          "course": "classroom-technology-learning-platforms",
+          "expires": "2036-12-10T14:29:20.502Z",
+          "iterations": 600000,
+          "salt": "7WbcBs7WBS02nHPeUkYBGA==",
+          "iv": "myIZRPIkYmuiVCGr",
+          "wrappedKey": "cCMKo4q2uHGx5Cora2Ndu6kbxODGE3CzLw7dGGCDE0926DORaZztroMbGKspqRZQ"
+        }
+      ]
+    },
+    "creating-digital-lessons-multimedia": {
+      "students": [
+        {
+          "id": "HHZDD9",
+          "course": "creating-digital-lessons-multimedia",
+          "expires": "2036-12-10T14:29:20.740Z",
+          "iterations": 600000,
+          "salt": "gBJielTScEB4uH8B0bbktA==",
+          "iv": "JXbEMRrdO4gG98I1",
+          "wrappedKey": "SduLgVNTo7tNcVFQgzt9H6zXWtL5BV0WvVxTRaPB8wa3PnLwaF3q9lJvAO2lN0Yb"
+        }
+      ]
+    },
+    "online-hybrid-teaching-skills": {
+      "students": [
+        {
+          "id": "4KJP4A",
+          "course": "online-hybrid-teaching-skills",
+          "expires": "2036-12-10T14:29:21.040Z",
+          "iterations": 600000,
+          "salt": "7ai/77LvOwf4H6W5IfqBqg==",
+          "iv": "wUhJetLpYE2uBnYf",
+          "wrappedKey": "DIhRW4WbNdHKsPDhvpUfebhabccMSQG7UXQo4sVgcD7iHfnd2H2zmlRSQ5w/zVtz"
+        }
+      ]
+    },
+    "si-tools-for-teachers": {
+      "students": [
+        {
+          "id": "PUV2X3",
+          "course": "si-tools-for-teachers",
+          "expires": "2036-12-10T14:29:21.280Z",
+          "iterations": 600000,
+          "salt": "wrI2pY+zh4UDec4wJocTgQ==",
+          "iv": "KFJZYGNoz3aS8065",
+          "wrappedKey": "0X0uL++1ucS1Xficin5HpmjpmzCVAEWX8AM/9jdgLCKx6BnzT4UAJe/LuY0NRQSI"
+        }
+      ]
+    },
+    "accessibility-inclusive-technology-education": {
+      "students": [
+        {
+          "id": "N98T8R",
+          "course": "accessibility-inclusive-technology-education",
+          "expires": "2036-12-10T14:29:21.527Z",
+          "iterations": 600000,
+          "salt": "rIb9dWgWd9Y+l6BmU4gb6w==",
+          "iv": "sHgkfrXr9E40TkNB",
+          "wrappedKey": "qyP6H6JTQ1K+JbD8N98OJFXdiRT7RjCViPAG/7thwgXZVMzSQED+7c2xK50TNb7F"
+        }
+      ]
     }
   }
 }

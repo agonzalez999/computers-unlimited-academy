@@ -55,6 +55,30 @@ HC3. Synthetic Intelligence (SI) in Healthcare — $59.99
 HC4. Medical Data Analytics — $54.99
 HC5. Telehealth and Remote Patient Monitoring Technology — $54.99
 HC6. Computer Skills for Nursing Students — $44.99
+W1. SI Tools for the Office — $49.99
+W2. Prompt Engineering for Professionals — $44.99
+W3. SI Agents & Automation — $59.99
+W4. SI for Small Business — $49.99
+W5. Data Analytics with Excel & Power BI — $54.99
+W6. Digital Marketing & SEO with SI — $44.99
+R1. Robotics Foundations — $59.99
+R2. Arduino & Microcontrollers in Practice — $49.99
+R3. Raspberry Pi & Single-Board Computing — $49.99
+R4. Drone Technology & Operations — $54.99
+R5. Sensors, Motors & Control Systems — $54.99
+R6. Computer Vision for Robotics — $59.99
+O1. Professional Typing & Keyboarding Mastery — $34.99
+O2. Data Entry Fundamentals — $39.99
+O3. Spreadsheet Careers: Excel for the Workplace — $44.99
+O4. Office Administration & Document Management — $44.99
+O5. Customer Service & Call Center Skills — $39.99
+O6. Remote Work & Virtual Assistant Careers — $44.99
+E1. Teaching with Computers: Foundations — $49.99
+E2. Classroom Technology & Learning Platforms (LMS) — $49.99
+E3. Creating Digital Lessons & Multimedia — $49.99
+E4. Online & Hybrid Teaching Skills — $49.99
+E5. SI Tools for Teachers — $49.99
+E6. Accessibility & Inclusive Technology in Education — $44.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
