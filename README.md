@@ -79,6 +79,7 @@ E3. Creating Digital Lessons & Multimedia — $49.99
 E4. Online & Hybrid Teaching Skills — $49.99
 E5. SI Tools for Teachers — $49.99
 E6. Accessibility & Inclusive Technology in Education — $44.99
+H11. Semiconductor Fab Technician Foundations — $54.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 

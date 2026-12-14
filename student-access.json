@@ -1010,6 +1010,19 @@
           "wrappedKey": "qyP6H6JTQ1K+JbD8N98OJFXdiRT7RjCViPAG/7thwgXZVMzSQED+7c2xK50TNb7F"
         }
       ]
+    },
+    "semiconductor-fab-technician-foundations": {
+      "students": [
+        {
+          "id": "QFBVYP",
+          "course": "semiconductor-fab-technician-foundations",
+          "expires": "2036-12-11T15:35:05.136Z",
+          "iterations": 600000,
+          "salt": "Uurka1PauZxMqMscXaYkyA==",
+          "iv": "FyR/B7L/2evesWF+",
+          "wrappedKey": "QqdXgXPpDK2jpIVPKvriFlrJ3/NTfF4y2q/aiuXuZlDDTJvTHA36Ssde5Nnlgj3F"
+        }
+      ]
     }
   }
 }
