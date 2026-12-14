@@ -747,6 +747,11 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
 .cu-print-bar button{background:var(--volt,#c6ff00);color:#0b1118;border:none;border-radius:10px;padding:11px 20px;font-size:16px;font-weight:800;cursor:pointer;font-family:inherit}
 .cu-print-bar button:hover,.cu-print-bar button:focus-visible{background:var(--volt-hi,#d9ff4d)}
 .cu-print-bar .cu-print-note{font-size:15px;color:#B9CBD8}
+/* Certificate/transcript hidden until course completion (Dec 13, 2026) */
+body:not(.cu-cert-earned) .certificate,body:not(.cu-cert-earned) .cu-transcript{display:none!important}
+.cu-cert-locked{background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:26px 28px;margin:34px 0}
+.cu-cert-locked h3{margin:0 0 12px}
+.cu-cert-locked p{margin:0 0 12px;line-height:1.65}
 /* ---- Classic certificate: cream parchment, ornate gold border ---- */
 .certificate{position:relative;background:radial-gradient(ellipse at 50% 38%,#fdf8ea 0%,#f7edd3 55%,#efe0bd 100%)!important;color:#4a3a1f!important;border:3px solid #b08a3e!important;outline:1px solid #d9bc7a;outline-offset:-11px;box-shadow:inset 0 0 0 6px #fbf4df,inset 0 0 0 8px #c9a45c,inset 0 0 60px rgba(176,138,62,.28),0 10px 34px rgba(0,0,0,.45);border-radius:4px!important;padding:52px 60px 40px!important;text-align:center;font-family:"Cormorant Garamond",Georgia,"Palatino Linotype","Book Antiqua",serif}
 .certificate .cu-cert-orig{display:none!important}
@@ -879,6 +884,9 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
  html:has(body.cu-print-cert),body.cu-print-cert{background:#ffffff!important}
  body.cu-print-cert *:not(.cu-cert-ancestor):not(.certificate):not(.certificate *):not(.cu-transcript):not(.cu-transcript *){display:none!important}
  body.cu-print-cert .certificate input,body.cu-print-cert .certificate #printCertificate{display:none!important}
+ body.cu-print-cert-only .cu-transcript{display:none!important}
+ body.cu-print-transcript-only .certificate{display:none!important}
+ body.cu-print-transcript-only .cu-transcript{break-before:auto!important;page-break-before:auto!important}
  .cu-transcript{page:cu-transcript;break-before:page;page-break-before:always;break-inside:avoid;page-break-inside:avoid;box-sizing:border-box!important;width:100%!important;height:calc(100vh - 17.5mm)!important;max-height:calc(100vh - 17.5mm)!important;overflow:hidden!important;display:flex!important;flex-direction:column!important;background:#ffffff!important;color:#000000!important;border:3px solid #000000!important;box-shadow:inset 0 0 0 6px #ffffff,inset 0 0 0 8px #000000!important;padding:12px 32px 8px!important;margin:0!important}
  .cu-transcript .cu-tr-title{font-size:20px!important;line-height:1.2!important;margin:0!important;color:#000000!important}
  .cu-transcript .cu-tr-school{font-size:11px!important;line-height:1.3!important;margin:0 0 3px!important;color:#000000!important}
@@ -933,13 +941,17 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
    if(tdate&&datePrint)tdate.textContent=datePrint.textContent;
   }
  }
- function printCert(){
+ function printDoc(which){
   syncCert();
   var cert=document.getElementById('certificate');
   if(cert){var n=cert.parentElement;while(n){n.classList.add('cu-cert-ancestor');n=n.parentElement;}}
-  document.body.classList.add('cu-print-cert');window.print();
+  document.body.classList.add('cu-print-cert');
+  document.body.classList.add(which==='transcript'?'cu-print-transcript-only':'cu-print-cert-only');
+  window.print();
  }
- window.addEventListener('afterprint',function(){document.body.classList.remove('cu-print-cert');});
+ function printCert(){printDoc('certificate');}
+ function printTranscript(){printDoc('transcript');}
+ window.addEventListener('afterprint',function(){document.body.classList.remove('cu-print-cert','cu-print-cert-only','cu-print-transcript-only');});
  function corner(cls){
   var s=document.createElementNS('http://www.w3.org/2000/svg','svg');
   s.setAttribute('viewBox','0 0 104 104');s.setAttribute('class','cu-cert-corner '+cls);s.setAttribute('aria-hidden','true');
@@ -1070,18 +1082,45 @@ nav ul a:hover::after,nav ul a:focus-visible::after{transform:scaleX(1)}
   tr.appendChild(el('p','cu-tr-fine','Computers Unlimited Academy certificate of completion only. Not accreditation, college credit, CEUs, professional certification, licensure, or state approval.'));
   cert.parentNode.insertBefore(tr,cert.nextSibling);
  }
+ function certEarned(){
+  if(!CU_MODULES.length)return false;
+  var slug=location.pathname.split('/').pop().replace(/-capstone\.html$/,'');
+  var done=[];try{done=JSON.parse(localStorage.getItem('cu-'+slug+'-progress-v1')||'[]')}catch(e){}
+  var uniq={};done.forEach(function(x){uniq[x]=1;});
+  if(Object.keys(uniq).length<CU_MODULES.length)return false;
+  var fs='';try{fs=localStorage.getItem('cu-'+slug+'-final-exam-score')||''}catch(e){}
+  var m=fs.match(/(\d+)\s*\/\s*(\d+)/);
+  return !!m&&(+m[2])>0&&(+m[1])/(+m[2])>=0.7;
+ }
+ function lockCert(cert){
+  if(document.querySelector('.cu-cert-locked'))return;
+  var prev=cert.previousElementSibling;
+  if(prev&&/^H[1-6]$/.test(prev.tagName)&&/certificate/i.test(prev.textContent))prev.style.display='none';
+  var panel=document.createElement('div');panel.className='cu-cert-locked';
+  panel.innerHTML='<h3>Certificate of Completion &amp; Transcript of Studies</h3>'
+   +'<p>Your <strong>Certificate of Completion</strong> and <strong>Transcript of Studies</strong> appear here — ready to view and print — once this course is complete. The certificate states your name, the course title, and the date of completion, signed by Anthony Gonzalez, Founder. The transcript lists every module in the course, the final examination, and the capstone and thesis, with your name and completion date.</p>'
+   +'<p>To earn them: mark every module complete, meet the mastery standard on the forty-question final examination (70% or better), and complete the capstone and thesis work, with papers submitted for grading as instructed in this course. When the record in this browser shows all modules complete and the final examination passed, the certificate and transcript unlock on this page.</p>'
+   +'<p>Each prints separately in black and white, landscape, on its own single sheet — a Print certificate button and a Print transcript of studies button. They are Computers Unlimited Academy documents only — not accreditation, college credit, CEUs, professional certification, licensure, or state approval.</p>';
+  cert.parentNode.insertBefore(panel,cert);
+ }
  function build(){
   if(bar||!document.body.classList.contains('unlocked'))return;
   if(clean(box.textContent).length<200)return;
+  var certEl=document.getElementById('certificate');
+  var earned=!!certEl&&certEarned();
+  if(earned)document.body.classList.add('cu-cert-earned');
+  if(certEl&&!earned)lockCert(certEl);
   bar=document.createElement('div');bar.className='cu-print-bar';
-  var isCert=!!document.getElementById('certificate');
+  var isCert=earned;
   bar.innerHTML='<button type="button" data-act="print">🖨 Print this page</button>'
-   +(isCert?'<button type="button" data-act="cert">🖨 Print certificate</button>':'')
-   +'<span class="cu-print-note">Certificate and transcript print in black and white, landscape, on exactly two sheets. In the print dialog choose Landscape.</span>';
+   +(isCert?'<button type="button" data-act="cert">🖨 Print certificate</button><button type="button" data-act="transcript">🖨 Print transcript of studies</button>':'')
+   +'<span class="cu-print-note">'+(certEl&&!earned?'Your certificate and transcript unlock here when the course is complete.':(isCert?'Certificate and transcript each print separately in black and white, landscape, on a single sheet. In the print dialog choose Landscape.':'In the print dialog choose Landscape.'))+'</span>';
   box.parentNode.insertBefore(bar,box);
-  bar.querySelector('[data-act=print]').addEventListener('click',function(){document.body.classList.remove('cu-print-cert');window.print();});
+  bar.querySelector('[data-act=print]').addEventListener('click',function(){document.body.classList.remove('cu-print-cert','cu-print-cert-only','cu-print-transcript-only');window.print();});
   var cb=bar.querySelector('[data-act=cert]');
   if(cb)cb.addEventListener('click',printCert);
+  var tb=bar.querySelector('[data-act=transcript]');
+  if(tb)tb.addEventListener('click',printTranscript);
   enhanceCert();
  }
  new MutationObserver(build).observe(document.body,{attributes:true,attributeFilter:['class']});
