@@ -821,4 +821,106 @@ img{max-width:100%}
  canvas,#cu-flow-bg,#cu-flow-shade{display:none!important}
  img{max-width:100%!important}
 }
-</style></body></html>
+</style><!-- cu-progress-pdf -->
+<style id="cu-progress-pdf-style">
+#cu-progress-pdf{background:#000;border:1px solid #5a6b00;border-radius:16px;padding:24px;margin:34px auto;max-width:980px;color:#E6EDF3}
+#cu-progress-pdf h2{margin:0 0 10px;font-size:22px}
+#cu-progress-pdf p{color:#E6EDF3;margin:8px 0}
+#cu-progress-pdf button{background:#7fae00;color:#000;border:0;border-radius:10px;padding:13px 22px;font:inherit;font-weight:800;cursor:pointer;margin:12px 0 4px}
+#cu-progress-pdf button:hover{background:#c6ff00}
+@media print{#cu-progress-pdf{display:none!important}}
+</style>
+<script id="cu-progress-pdf-script">
+(function(){
+ if(document.getElementById('cu-progress-pdf'))return;
+ function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+ function paras(t){return String(t||'').split(/\n\s*\n/).filter(function(x){return x.trim()}).map(function(x){return '<p>'+esc(x).replace(/\n/g,'<br>')+'</p>'}).join('')}
+ function parse(v){try{return JSON.parse(v)}catch(e){return null}}
+ function collect(){
+  var courses={},raw={};
+  function course(slug){if(!courses[slug])courses[slug]={slug:slug,complete:[],quizScores:{},finalScore:'',packet:null};return courses[slug]}
+  for(var i=0;i<localStorage.length;i++){
+   var k=localStorage.key(i),v=localStorage.getItem(k),m;
+   if(m=k.match(/^cu-(.+)-progress-v1$/)){var a=parse(v);if(Array.isArray(a)){course(m[1]).complete=a.slice();raw[k]=v}}
+   else if(m=k.match(/^cu-packet-(.+)$/)){var d=parse(v);if(d){course(m[1]).packet=d;raw[k]=v}}
+   else if(m=k.match(/^cu-(.+)-module-(\d+)-quiz-score$/)){course(m[1]).quizScores[m[2]]=v;raw[k]=v}
+   else if(m=k.match(/^cu-(.+)-final-exam-score$/)){course(m[1]).finalScore=v;raw[k]=v}
+  }
+  return {courses:courses,raw:raw};
+ }
+ function hasData(c){
+  if(c.complete.length)return true;
+  if(Object.keys(c.quizScores).length)return true;
+  if(c.finalScore)return true;
+  var d=c.packet;
+  if(d&&(d.name||d.capstone||d.thesis||d.final))return true;
+  if(d&&d.quizzes&&Object.keys(d.quizzes).length)return true;
+  if(d&&d.analyses&&Object.keys(d.analyses).some(function(m){return d.analyses[m]&&d.analyses[m].text}))return true;
+  return false;
+ }
+ function buildHTML(){
+  var data=collect(),slugs=Object.keys(data.courses).filter(function(s){return hasData(data.courses[s])}).sort();
+  var date=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
+  var h='<!DOCTYPE html><html><head><meta charset="utf-8"><title>CU Academy — My Progress Record</title>'
+   +'<style>@page{margin:2cm}body{font-family:Georgia,serif;color:#111;background:#fff;line-height:1.55;max-width:760px;margin:0 auto;padding:24px}'
+   +'h1{font-size:26px}h2{font-size:20px;border-bottom:2px solid #111;padding-bottom:6px;margin-top:36px;page-break-after:avoid}'
+   +'h3{font-size:16px;margin-top:26px;page-break-after:avoid}.meta,.prompt{color:#333}.prompt{font-style:italic}'
+   +'table{border-collapse:collapse;margin:12px 0}td,th{border:1px solid #999;padding:6px 12px;text-align:left}'
+   +'pre{white-space:pre-wrap;word-break:break-all;font-size:10px;border:1px solid #999;padding:12px}</style></head><body>'
+   +'<h1>Computers Unlimited Academy — My Progress Record</h1>'
+   +'<p class="meta"><strong>Date saved:</strong> '+esc(date)+'<br>'
+   +'This is the student\'s own progress record, exported from the browser where the work was done: modules marked complete, quiz and final scores, and written work saved in that browser. '
+   +'Keep this PDF, or email it to yourself, so the record survives a cleared browser or a new computer. '
+   +'It is a progress record only — not a certificate, and it does not by itself verify completion.</p>';
+  if(!slugs.length){
+   h+='<p><strong>No saved progress was found in this browser yet.</strong> Mark a module complete, take a quiz, or write an analysis first, then save this record again.</p>';
+  }
+  slugs.forEach(function(slug){
+   var c=data.courses[slug],d=c.packet||{};
+   h+='<h2>'+esc(slug)+'</h2>';
+   if(d.name)h+='<p class="meta"><strong>Learner:</strong> '+esc(d.name)+'</p>';
+   var done=c.complete.slice().sort(function(a,b){return Number(a)-Number(b)});
+   h+='<p><strong>Modules marked complete ('+done.length+'):</strong> '+(done.length?esc(done.join(', ')):'none recorded')+'</p>';
+   var rows='';
+   Object.keys(c.quizScores).sort(function(a,b){return Number(a)-Number(b)}).forEach(function(m){
+    if(d.quizzes&&d.quizzes[m])return;
+    rows+='<tr><td>Module '+esc(m)+' quiz</td><td>'+esc(c.quizScores[m])+'</td></tr>';
+   });
+   if(d.quizzes)Object.keys(d.quizzes).sort(function(a,b){return Number(a)-Number(b)}).forEach(function(m){
+    var q=d.quizzes[m];if(q)rows+='<tr><td>Module '+esc(m)+' quiz</td><td>'+esc(q.score)+'/'+esc(q.total)+'</td></tr>';
+   });
+   if(c.finalScore&&!d.final)rows+='<tr><td>Final examination</td><td>'+esc(c.finalScore)+'</td></tr>';
+   if(d.final)rows+='<tr><td>Final examination</td><td>'+esc(d.final.score)+'/'+esc(d.final.total)+'</td></tr>';
+   if(rows)h+='<table><tr><th>Assessment</th><th>Score</th></tr>'+rows+'</table>';
+   if(d.analyses)Object.keys(d.analyses).sort(function(a,b){return Number(a)-Number(b)}).forEach(function(m){
+    var a=d.analyses[m];if(a&&a.text)h+='<h3>Module '+esc(m)+' — Written Analysis</h3>'
+     +(a.prompt?'<p class="prompt">'+esc(a.prompt)+'</p>':'')+paras(a.text);
+   });
+   if(d.capstone)h+='<h3>Capstone Paper</h3>'+paras(d.capstone);
+   if(d.thesis)h+='<h3>Thesis Paper</h3>'+paras(d.thesis);
+  });
+  h+='<h2>Resume data (keep with this PDF)</h2>'
+   +'<p class="meta">The block below is the exact saved-progress data from the browser, kept so the record can be restored or checked later. Do not edit it.</p>'
+   +'<pre>'+esc(JSON.stringify({exported:date,keys:data.raw},null,1))+'</pre>'
+   +'</body></html>';
+  return h;
+ }
+ var sec=document.createElement('section');
+ sec.id='cu-progress-pdf';
+ sec.innerHTML='<h2>Save my progress as PDF</h2>'
+  +'<p>Your progress saves in this browser only. Use this button to make a PDF record of it — modules complete, quiz scores, and your written work — so you can email it to yourself and keep it safe if this browser is cleared or you change computers.</p>'
+  +'<p>In the print window, choose <strong>Save as PDF</strong> as the destination.</p>'
+  +'<button type="button" id="cu-progress-pdf-btn">Save my progress as PDF</button>';
+ var footer=document.querySelector('footer');
+ if(footer&&footer.parentNode)footer.parentNode.insertBefore(sec,footer);
+ else (document.querySelector('main')||document.body).appendChild(sec);
+ document.getElementById('cu-progress-pdf-btn').addEventListener('click',function(){
+  var w=window.open('','_blank');
+  if(!w){alert('Please allow pop-ups for this site so your progress PDF window can open.');return}
+  w.document.open();w.document.write(buildHTML());w.document.close();w.focus();
+  setTimeout(function(){w.print()},350);
+ });
+})();
+</script>
+<!-- /cu-progress-pdf -->
+</body></html>
