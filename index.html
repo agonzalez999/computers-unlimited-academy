@@ -895,4 +895,130 @@ img{max-width:100%}
 })();
 </script>
 <!-- /cu-progress-pdf -->
+<!-- cu-dictate -->
+<style id="cu-dictate-style">
+.cu-dictate-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0 14px}
+.cu-dictate-btn{background:#7fae00;color:#000;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:800;cursor:pointer}
+.cu-dictate-btn:hover{background:#c6ff00}
+.cu-dictate-btn.cu-dictate-live{background:#c6ff00;outline:2px solid #7fae00}
+.cu-dictate-status{color:#E6EDF3;font-size:15px}
+#cu-dictate-demo{background:#000;border:1px solid #5a6b00;border-radius:16px;padding:24px;margin:34px auto;max-width:980px;color:#E6EDF3}
+#cu-dictate-demo h2{margin:0 0 10px;font-size:22px}
+#cu-dictate-demo textarea{width:100%;box-sizing:border-box;min-height:110px;background:#0a0f05;color:#E6EDF3;border:1px solid #5a6b00;border-radius:10px;padding:12px;font:inherit}
+@media print{.cu-dictate-row,#cu-dictate-demo{display:none!important}}
+</style>
+<script id="cu-dictate-script">
+(function(){
+"use strict";
+var SR=window.SpeechRecognition||window.webkitSpeechRecognition||null;
+var active=null; /* {rec,btn,status,ta} */
+function stopActive(){
+  if(!active)return;
+  var a=active;active=null;
+  try{a.rec.stop();}catch(e){}
+  a.btn.textContent="\uD83C\uDFA4 Dictate";
+  a.btn.classList.remove("cu-dictate-live");
+  a.btn.setAttribute("aria-pressed","false");
+  if(a.status)a.status.textContent="Stopped. Read it over and edit before you save \u2014 dictation makes mistakes.";
+}
+function insertText(ta,text){
+  text=text.replace(/\s+/g," ").trim();
+  if(!text)return;
+  var start=(typeof ta.selectionStart==="number")?ta.selectionStart:ta.value.length;
+  var end=(typeof ta.selectionEnd==="number")?ta.selectionEnd:ta.value.length;
+  var before=ta.value.slice(0,start),after=ta.value.slice(end);
+  var pre=(before&&!/\s$/.test(before))?" ":"";
+  var post=(after&&!/^\s/.test(after))?" ":"";
+  ta.value=before+pre+text+post+after;
+  var pos=(before+pre+text).length;
+  try{ta.setSelectionRange(pos,pos);}catch(e){}
+  ta.dispatchEvent(new Event("input",{bubbles:true}));
+  ta.dispatchEvent(new Event("change",{bubbles:true}));
+}
+function startDictation(ta,btn,status){
+  if(active&&active.btn===btn){stopActive();return;}
+  stopActive();
+  if(!SR){
+    status.textContent="Dictation is not available in this browser (Firefox and the CU Browser do not include it). Typing still works exactly as before \u2014 or open this page in Chrome or Edge to dictate.";
+    return;
+  }
+  var rec;
+  try{rec=new SR();}catch(e){
+    status.textContent="Dictation could not start in this browser. Typing still works exactly as before.";
+    return;
+  }
+  rec.lang="en-US";rec.continuous=true;rec.interimResults=true;
+  active={rec:rec,btn:btn,status:status,ta:ta};
+  btn.textContent="\u23F9 Stop dictating";
+  btn.classList.add("cu-dictate-live");
+  btn.setAttribute("aria-pressed","true");
+  status.textContent="Listening\u2026 speak now. Say \u201Cperiod\u201D and \u201Ccomma\u201D for punctuation. Press Stop when you finish, then edit the text before saving.";
+  rec.onresult=function(ev){
+    var interim="";
+    for(var i=ev.resultIndex;i<ev.results.length;i++){
+      var r=ev.results[i];
+      if(r.isFinal){insertText(ta,r[0].transcript);}
+      else{interim+=r[0].transcript;}
+    }
+    if(interim)status.textContent="Hearing: "+interim;
+  };
+  rec.onerror=function(ev){
+    var msg="Dictation stopped ("+(ev.error||"unknown error")+"). Your typed text is untouched.";
+    if(ev.error==="not-allowed"||ev.error==="service-not-allowed")
+      msg="Microphone permission was refused, so dictation cannot run. Allow the microphone in your browser\u2019s site settings to use it \u2014 or just type, that works too.";
+    else if(ev.error==="no-speech")
+      msg="No speech was heard, so dictation stopped. Press Dictate and speak a little closer to the microphone.";
+    else if(ev.error==="audio-capture")
+      msg="No microphone was found. Plug one in or check your sound settings \u2014 or just type, that works too.";
+    else if(ev.error==="network")
+      msg="The browser\u2019s speech service could not be reached (it needs an internet connection). Your typed text is untouched.";
+    var a=active;active=null;
+    btn.textContent="\uD83C\uDFA4 Dictate";
+    btn.classList.remove("cu-dictate-live");
+    btn.setAttribute("aria-pressed","false");
+    status.textContent=msg;
+  };
+  rec.onend=function(){
+    if(active&&active.rec===rec){
+      active=null;
+      btn.textContent="\uD83C\uDFA4 Dictate";
+      btn.classList.remove("cu-dictate-live");
+      btn.setAttribute("aria-pressed","false");
+      status.textContent="Dictation ended. Read it over and edit before you save \u2014 dictation makes mistakes.";
+    }
+  };
+  try{rec.start();}catch(e){
+    active=null;
+    btn.textContent="\uD83C\uDFA4 Dictate";
+    btn.classList.remove("cu-dictate-live");
+    status.textContent="Dictation could not start. Your typed text is untouched.";
+  }
+}
+function addButton(ta){
+  if(!ta||ta.dataset.cuDictate)return;
+  if(ta.closest&&ta.closest("#consoleDrawer"))return;
+  ta.dataset.cuDictate="1";
+  var row=document.createElement("div");
+  row.className="cu-dictate-row";
+  var btn=document.createElement("button");
+  btn.type="button";btn.className="cu-dictate-btn";
+  btn.textContent="\uD83C\uDFA4 Dictate";
+  btn.setAttribute("aria-pressed","false");
+  btn.setAttribute("aria-label","Dictate into this text box with your voice");
+  var status=document.createElement("span");
+  status.className="cu-dictate-status";
+  status.setAttribute("role","status");
+  status.textContent=SR?"Talk instead of typing \u2014 your words land in the box above, ready to edit. Computers Unlimited never receives your voice; your browser\u2019s speech service does the listening (in Chrome, that is Google\u2019s).":"Dictation needs Chrome or Edge \u2014 this browser does not include it. Typing works as always.";
+  btn.addEventListener("click",function(){startDictation(ta,btn,status);});
+  row.appendChild(btn);row.appendChild(status);
+  if(ta.parentNode)ta.parentNode.insertBefore(row,ta.nextSibling);
+}
+function scan(){document.querySelectorAll("textarea").forEach(addButton);}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",scan);else scan();
+if(window.MutationObserver){
+  var mo=new MutationObserver(function(){scan();});
+  mo.observe(document.documentElement,{childList:true,subtree:true});
+}
+})();
+</script>
 </body></html>
