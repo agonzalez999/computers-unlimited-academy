@@ -1023,6 +1023,396 @@
           "wrappedKey": "QqdXgXPpDK2jpIVPKvriFlrJ3/NTfF4y2q/aiuXuZlDDTJvTHA36Ssde5Nnlgj3F"
         }
       ]
+    },
+    "security-operations-foundations": {
+      "students": [
+        {
+          "id": "VJ3QGP",
+          "course": "security-operations-foundations",
+          "expires": "2036-12-14T07:46:57.991Z",
+          "iterations": 600000,
+          "salt": "PNOXstWaGUXy0AnJMZILbg==",
+          "iv": "lTPKwijgEvJCIWVf",
+          "wrappedKey": "Y72F23NIrg4ko9tBHAWj0qYhcoTr6g3NS48YEtIvXYx0xtD3sUqIPnXgdxwaoujR"
+        }
+      ]
+    },
+    "network-defense-and-firewalls": {
+      "students": [
+        {
+          "id": "PQVYQP",
+          "course": "network-defense-and-firewalls",
+          "expires": "2036-12-14T07:46:58.268Z",
+          "iterations": 600000,
+          "salt": "y2Lh7nfq1R0sifou65a32A==",
+          "iv": "IFsUzLqQsZLYlQu/",
+          "wrappedKey": "N00H6d46hfoOZPTc8Sny9hZuH5Pazwnfn1WrNk3SqjrAcjsPcsW4Tlag+ESQUxFB"
+        }
+      ]
+    },
+    "identity-access-and-zero-trust": {
+      "students": [
+        {
+          "id": "6VPRCK",
+          "course": "identity-access-and-zero-trust",
+          "expires": "2036-12-14T07:46:58.517Z",
+          "iterations": 600000,
+          "salt": "1MATcEth6HN83d2sCh7TOw==",
+          "iv": "KUchp9+tVsu6ek98",
+          "wrappedKey": "HBEvVBV/Eb86uKzZAUaTMl2lL7tgwIhCPYMKf0UmLgWy1uu5iotBMBVHyULJzK7P"
+        }
+      ]
+    },
+    "threat-detection-and-siem-practice": {
+      "students": [
+        {
+          "id": "89SGAW",
+          "course": "threat-detection-and-siem-practice",
+          "expires": "2036-12-14T07:46:58.770Z",
+          "iterations": 600000,
+          "salt": "lAK6AAKz1cR1ALBQdHwi1w==",
+          "iv": "k+XLcvwP3zRD94t0",
+          "wrappedKey": "xXuucAU2N3Oh3sH0FSaCKjScJ42doZ6XOQ4CvLwVURRWudnYWQOrIZX5dS0jC0oS"
+        }
+      ]
+    },
+    "incident-response-and-recovery": {
+      "students": [
+        {
+          "id": "Y32T4R",
+          "course": "incident-response-and-recovery",
+          "expires": "2036-12-14T07:46:59.005Z",
+          "iterations": 600000,
+          "salt": "gbccTFSVhgfPZbP1EdEdhA==",
+          "iv": "YV7gCcRGlQjS1qjL",
+          "wrappedKey": "j8zfCOAVXRs46H3aMiZNdm9Zq9KZpF3aOTYj/o//pBkVwvvMALGZrU7J/4cd1SSk"
+        }
+      ]
+    },
+    "security-governance-risk-and-compliance": {
+      "students": [
+        {
+          "id": "WWZHWA",
+          "course": "security-governance-risk-and-compliance",
+          "expires": "2036-12-14T07:46:59.246Z",
+          "iterations": 600000,
+          "salt": "IBdmd3zYnDDvI8RwPrV1vQ==",
+          "iv": "6Rl0BEiHFZ89P8Ji",
+          "wrappedKey": "9epIeijaJijOmmB5ROegaJDTNPuOAWkzO5xr+TxrzU0l+B8hjsQD7w4au+cjNeLq"
+        }
+      ]
+    },
+    "statistics-for-data-science": {
+      "students": [
+        {
+          "id": "2T4LJ5",
+          "course": "statistics-for-data-science",
+          "expires": "2036-12-14T07:46:59.506Z",
+          "iterations": 600000,
+          "salt": "28G06RkpuoaavzFo2vZOZg==",
+          "iv": "RWs9pAlbe/+OF0jJ",
+          "wrappedKey": "vCE0RQ91IQ/gYi/smaN1NM35piKYeBjzXdTilDmr+iTkL5/VJzN//8JhTLwDcr7O"
+        }
+      ]
+    },
+    "python-for-data-analysis": {
+      "students": [
+        {
+          "id": "EQZUMN",
+          "course": "python-for-data-analysis",
+          "expires": "2036-12-14T07:46:59.746Z",
+          "iterations": 600000,
+          "salt": "JJtXsF2Fp6eSlw0q02jX/g==",
+          "iv": "uCZilG6X25gnU26u",
+          "wrappedKey": "/H5GkdQPFa92Dys8N/Fhg6AtnPUBQJeHTbzgGKfvEP/DMrR3mRQWuNhtWGY++0nJ"
+        }
+      ]
+    },
+    "sql-and-data-wrangling": {
+      "students": [
+        {
+          "id": "LFAVX2",
+          "course": "sql-and-data-wrangling",
+          "expires": "2036-12-14T07:46:59.999Z",
+          "iterations": 600000,
+          "salt": "DDCBTdcJ59skA65mm4do9Q==",
+          "iv": "LORWeWAfJ9ZpSJH4",
+          "wrappedKey": "HTVaXHnXwzUpCAWqgex5gqt1VC3+52LC19FUC6boAemJzBSymi9DYtCq+NCtl27f"
+        }
+      ]
+    },
+    "data-visualization-and-storytelling": {
+      "students": [
+        {
+          "id": "DL6BGJ",
+          "course": "data-visualization-and-storytelling",
+          "expires": "2036-12-14T07:47:00.246Z",
+          "iterations": 600000,
+          "salt": "OZFyk/TaOoW9cfIn/bWuhA==",
+          "iv": "G/nHtkMb5dXrAGKD",
+          "wrappedKey": "51qvymasulhm66KO95ioF2c3OiON0Pq6nmcBHqHCwj5mMcEEs0wDelqwL1cLj06L"
+        }
+      ]
+    },
+    "machine-learning-for-analysts": {
+      "students": [
+        {
+          "id": "RD8JF6",
+          "course": "machine-learning-for-analysts",
+          "expires": "2036-12-14T07:47:00.486Z",
+          "iterations": 600000,
+          "salt": "akcs7gKjqlsy+daJejy+uA==",
+          "iv": "1rJUdrGJGvs110LK",
+          "wrappedKey": "lT3vZJTFqTo5dGTciLiR3/1XLsbhBwf+nn9yfCmwB0a8DeRrt7fawOYbqz534Amt"
+        }
+      ]
+    },
+    "big-data-and-cloud-analytics": {
+      "students": [
+        {
+          "id": "N37YWC",
+          "course": "big-data-and-cloud-analytics",
+          "expires": "2036-12-14T07:47:00.744Z",
+          "iterations": 600000,
+          "salt": "YqXe3Mx11EVs81Nzsrp6zw==",
+          "iv": "YjAuzd+EbMBP+TlL",
+          "wrappedKey": "ntAPfNUyWc7CJhNQysncxtrXPpSkzoYus6kZsmWTB4TkPY3UGMxOvLgl2ywxtBHb"
+        }
+      ]
+    },
+    "video-production-foundations": {
+      "students": [
+        {
+          "id": "DYFLRT",
+          "course": "video-production-foundations",
+          "expires": "2036-12-14T07:47:00.984Z",
+          "iterations": 600000,
+          "salt": "8uJZ1MLtCrTTCfjR7B0wfA==",
+          "iv": "LmxkXMsYlEyrz2LR",
+          "wrappedKey": "xoAhOj7azZBpTlX2goqUV8zUTD2nlzm48c9qSfgy1uNjQNlXuHmnqPbLo/eEQXBX"
+        }
+      ]
+    },
+    "audio-production-and-podcasting": {
+      "students": [
+        {
+          "id": "27YLBW",
+          "course": "audio-production-and-podcasting",
+          "expires": "2036-12-14T07:47:01.222Z",
+          "iterations": 600000,
+          "salt": "8pEAVeB7chHglmftDYP69Q==",
+          "iv": "zRKiore8qbc4ulqM",
+          "wrappedKey": "HiSntDos1VHFnNZMkdyW0Hdlp3yhZAM/6jE2e/OG72oDOkxxP3IjTtWJoSNDjeWh"
+        }
+      ]
+    },
+    "graphic-design-and-visual-communication": {
+      "students": [
+        {
+          "id": "PRRHZD",
+          "course": "graphic-design-and-visual-communication",
+          "expires": "2036-12-14T07:47:01.461Z",
+          "iterations": 600000,
+          "salt": "iE5/O6j70wBzYBg5Uc5Q2w==",
+          "iv": "buW7zRB3yCalMIkh",
+          "wrappedKey": "3LwbE6KxvrEccpg/llFuyzshuixkBlo5Shzwx7p9v29xCyYcR7C/1jvJs+fB1igw"
+        }
+      ]
+    },
+    "photography-and-digital-imaging": {
+      "students": [
+        {
+          "id": "DT8AVB",
+          "course": "photography-and-digital-imaging",
+          "expires": "2036-12-14T07:47:01.697Z",
+          "iterations": 600000,
+          "salt": "eSPigfoAPMH3O08ylAEyCA==",
+          "iv": "KeNUJ0gFF52zHIt5",
+          "wrappedKey": "u7/K11TT70GAb8QZCy0KHrJE8kg6FQBmNhoqJixXpSAjGnqZ7GcKkkpIBXcY8hwA"
+        }
+      ]
+    },
+    "streaming-and-live-production": {
+      "students": [
+        {
+          "id": "ZJHQYS",
+          "course": "streaming-and-live-production",
+          "expires": "2036-12-14T07:47:01.939Z",
+          "iterations": 600000,
+          "salt": "HpWqjiTeTvAMvbIvTD4pwQ==",
+          "iv": "PfyZ+bWW1OmjUDhb",
+          "wrappedKey": "uYropcfuKlS85GGJ75GA9GWwzpJsv6mR2vZea2M8CEVcjKUuEvC2JVAbPOt26W/n"
+        }
+      ]
+    },
+    "creative-portfolio-and-audience-building": {
+      "students": [
+        {
+          "id": "XRRTW8",
+          "course": "creative-portfolio-and-audience-building",
+          "expires": "2036-12-14T07:47:02.176Z",
+          "iterations": 600000,
+          "salt": "cHSBwO/Tmai7ULiyAfJ/7Q==",
+          "iv": "oGstYtJzfamxmFuT",
+          "wrappedKey": "jz/2BtzXr+qd7kCeUYnzDHovhu6W+hQJ7z6RQ2irzBJRi5kTO3f9jaEMSRu+uR1F"
+        }
+      ]
+    },
+    "small-business-systems-and-operations": {
+      "students": [
+        {
+          "id": "47W3G8",
+          "course": "small-business-systems-and-operations",
+          "expires": "2036-12-14T07:47:02.411Z",
+          "iterations": 600000,
+          "salt": "hTmib12lUHeEu/Rm1iFJYw==",
+          "iv": "PB2Yv91Cx2M+7IFA",
+          "wrappedKey": "vez1MXzZYchSMd7Co3zBVgB3s5zfoqKscC6BX/+/n9+RVlp2blsr4WnaV1BbfZTe"
+        }
+      ]
+    },
+    "point-of-sale-and-inventory-technology": {
+      "students": [
+        {
+          "id": "9AEZAE",
+          "course": "point-of-sale-and-inventory-technology",
+          "expires": "2036-12-14T07:47:02.654Z",
+          "iterations": 600000,
+          "salt": "0F9rUKlJ3ngvV5bCosq1Pg==",
+          "iv": "W7oA19fgqa8JOpLO",
+          "wrappedKey": "aeVc1rDeEuLkb1pIoVGaVMlz0Go9lEcrB2XP9yCUhiNTqV1RgQztRnJ/mQmC3vcq"
+        }
+      ]
+    },
+    "online-storefronts-and-ecommerce": {
+      "students": [
+        {
+          "id": "8FD8PK",
+          "course": "online-storefronts-and-ecommerce",
+          "expires": "2036-12-14T07:47:02.889Z",
+          "iterations": 600000,
+          "salt": "mOIsHJJbgiDKN0QyeZ5yzQ==",
+          "iv": "pM6gYC8xuKQaSBqE",
+          "wrappedKey": "0uGB/FI3tONlA4RSjbsiXQCY/zkDZxRrr9U4KNKrjZjluevarzha01j6X0xQqqjf"
+        }
+      ]
+    },
+    "bookkeeping-and-financial-software": {
+      "students": [
+        {
+          "id": "7D5YXC",
+          "course": "bookkeeping-and-financial-software",
+          "expires": "2036-12-14T07:47:03.126Z",
+          "iterations": 600000,
+          "salt": "E8tinyWz66xUurUgRTgyMA==",
+          "iv": "LbbyKwe7XuSCS6vF",
+          "wrappedKey": "XLdhy2VqVWHAYcB/QFqx12CXrfTT+/jLPafa+Ki8u5PscyBBV5muOu9s5raGey3S"
+        }
+      ]
+    },
+    "customer-records-and-crm-practice": {
+      "students": [
+        {
+          "id": "SALXKP",
+          "course": "customer-records-and-crm-practice",
+          "expires": "2036-12-14T07:47:03.368Z",
+          "iterations": 600000,
+          "salt": "IJ0AwmdhCpTSyPy0fkdR4Q==",
+          "iv": "58ACjuAcIox2UgW7",
+          "wrappedKey": "k0E6v2THGTKTBsGwDBYCQkwswLazIclb6KQb/sDDnfuhBiRe9KGQlt5w2MzFwgIy"
+        }
+      ]
+    },
+    "business-automation-and-marketing-technology": {
+      "students": [
+        {
+          "id": "94773C",
+          "course": "business-automation-and-marketing-technology",
+          "expires": "2036-12-14T07:47:03.612Z",
+          "iterations": 600000,
+          "salt": "fdzfBV6IOXv3btDOedqWmA==",
+          "iv": "8ZIZyjij8+eopJxE",
+          "wrappedKey": "9JOaocVIDzdVeUTdIczyHvoJmsPo9m4okiczXFO3TrTOBBCt4Uf114hBw6qlrIVL"
+        }
+      ]
+    },
+    "precision-agriculture-foundations": {
+      "students": [
+        {
+          "id": "YHY6E4",
+          "course": "precision-agriculture-foundations",
+          "expires": "2036-12-14T07:47:03.852Z",
+          "iterations": 600000,
+          "salt": "du9rUYuX9qx9+PBWiO3EOA==",
+          "iv": "UOgkI0Cw26FDNnQC",
+          "wrappedKey": "m17X/pXJHcgt4urHHdgcP480Tr5X4GbKjOjbhoXRiP3jCPoWnGYJtqaq0JSrH1mS"
+        }
+      ]
+    },
+    "soil-weather-and-sensor-networks": {
+      "students": [
+        {
+          "id": "42ZXFR",
+          "course": "soil-weather-and-sensor-networks",
+          "expires": "2036-12-14T07:47:04.089Z",
+          "iterations": 600000,
+          "salt": "b8uWvlDguNwPsS46tsUkTQ==",
+          "iv": "JUyFGskCjsqr3v1h",
+          "wrappedKey": "pcIJKyw9meIm/FEMfprvvyx653VrTykopSiJiuLReqObJyLt3etsFEWA20y8TTrF"
+        }
+      ]
+    },
+    "drone-crop-scouting-and-imaging": {
+      "students": [
+        {
+          "id": "5EB5NG",
+          "course": "drone-crop-scouting-and-imaging",
+          "expires": "2036-12-14T07:47:04.329Z",
+          "iterations": 600000,
+          "salt": "Ej/fA2vk/e+bAZ2Vh6PhYQ==",
+          "iv": "o9oc04oaaVSmB/vK",
+          "wrappedKey": "6rPEokxZQxy45rLuxlps5+v3Lcvpzpad2JsZrIMPrK9UsSdjnhf73vmR1tpSH2x/"
+        }
+      ]
+    },
+    "farm-equipment-telematics-and-maintenance-data": {
+      "students": [
+        {
+          "id": "ZGPH3W",
+          "course": "farm-equipment-telematics-and-maintenance-data",
+          "expires": "2036-12-14T07:47:04.569Z",
+          "iterations": 600000,
+          "salt": "2qtS8u1vwXCKnSkUEaXpKg==",
+          "iv": "an9oqmBqd1uJeuNg",
+          "wrappedKey": "aFFeFCsLxTVYLpBjGysHQ/y8I6eSEtcIyY5lZB1YXT0Xe3go5TRxT2A4N4viFnlh"
+        }
+      ]
+    },
+    "irrigation-and-water-management-technology": {
+      "students": [
+        {
+          "id": "CW4Q62",
+          "course": "irrigation-and-water-management-technology",
+          "expires": "2036-12-14T07:47:04.807Z",
+          "iterations": 600000,
+          "salt": "0qBxLdttRNl+iDcR8//Ewg==",
+          "iv": "iN2fgh4rENQWiwjX",
+          "wrappedKey": "8xRPski/d3yQ3gaknKDHSpu5sd0kkePfChBq1FaK2SD5uyFclWdn87/syUtSdQzt"
+        }
+      ]
+    },
+    "rural-broadband-and-farm-connectivity": {
+      "students": [
+        {
+          "id": "5ZQACX",
+          "course": "rural-broadband-and-farm-connectivity",
+          "expires": "2036-12-14T07:47:05.043Z",
+          "iterations": 600000,
+          "salt": "zPyCOngXtvzUbu01SDV6LA==",
+          "iv": "xlIbARdwkOpiEf66",
+          "wrappedKey": "qqlk4Jj1464sdxIEsbDkZT6S/yjkguHwZYLY5Zw88m6qyQwwSNyCWGkCb952nc+D"
+        }
+      ]
     }
   }
 }

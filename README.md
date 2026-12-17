@@ -13,6 +13,7 @@ H5. Home and Small-Office Networking — $54.99
 S4. Cybersecurity and Privacy for Everyday Computing — $54.99
 S5. Linux Foundations for PC Owners — $49.99
 H6. Performance, Cooling, and Reliability Engineering — $59.99
+F0. CU Academy Readiness: Foundations for Computing Study — $Free
 F1. The History and Philosophy of Computing — $34.99
 F2. Introduction to Computer Science — $39.99
 F3. Data Structures and Algorithms — $49.99
@@ -80,6 +81,36 @@ E4. Online & Hybrid Teaching Skills — $49.99
 E5. SI Tools for Teachers — $49.99
 E6. Accessibility & Inclusive Technology in Education — $44.99
 H11. Semiconductor Fab Technician Foundations — $54.99
+CY1. Security Operations Foundations — $54.99
+CY2. Network Defense and Firewalls — $54.99
+CY3. Identity, Access, and Zero Trust — $54.99
+CY4. Threat Detection and SIEM Practice — $59.99
+CY5. Incident Response and Recovery — $59.99
+CY6. Security Governance, Risk, and Compliance — $49.99
+DS1. Statistics for Data Science — $49.99
+DS2. Python for Data Analysis — $54.99
+DS3. SQL and Data Wrangling — $49.99
+DS4. Data Visualization and Storytelling — $49.99
+DS5. Machine Learning for Analysts — $59.99
+DS6. Big Data and Cloud Analytics — $54.99
+CM1. Video Production Foundations — $49.99
+CM2. Audio Production and Podcasting — $44.99
+CM3. Graphic Design and Visual Communication — $44.99
+CM4. Photography and Digital Imaging — $44.99
+CM5. Streaming and Live Production — $49.99
+CM6. Creative Portfolio and Audience Building — $39.99
+SB1. Small Business Systems and Operations — $44.99
+SB2. Point of Sale and Inventory Technology — $44.99
+SB3. Online Storefronts and E-Commerce — $49.99
+SB4. Bookkeeping and Financial Software — $44.99
+SB5. Customer Records and CRM Practice — $44.99
+SB6. Business Automation and Marketing Technology — $49.99
+AG1. Precision Agriculture Foundations — $49.99
+AG2. Soil, Weather, and Sensor Networks — $54.99
+AG3. Drone Crop Scouting and Imaging — $54.99
+AG4. Farm Equipment Telematics and Maintenance Data — $49.99
+AG5. Irrigation and Water Management Technology — $49.99
+AG6. Rural Broadband and Farm Connectivity — $44.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
