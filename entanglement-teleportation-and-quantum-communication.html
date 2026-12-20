@@ -843,4 +843,43 @@ Login email: you@example.com</pre>
   inp.addEventListener('keydown',function(e){if(e.key!=='Enter')return;var v=inp.value;inp.value='';send(v);});
   dr.addEventListener('click',function(e){var s=window.getSelection&&window.getSelection();if(s&&!s.isCollapsed)return;if(e.target.closest&&e.target.closest('a,button,input,textarea,select'))return;inp.focus();});
 })();
-</script></body></html>
+</script>
+<style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
+<script id="cu-academy-module-art">
+(function(){
+ var IMGS=[{"file":"fd-random-numbers.jpg","part":3,"alt":"Dice as a source of randomness","caption":"Dice as a source of randomness is the visual anchor for Resource viewpoint in this module."},{"file":"fd-measurement-quantum.jpg","part":3,"alt":"Stern–Gerlach apparatus","caption":"For Four Bell states: Stern–Gerlach apparatus. Keep this in view as Bell States and Bell Measurement builds its argument."},{"file":"qc-entanglement-3.jpg","part":62,"alt":"Photon Entanglement-02","caption":"A working image for GHZ states: Photon Entanglement-02."}],HOME="entanglement-teleportation-and-quantum-communication.html",HUB=true,done=false;
+ function fix(){
+  document.querySelectorAll('a').forEach(function(a){
+    if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
+  });
+  if(done||(!HUB&&!document.body.classList.contains('unlocked')))return;
+  var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
+  done=true;
+  var nodes=IMGS.map(function(im){
+    var d=document.createElement('div');
+    var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
+    img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);
+    return{html:d.innerHTML,file:im.file,part:im.part};
+  });
+  grid.innerHTML=nodes.map(function(n){return n.html;}).join('');
+  var els=grid.querySelectorAll('img');
+  var parts=[...new Set(nodes.map(function(n){return n.part;}))];
+  Promise.all(parts.map(function(p){
+    return fetch('module-art-data/part-'+p+'.json',{cache:'force-cache'})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .catch(function(){return {};});
+  })).then(function(maps){
+    var map=Object.assign.apply(null,[{}].concat(maps));
+    nodes.forEach(function(n,i){
+      if(map[n.file])els[i].src='data:image/'+(/\.png$/i.test(n.file)?'png':'jpeg')+';base64,'+map[n.file];
+    });
+  });
+ }
+ new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
+ var box=document.querySelector('.locked-content');
+ if(box)new MutationObserver(fix).observe(box,{childList:true});
+ fix();
+})();
+</script>
+</body></html>
