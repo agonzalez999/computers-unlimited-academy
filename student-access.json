@@ -1413,6 +1413,396 @@
           "wrappedKey": "qqlk4Jj1464sdxIEsbDkZT6S/yjkguHwZYLY5Zw88m6qyQwwSNyCWGkCb952nc+D"
         }
       ]
+    },
+    "kernel-foundations-system-call-interface": {
+      "students": [
+        {
+          "id": "75K2LN",
+          "course": "kernel-foundations-system-call-interface",
+          "expires": "2036-12-17T02:00:32.458Z",
+          "iterations": 600000,
+          "salt": "A9lxxhx6W4kLsxw4CgoZTQ==",
+          "iv": "0ge/ks4MOs3g02/S",
+          "wrappedKey": "AWj7nOgRTAmeTR9AYiKJuDNEOiHCrg4wYNlZ7t1sXaMHpD9wIBufn9rtOsOur5Ku"
+        }
+      ]
+    },
+    "processes-threads-and-scheduling": {
+      "students": [
+        {
+          "id": "XQLXMC",
+          "course": "processes-threads-and-scheduling",
+          "expires": "2036-12-17T02:00:32.737Z",
+          "iterations": 600000,
+          "salt": "CMzGDCX/rFItsXWnTHAXqA==",
+          "iv": "lMQsFCHNRJRGtWI1",
+          "wrappedKey": "YuxVs1j/6SH+AjmJwOOyAgE4cDv6qtFotdcJHY3zH6AGP+0dt+wfJNPt+PmYfLKA"
+        }
+      ]
+    },
+    "memory-management-and-virtual-memory": {
+      "students": [
+        {
+          "id": "6AFFE7",
+          "course": "memory-management-and-virtual-memory",
+          "expires": "2036-12-17T02:00:32.983Z",
+          "iterations": 600000,
+          "salt": "+7zQvXpPz3hwixNH6q5z5A==",
+          "iv": "qw6PdbtTsnhTxrai",
+          "wrappedKey": "N3mcFDgFHjhwBRyZN7qlkDKwT/NzbgLnqz5y71koQzota+700nj/XKKexZ7mMX2s"
+        }
+      ]
+    },
+    "file-systems-and-storage-internals": {
+      "students": [
+        {
+          "id": "REGA4H",
+          "course": "file-systems-and-storage-internals",
+          "expires": "2036-12-17T02:00:33.226Z",
+          "iterations": 600000,
+          "salt": "Be+Dqv+E0THCOlHTVEu2Eg==",
+          "iv": "fAdBDqI6IDnFtQqH",
+          "wrappedKey": "6SuAWgUhLLDceJPtXRj9WmfrLdsB8SHds+IEgERkd6x2hetU7ZfJtB2KWJR9i/yV"
+        }
+      ]
+    },
+    "concurrency-synchronization-and-deadlock": {
+      "students": [
+        {
+          "id": "Q3HXAW",
+          "course": "concurrency-synchronization-and-deadlock",
+          "expires": "2036-12-17T02:00:33.498Z",
+          "iterations": 600000,
+          "salt": "OTOPSnSKmFtxUTqG7gXCmA==",
+          "iv": "deKclk2Lj4yH6L+m",
+          "wrappedKey": "GlOmNlAXrotpfR4VqTSj/RXEHiHTFnAgzBZogChfofwbNzuhPmrDoFDxpVjSkZOn"
+        }
+      ]
+    },
+    "build-your-own-operating-system-kernel": {
+      "students": [
+        {
+          "id": "KPGERM",
+          "course": "build-your-own-operating-system-kernel",
+          "expires": "2036-12-17T02:00:33.740Z",
+          "iterations": 600000,
+          "salt": "g6v/m/fX03SzwGngDAfaDg==",
+          "iv": "BzBVn1gHEAy0Js+U",
+          "wrappedKey": "b7uIj72t3OKcQ+gkijB2rwuFCBEMRtHIDG9l1r83feWwk7RPyGqbAIMgVhRYxBCw"
+        }
+      ]
+    },
+    "lexical-analysis-and-parsing": {
+      "students": [
+        {
+          "id": "6G48S6",
+          "course": "lexical-analysis-and-parsing",
+          "expires": "2036-12-17T02:00:33.986Z",
+          "iterations": 600000,
+          "salt": "nserWmvbpiXS4hIpDsGDLw==",
+          "iv": "HwD7N8GkyvKkuRKt",
+          "wrappedKey": "Bg4bKU2K/vAUcU+mGfrEIrjkFuj6QeJGj3HfUfKJRM0Ppsl3AQCRBaqEkJB51AVm"
+        }
+      ]
+    },
+    "abstract-syntax-trees-and-semantic-analysis": {
+      "students": [
+        {
+          "id": "RPG2FD",
+          "course": "abstract-syntax-trees-and-semantic-analysis",
+          "expires": "2036-12-17T02:00:34.229Z",
+          "iterations": 600000,
+          "salt": "2M+nR2Gvon/xi9bK8kKrhQ==",
+          "iv": "7/nmAe0UNG/6K2dw",
+          "wrappedKey": "EqmLcqo0ETxlcmjYMNCQx38lQLr0pOVbCMyKqTOrUXrMoTm+MWzZ73zQZPQKBI8I"
+        }
+      ]
+    },
+    "intermediate-representations-and-optimization": {
+      "students": [
+        {
+          "id": "N9XETH",
+          "course": "intermediate-representations-and-optimization",
+          "expires": "2036-12-17T02:00:34.472Z",
+          "iterations": 600000,
+          "salt": "wx4sbdAcGE6ezpS40Nkj7g==",
+          "iv": "wR6ksHpBt07n2Ebz",
+          "wrappedKey": "PDCJSizUp8A+KXLJ05DVAHrYsdmGznJp7+Q2VmHA5auQtkDOG7p0gWNyzyDVPLwI"
+        }
+      ]
+    },
+    "code-generation-and-runtime-systems": {
+      "students": [
+        {
+          "id": "XN4U2G",
+          "course": "code-generation-and-runtime-systems",
+          "expires": "2036-12-17T02:00:34.728Z",
+          "iterations": 600000,
+          "salt": "k/yKpTgmUSInAUfnJQo9NQ==",
+          "iv": "tkTydm+oRD2bCAhL",
+          "wrappedKey": "uZt8uVZKwf50W6oiaojMaI4gAevKajuVljiODB2V6eQEKilthmqGG/VJ45B0nH/b"
+        }
+      ]
+    },
+    "programming-language-design-and-type-systems": {
+      "students": [
+        {
+          "id": "X9C9X3",
+          "course": "programming-language-design-and-type-systems",
+          "expires": "2036-12-17T02:00:34.977Z",
+          "iterations": 600000,
+          "salt": "GytTXijphoZ64ERsHjYeZg==",
+          "iv": "BUOW8fl/1expJxbx",
+          "wrappedKey": "yQ6Ym3ng8yprsn7gj+CAqVWppf/LjJb2AQf11O66NWp6caFYymqP2cNUOOzpR6l/"
+        }
+      ]
+    },
+    "build-a-complete-compiler": {
+      "students": [
+        {
+          "id": "H9SVEQ",
+          "course": "build-a-complete-compiler",
+          "expires": "2036-12-17T02:00:35.209Z",
+          "iterations": 600000,
+          "salt": "a3SUmvFT6iRWMM+i4IHvHQ==",
+          "iv": "pisnT+HLIvVMVkRG",
+          "wrappedKey": "acjCHnWuje+hNLKZWyXkxzW0CxsN977OnUMRdW4IJNyYhnJXwCQp5Pab26pnhzwU"
+        }
+      ]
+    },
+    "distributed-systems-foundations-and-failure-models": {
+      "students": [
+        {
+          "id": "Y4M7GY",
+          "course": "distributed-systems-foundations-and-failure-models",
+          "expires": "2036-12-17T02:00:35.454Z",
+          "iterations": 600000,
+          "salt": "GvBtiOHoN76q8jZfvzheVw==",
+          "iv": "9Dsv86u3N8ycn8C2",
+          "wrappedKey": "FTo7LxV8+sHGOw9zdypzrET46IXKjtLLoJZlQjotTH3L3qjZDn+5P2N3ZInbYhag"
+        }
+      ]
+    },
+    "replication-and-consistency-models": {
+      "students": [
+        {
+          "id": "UW4VK6",
+          "course": "replication-and-consistency-models",
+          "expires": "2036-12-17T02:00:35.696Z",
+          "iterations": 600000,
+          "salt": "hkFpblt/ApF6TGYqL2tMSw==",
+          "iv": "/nGpDSL0n2ZosD9X",
+          "wrappedKey": "tcwFXuU/7rUVfwt1HqWi/uTlL+URcRYGi46RlBte6vxn8+8bNdABBgkJTplsGbWS"
+        }
+      ]
+    },
+    "consensus-paxos-raft-and-byzantine-fault-tolerance": {
+      "students": [
+        {
+          "id": "QF64GJ",
+          "course": "consensus-paxos-raft-and-byzantine-fault-tolerance",
+          "expires": "2036-12-17T02:00:35.943Z",
+          "iterations": 600000,
+          "salt": "cVfpznmfR+jHbV67cJs2fg==",
+          "iv": "4m3k4w3jtKlAjLU+",
+          "wrappedKey": "2gmyP9rD+XceVJzL2t1sVbEUzefnxnVZAbLezGk6hjhSg8Wyusmq2y2buKIv7+ln"
+        }
+      ]
+    },
+    "distributed-transactions-and-storage": {
+      "students": [
+        {
+          "id": "BX3J96",
+          "course": "distributed-transactions-and-storage",
+          "expires": "2036-12-17T02:00:36.197Z",
+          "iterations": 600000,
+          "salt": "iVOAMfsgnbrEG8E3szkeRg==",
+          "iv": "56LFGEtXGf37GxD0",
+          "wrappedKey": "fOZyIVpr5h6AvYYEdaOmJq937szoab3WBbxBvw42WnvZqLs1xcJWFgQwRrM9WmIR"
+        }
+      ]
+    },
+    "message-queues-streaming-and-event-driven-architecture": {
+      "students": [
+        {
+          "id": "LA9CDL",
+          "course": "message-queues-streaming-and-event-driven-architecture",
+          "expires": "2036-12-17T02:00:36.484Z",
+          "iterations": 600000,
+          "salt": "EfmBkTKdqjvf4TJMnE0r+Q==",
+          "iv": "4BJiDSxFY841hsYx",
+          "wrappedKey": "RBikeAFWeQTWABcEjaHHONj9U9uI0GtbnBGNjDxIlKKIFMa7CTQp40b4UFNaV7gM"
+        }
+      ]
+    },
+    "cloud-architecture-and-fault-tolerant-system-design": {
+      "students": [
+        {
+          "id": "B5KNRX",
+          "course": "cloud-architecture-and-fault-tolerant-system-design",
+          "expires": "2036-12-17T02:00:36.727Z",
+          "iterations": 600000,
+          "salt": "HiuHe7qHlAmxD7kZzFbafw==",
+          "iv": "ZcGzjNm8kzA85Z8M",
+          "wrappedKey": "t2XCvlUR66x35kKssNhhxwM6QL6g6vY8nOrFXA5u5HFO/XtaBr2dXfdZuZNUvN/Q"
+        }
+      ]
+    },
+    "digital-logic-and-processor-datapaths": {
+      "students": [
+        {
+          "id": "XEVNEX",
+          "course": "digital-logic-and-processor-datapaths",
+          "expires": "2036-12-17T02:00:36.970Z",
+          "iterations": 600000,
+          "salt": "FcbLojnw7ujnUcfZ3MZkcw==",
+          "iv": "XK+k1THavWi9I+n0",
+          "wrappedKey": "JbEr/Pv5mKC/0+w144n2FjHOBcQvkAcNxRIENvIl4QPjIPLGQeCW2AeAvP1kkaFb"
+        }
+      ]
+    },
+    "instruction-set-architecture-and-risc-v": {
+      "students": [
+        {
+          "id": "2L987F",
+          "course": "instruction-set-architecture-and-risc-v",
+          "expires": "2036-12-17T02:00:37.220Z",
+          "iterations": 600000,
+          "salt": "f0RN94d9lwa+mItp6Rug2A==",
+          "iv": "ZUPKaEl692ObXZO+",
+          "wrappedKey": "ouAvXUMUQ4wntJnapzF2JHCj5MFIIuvEsddXUKCAzZ+zqEDTCWUOZ42vAimZ7nCb"
+        }
+      ]
+    },
+    "pipelining-and-instruction-level-parallelism": {
+      "students": [
+        {
+          "id": "3DEXUK",
+          "course": "pipelining-and-instruction-level-parallelism",
+          "expires": "2036-12-17T02:00:37.476Z",
+          "iterations": 600000,
+          "salt": "yRAzywdRmiYQy9reNj2t8A==",
+          "iv": "ajW1dsuMI4o8NVP8",
+          "wrappedKey": "ZmsM8WA5LuHnxactk3Cjn8+5SARs9jEVMIExn2Dtw16Rtc4whvzuFwEPoR181bpR"
+        }
+      ]
+    },
+    "cache-hierarchies-and-memory-systems": {
+      "students": [
+        {
+          "id": "XA3458",
+          "course": "cache-hierarchies-and-memory-systems",
+          "expires": "2036-12-17T02:00:37.728Z",
+          "iterations": 600000,
+          "salt": "aNYoJAuLUZrKF+/OEYVW6w==",
+          "iv": "gAUKZZftuO0EWMtj",
+          "wrappedKey": "1cn5OlSMrd3ILSJ0G00WvZRoAC1MYzuXs7Vv8uGb1aLoHRdSys+8UcerZXVpNW8E"
+        }
+      ]
+    },
+    "multicore-gpu-and-accelerator-architecture": {
+      "students": [
+        {
+          "id": "QHYAQ6",
+          "course": "multicore-gpu-and-accelerator-architecture",
+          "expires": "2036-12-17T02:00:37.970Z",
+          "iterations": 600000,
+          "salt": "FUJZQZ70triVygOXR8V2Og==",
+          "iv": "xU9TRvljNCFDcM8Y",
+          "wrappedKey": "RQsYQy+yIOy1hjWcSiVeO6DIvIkVEuqQVSWBJe8AHCtMRoZ+3h7kYqxys6OfVa87"
+        }
+      ]
+    },
+    "chip-design-from-rtl-to-silicon": {
+      "students": [
+        {
+          "id": "F3Q3UV",
+          "course": "chip-design-from-rtl-to-silicon",
+          "expires": "2036-12-17T02:00:38.214Z",
+          "iterations": 600000,
+          "salt": "c1RIA1TM26m8iQUaZiPgNA==",
+          "iv": "lZtH+Bqv1wi7H4iL",
+          "wrappedKey": "MYFgR0gYhFZB/sE7uTDIV4lRcKaUMP7K67u2n0SrtByevixfrYkJ9/I40ugSbozI"
+        }
+      ]
+    },
+    "quantum-information-and-qubit-mathematics": {
+      "students": [
+        {
+          "id": "JA7574",
+          "course": "quantum-information-and-qubit-mathematics",
+          "expires": "2036-12-17T02:00:38.453Z",
+          "iterations": 600000,
+          "salt": "iqfs9SflvzIKTPjwQk6C0g==",
+          "iv": "0gNBfWSUkOnl3/pE",
+          "wrappedKey": "K2OeGJnlZiSjl2gmeVEIzV1Sh/87C9pZeMotc/UF46Q++Hl5oQIWSPoRn85iZ9RW"
+        }
+      ]
+    },
+    "quantum-gates-and-circuits": {
+      "students": [
+        {
+          "id": "LCLRZP",
+          "course": "quantum-gates-and-circuits",
+          "expires": "2036-12-17T02:00:38.692Z",
+          "iterations": 600000,
+          "salt": "ulhQ4N7Y6PKX3VWt5YkZvw==",
+          "iv": "pyxtCCxa2m0X5HSv",
+          "wrappedKey": "blJU19JzHVaU8+BaNQkuC1Qdd7nOsTrTst1vztvSNdjXnEI7+0I0vbXaxSPvQaT/"
+        }
+      ]
+    },
+    "entanglement-teleportation-and-quantum-communication": {
+      "students": [
+        {
+          "id": "PBJCEA",
+          "course": "entanglement-teleportation-and-quantum-communication",
+          "expires": "2036-12-17T02:00:38.929Z",
+          "iterations": 600000,
+          "salt": "/0CnSykTdO3QFyMaTadnkw==",
+          "iv": "rhhAC83csegp6ylv",
+          "wrappedKey": "3q0eVhKRYEZ3hQ//jXHSxHqySVUXegGn33ECSrVowxemL//7NhLTW67FHkUfxNpy"
+        }
+      ]
+    },
+    "quantum-algorithms-search-factoring-and-simulation": {
+      "students": [
+        {
+          "id": "QXSZH9",
+          "course": "quantum-algorithms-search-factoring-and-simulation",
+          "expires": "2036-12-17T02:00:39.170Z",
+          "iterations": 600000,
+          "salt": "cUlBr1j8C0g/m3cXcNK5XA==",
+          "iv": "B8CY7ZZGbOnoKmFg",
+          "wrappedKey": "fCoARCQoX5xkuXjBGHjKWAtdM4jiMk3RxWhtUTJBj2sI4dVfxGlLU8VvXv4q2z4X"
+        }
+      ]
+    },
+    "quantum-error-correction-and-fault-tolerance": {
+      "students": [
+        {
+          "id": "DKFVRZ",
+          "course": "quantum-error-correction-and-fault-tolerance",
+          "expires": "2036-12-17T02:00:39.426Z",
+          "iterations": 600000,
+          "salt": "7s3TxMOur7Hnux4394GMIw==",
+          "iv": "iZTBVOvF9XKBc6Q6",
+          "wrappedKey": "xYxZPXLgA4YnQQ7SLCLH7tvnrSB9aZdwwPpVkKxC3E8wgmgwYTP+y7dUCzdYpzpv"
+        }
+      ]
+    },
+    "quantum-hardware-simulators-and-programming-practice": {
+      "students": [
+        {
+          "id": "65YRXB",
+          "course": "quantum-hardware-simulators-and-programming-practice",
+          "expires": "2036-12-17T02:00:39.679Z",
+          "iterations": 600000,
+          "salt": "C41X1MoY1w82aVxUmr74yg==",
+          "iv": "/bws3/OVaQsVD0Kz",
+          "wrappedKey": "m5oaXA7OilrukADqmwkClTUQPXen7a6SLXmc47UR+qAVetH2CuoFCcXOvYzJoiAM"
+        }
+      ]
     }
   }
 }

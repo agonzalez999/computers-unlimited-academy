@@ -111,6 +111,36 @@ AG3. Drone Crop Scouting and Imaging — $54.99
 AG4. Farm Equipment Telematics and Maintenance Data — $49.99
 AG5. Irrigation and Water Management Technology — $49.99
 AG6. Rural Broadband and Farm Connectivity — $44.99
+OS1. Kernel Foundations and the System Call Interface — $54.99
+OS2. Processes, Threads, and Scheduling — $54.99
+OS3. Memory Management and Virtual Memory — $54.99
+OS4. File Systems and Storage Internals — $54.99
+OS5. Concurrency, Synchronization, and Deadlock — $54.99
+OS6. Build Your Own Operating System Kernel — $59.99
+CP1. Lexical Analysis and Parsing — $54.99
+CP2. Abstract Syntax Trees and Semantic Analysis — $54.99
+CP3. Intermediate Representations and Optimization — $54.99
+CP4. Code Generation and Runtime Systems — $54.99
+CP5. Programming Language Design and Type Systems — $54.99
+CP6. Build a Complete Compiler — $59.99
+DC1. Distributed Systems Foundations and Failure Models — $54.99
+DC2. Replication and Consistency Models — $54.99
+DC3. Consensus: Paxos, Raft, and Byzantine Fault Tolerance — $59.99
+DC4. Distributed Transactions and Storage — $54.99
+DC5. Message Queues, Streaming, and Event-Driven Architecture — $54.99
+DC6. Cloud Architecture and Fault-Tolerant System Design — $59.99
+CA1. Digital Logic and Processor Datapaths — $54.99
+CA2. Instruction Set Architecture and RISC-V — $54.99
+CA3. Pipelining and Instruction-Level Parallelism — $59.99
+CA4. Cache Hierarchies and Memory Systems — $54.99
+CA5. Multicore, GPU, and Accelerator Architecture — $59.99
+CA6. Chip Design: From RTL to Silicon — $59.99
+QC1. Quantum Information and Qubit Mathematics — $54.99
+QC2. Quantum Gates and Circuits — $54.99
+QC3. Entanglement, Teleportation, and Quantum Communication — $54.99
+QC4. Quantum Algorithms: Search, Factoring, and Simulation — $59.99
+QC5. Quantum Error Correction and Fault Tolerance — $59.99
+QC6. Quantum Hardware, Simulators, and Programming Practice — $59.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
