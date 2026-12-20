@@ -1219,4 +1219,43 @@ body:not(.cu-cert-earned) .certificate,body:not(.cu-cert-earned) .cu-transcript{
  build();
 })();
 </script>
+
+<style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
+<script id="cu-academy-module-art">
+(function(){
+ var IMGS=[{"file":"cp-index-cards-1.jpg","part":50,"alt":"Filing box of index cards","caption":"Hold Building an index with a base period up against this picture: filing box of index cards. Where could selection or scale mislead?"},{"file":"cp-card-catalog-1.jpg","part":49,"alt":"Inside a library card catalog drawer","caption":"While working through Percent change versus percentage points, keep this in view: inside a library card catalog drawer. Which part is data, which is display?"},{"file":"ds-line-chart-3.jpg","part":60,"alt":"Line chart of search interest over time","caption":"While working through Compound growth and CAGR, keep this in view: line chart of search interest over time. Which part is data, which is display?"}],HOME="statistics-for-data-science.html",HUB=false,done=false;
+ function fix(){
+  document.querySelectorAll('a').forEach(function(a){
+    if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
+  });
+  if(done||(!HUB&&!document.body.classList.contains('unlocked')))return;
+  var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
+  done=true;
+  var nodes=IMGS.map(function(im){
+    var d=document.createElement('div');
+    var fig=document.createElement('figure'),img=document.createElement('img'),cap=document.createElement('figcaption');
+    img.alt=im.alt;img.loading='lazy';cap.textContent=im.caption;
+    fig.appendChild(img);fig.appendChild(cap);d.appendChild(fig);
+    return{html:d.innerHTML,file:im.file,part:im.part};
+  });
+  grid.innerHTML=nodes.map(function(n){return n.html;}).join('');
+  var els=grid.querySelectorAll('img');
+  var parts=[...new Set(nodes.map(function(n){return n.part;}))];
+  Promise.all(parts.map(function(p){
+    return fetch('module-art-data/part-'+p+'.json',{cache:'force-cache'})
+      .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+      .catch(function(){return {};});
+  })).then(function(maps){
+    var map=Object.assign.apply(null,[{}].concat(maps));
+    nodes.forEach(function(n,i){
+      if(map[n.file])els[i].src='data:image/'+(/\.png$/i.test(n.file)?'png':'jpeg')+';base64,'+map[n.file];
+    });
+  });
+ }
+ new MutationObserver(fix).observe(document.body,{attributes:true,attributeFilter:['class']});
+ var box=document.querySelector('.locked-content');
+ if(box)new MutationObserver(fix).observe(box,{childList:true});
+ fix();
+})();
+</script>
 </body></html>
