@@ -141,6 +141,36 @@ QC3. Entanglement, Teleportation, and Quantum Communication — $54.99
 QC4. Quantum Algorithms: Search, Factoring, and Simulation — $59.99
 QC5. Quantum Error Correction and Fault Tolerance — $59.99
 QC6. Quantum Hardware, Simulators, and Programming Practice — $59.99
+MA1. Foundations of Arithmetic and Number Sense — $34.99
+MA2. Introductory Algebra — $39.99
+MA3. Geometry and Measurement — $39.99
+MA4. Functions and Precalculus — $44.99
+MA5. Introduction to Calculus — $44.99
+MA6. Statistics and Probability — $42.99
+PH1. Measurement, Motion and Kinematics — $34.99
+PH2. Forces, Energy and Momentum — $36.99
+PH3. Waves, Sound and Light — $39.99
+PH4. Electricity and Magnetism — $42.99
+PH5. Heat, Thermodynamics and Fluids — $39.99
+PH6. Modern Physics and Astronomy — $44.99
+CB1. Matter and Atoms: The Building Blocks of Everything — $34.99
+CB2. Chemical Reactions: How Substances Change — $39.99
+CB3. Organic Chemistry and Biochemistry: The Chemistry of Life — $44.99
+CB4. Cells: The Units of Life — $39.99
+CB5. Genetics and Evolution: Inheritance and Change Over Time — $44.99
+CB6. Ecology and the Human Body: Living Systems Inside and Out — $39.99
+HC1. The Ancient World: Civilizations to 500 CE — $39.99
+HC2. The Medieval and Early Modern World, 500–1800 — $39.99
+HC3. The Modern World, 1800 to the Present — $44.99
+HC4. American History: Foundations to the Present — $44.99
+HC5. Civics and Government: How Public Institutions Work — $34.99
+HC6. Introduction to Economics and Geography — $34.99
+LL1. Grammar and Writing Foundations — $34.99
+LL2. Rhetoric and Logic in Language — $39.99
+LL3. Poetry and Drama: Forms and Voices — $39.99
+LL4. Fiction and the Great Books — $44.99
+LL5. World Literature in Translation — $44.99
+LL6. Research and Communication — $42.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
