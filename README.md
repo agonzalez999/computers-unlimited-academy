@@ -171,6 +171,12 @@ LL3. Poetry and Drama: Forms and Voices — $39.99
 LL4. Fiction and the Great Books — $44.99
 LL5. World Literature in Translation — $44.99
 LL6. Research and Communication — $42.99
+CO1. Foundations of Cosmology: The Expanding Universe — $54.99
+CO2. General Relativity and Spacetime Geometry — $59.99
+CO3. Numerical Methods and Scientific Computing — $54.99
+CO4. Computational Astrophysics: Orbits, Stars and Galaxies — $59.99
+CO5. Observational Astronomy and Sky Data — $54.99
+CO6. The Dark Universe: Simulations and Capstone Research — $59.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
