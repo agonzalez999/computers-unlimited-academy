@@ -2193,6 +2193,84 @@
           "wrappedKey": "Nx2agd8Ej1lkZCnerX25wXZohFhXgSum3mKIQvub3P7aVRD4MQg5Wl525cvUmaGj"
         }
       ]
+    },
+    "foundations-of-cosmology-the-expanding-universe": {
+      "students": [
+        {
+          "id": "827S6N",
+          "course": "foundations-of-cosmology-the-expanding-universe",
+          "expires": "2036-12-21T11:08:33.351Z",
+          "iterations": 600000,
+          "salt": "rqJLCW73SNtBCMMbW2c/Ag==",
+          "iv": "DYhV4H8xzx+P72zl",
+          "wrappedKey": "v8WGrKpIBgM35LONJLzMd3vFnacnHu3RTZfhPMSEMrXPLweMUZ3ljdi4tj4O2Hqf"
+        }
+      ]
+    },
+    "general-relativity-and-spacetime-geometry": {
+      "students": [
+        {
+          "id": "Q9FVLU",
+          "course": "general-relativity-and-spacetime-geometry",
+          "expires": "2036-12-21T11:08:33.523Z",
+          "iterations": 600000,
+          "salt": "VFTzBfVNJZRmgXGyQp0kJg==",
+          "iv": "ss/R5LEnEPSONpLO",
+          "wrappedKey": "GPNu9CFn8AXolu/o3PZHkdd+oTB4lXNc4ELF9TTM244cbT3MlshCEm44FUMbCcqR"
+        }
+      ]
+    },
+    "numerical-methods-and-scientific-computing": {
+      "students": [
+        {
+          "id": "HEGHTY",
+          "course": "numerical-methods-and-scientific-computing",
+          "expires": "2036-12-21T11:08:33.670Z",
+          "iterations": 600000,
+          "salt": "c6h27Dtx5G9C99pd6qVeug==",
+          "iv": "hgGmLR4rR9c+20Ev",
+          "wrappedKey": "As6CRseddPix27tPJHPNjqVyUbnwRgG25vubITpMkIkLSHccyiOFT9oCSHcenhQk"
+        }
+      ]
+    },
+    "computational-astrophysics-orbits-stars-and-galaxies": {
+      "students": [
+        {
+          "id": "8TNUSQ",
+          "course": "computational-astrophysics-orbits-stars-and-galaxies",
+          "expires": "2036-12-21T11:08:33.816Z",
+          "iterations": 600000,
+          "salt": "xrD3rLShFEJApxZWeBF47Q==",
+          "iv": "4JhdFbBx7Go6kEkQ",
+          "wrappedKey": "gWlBN6xHXcBLurLbWHrQhUFduFGmY8n7YFDuUeDltS1W6ht4yi0FeZSFEdKuUZTI"
+        }
+      ]
+    },
+    "observational-astronomy-and-sky-data": {
+      "students": [
+        {
+          "id": "4CSQGB",
+          "course": "observational-astronomy-and-sky-data",
+          "expires": "2036-12-21T11:08:33.969Z",
+          "iterations": 600000,
+          "salt": "MfsGVOd8Q9ngfj7rA/yRgg==",
+          "iv": "r+GTfD7J7JjUVDwq",
+          "wrappedKey": "RurXO5qi6n/iiTUW8EDL5jImeK0gSe3SJGE1tR3tC/y7nFGjCb6dCQdX32P7rBNG"
+        }
+      ]
+    },
+    "the-dark-universe-simulations-and-capstone-research": {
+      "students": [
+        {
+          "id": "36PMHF",
+          "course": "the-dark-universe-simulations-and-capstone-research",
+          "expires": "2036-12-21T11:08:34.119Z",
+          "iterations": 600000,
+          "salt": "5NSehQmv68fijPBZUOCnwQ==",
+          "iv": "zkG8TMUm4zrFB6MF",
+          "wrappedKey": "eCDHMhkoEA8maT2U5AhQV5QDmV9kD+pVnQ9Sg84qV0sti8fNvszUVx+vf/kxvMdq"
+        }
+      ]
     }
   }
 }
