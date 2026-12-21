@@ -1803,6 +1803,396 @@
           "wrappedKey": "m5oaXA7OilrukADqmwkClTUQPXen7a6SLXmc47UR+qAVetH2CuoFCcXOvYzJoiAM"
         }
       ]
+    },
+    "foundations-of-arithmetic-and-number-sense": {
+      "students": [
+        {
+          "id": "K6PFSU",
+          "course": "foundations-of-arithmetic-and-number-sense",
+          "expires": "2036-12-18T16:19:50.992Z",
+          "iterations": 600000,
+          "salt": "d4GjsXAIdz/MPRnH+Q7dkA==",
+          "iv": "/+V0uqxQ8RIHoTBu",
+          "wrappedKey": "M+btXQMihbIMgCXylL3cGL3VBXcQj6tKWU5Wigw53E6yhWvnVOiSKTjh4ZUJemhZ"
+        }
+      ]
+    },
+    "introductory-algebra": {
+      "students": [
+        {
+          "id": "CTUYJH",
+          "course": "introductory-algebra",
+          "expires": "2036-12-18T16:19:51.257Z",
+          "iterations": 600000,
+          "salt": "sbA3IR0P/kilrLGCsDjQyQ==",
+          "iv": "KE9+0fhDRr99CJjx",
+          "wrappedKey": "EwMbqtz8zONFM1L9/3/+ALYl+MEUDmKqMUubjKzCHCJU6jNS8zzOPBVzYmaBmjYy"
+        }
+      ]
+    },
+    "geometry-and-measurement": {
+      "students": [
+        {
+          "id": "V5ZE7X",
+          "course": "geometry-and-measurement",
+          "expires": "2036-12-18T16:19:51.493Z",
+          "iterations": 600000,
+          "salt": "qfTxxKyuE1QXHs1dslgG3Q==",
+          "iv": "YjkFubxBBfRIHqCv",
+          "wrappedKey": "FAphJi9nXexuxEgrrGIcC97vgtzPMrypQTCiU+QB0ZN5WU1s9KNpK9HRS1nKdSMW"
+        }
+      ]
+    },
+    "functions-and-precalculus": {
+      "students": [
+        {
+          "id": "S7N67R",
+          "course": "functions-and-precalculus",
+          "expires": "2036-12-18T16:19:51.748Z",
+          "iterations": 600000,
+          "salt": "h1019qRrmP0VcBgKRBzrFA==",
+          "iv": "Hw3CJUE8eZ7pWUA1",
+          "wrappedKey": "ionUJyn3YzxJ+xS9iu38AetSWIRoSBHyYITAtha1+CI/lNHULfRpP6MnF7JOmBHI"
+        }
+      ]
+    },
+    "introduction-to-calculus": {
+      "students": [
+        {
+          "id": "6KGZE6",
+          "course": "introduction-to-calculus",
+          "expires": "2036-12-18T16:19:51.993Z",
+          "iterations": 600000,
+          "salt": "6ZVn548su3vK+tRJyHhlSw==",
+          "iv": "hXX+BVDpblTMKMsS",
+          "wrappedKey": "RyziP9NB7dwb0MK8fw+4CILOo0RKFez6eEDiO4aAM9QQPnIM9izPKOONLoYtbcmA"
+        }
+      ]
+    },
+    "statistics-and-probability": {
+      "students": [
+        {
+          "id": "PZ535C",
+          "course": "statistics-and-probability",
+          "expires": "2036-12-18T16:19:52.238Z",
+          "iterations": 600000,
+          "salt": "GkxAyueyMRow1MBNrmpAwA==",
+          "iv": "NJZYFrtToKt+kQ9S",
+          "wrappedKey": "kmWEhZec9rsCZRsd0opULqmAew22Enk53eGrPnaeHufWmoKInVfORp/yomJgJt8T"
+        }
+      ]
+    },
+    "measurement-motion-and-kinematics": {
+      "students": [
+        {
+          "id": "Z7HWJQ",
+          "course": "measurement-motion-and-kinematics",
+          "expires": "2036-12-18T16:19:52.480Z",
+          "iterations": 600000,
+          "salt": "EXMHaCXEAh50PbeQX2Mz+w==",
+          "iv": "fLQJ6CAIOgQfPQGw",
+          "wrappedKey": "nDH9mc/kTAEDTT/fWCrsIVLcaGQzt4ms1DiQpopE46EHvzaQ7kHBFVHW8p1N7iN9"
+        }
+      ]
+    },
+    "forces-energy-and-momentum": {
+      "students": [
+        {
+          "id": "TE6FXW",
+          "course": "forces-energy-and-momentum",
+          "expires": "2036-12-18T16:19:52.718Z",
+          "iterations": 600000,
+          "salt": "WyOjHePUzLZTEMgGJu7caA==",
+          "iv": "mglSEpxiGy/Xdq/8",
+          "wrappedKey": "X0HuDKe2FVmBCIKJ+Lc938cdAt7t1HcCB1XWwgRQvzqkfMvf4YOe0+tDCsNlmDiD"
+        }
+      ]
+    },
+    "waves-sound-and-light": {
+      "students": [
+        {
+          "id": "FQG3DS",
+          "course": "waves-sound-and-light",
+          "expires": "2036-12-18T16:19:52.956Z",
+          "iterations": 600000,
+          "salt": "Mp1EmefUFIaUb5mS9ZegOg==",
+          "iv": "qp1fCxOe0aDtcAkh",
+          "wrappedKey": "CzBHLOWrA4PjA7VvDDWMr6bs7HjeX+cw6oQYqvGK/Lpg3Y1M78VTdHeDCsShQnHo"
+        }
+      ]
+    },
+    "electricity-and-magnetism": {
+      "students": [
+        {
+          "id": "46XT7D",
+          "course": "electricity-and-magnetism",
+          "expires": "2036-12-18T16:19:53.192Z",
+          "iterations": 600000,
+          "salt": "xZmJk0NszoUZQQQCLCRD8A==",
+          "iv": "x0hU+T2gcLkWj7Fl",
+          "wrappedKey": "MUsENGi/wpML3O7Bsbg6fk/RP1s4q8Dg6DaUDvc2ZKIEaWmaOBLMPMs6Sp2dIWc5"
+        }
+      ]
+    },
+    "heat-thermodynamics-and-fluids": {
+      "students": [
+        {
+          "id": "FDFC8C",
+          "course": "heat-thermodynamics-and-fluids",
+          "expires": "2036-12-18T16:19:53.429Z",
+          "iterations": 600000,
+          "salt": "iQ/zfSzz9TyXGLnYag04IQ==",
+          "iv": "LbxCrflc6pz6zYW+",
+          "wrappedKey": "bLtnFX2tSSMS05ctE0eEhlYDrGgXxKQ/rzumN0ikPx1n0XT6x7HxXQCTVVBp8N/Y"
+        }
+      ]
+    },
+    "modern-physics-and-astronomy": {
+      "students": [
+        {
+          "id": "KC5THU",
+          "course": "modern-physics-and-astronomy",
+          "expires": "2036-12-18T16:19:53.662Z",
+          "iterations": 600000,
+          "salt": "BgARWmwYKhKaVJTFyefNFA==",
+          "iv": "xNUjhCHxSVPQuLTA",
+          "wrappedKey": "vrb3V4DwYkWNbEwNoYWJgjgAWi27qfLC/YYkl1CmqzwKCkyy7H9cM6+0w8KBuIx6"
+        }
+      ]
+    },
+    "matter-and-atoms-the-building-blocks-of-everything": {
+      "students": [
+        {
+          "id": "TMBYS4",
+          "course": "matter-and-atoms-the-building-blocks-of-everything",
+          "expires": "2036-12-18T16:19:53.900Z",
+          "iterations": 600000,
+          "salt": "gX4Kwx+JyHfNDLYg4Ce/KA==",
+          "iv": "g8NrczHmQkxTt2gD",
+          "wrappedKey": "CJEFpFHuWm9wj5+Ai1arw9tJKQQnukM4MYoSyBzlv/TUsv3E1rHr0tiu0gr2W06p"
+        }
+      ]
+    },
+    "chemical-reactions-how-substances-change": {
+      "students": [
+        {
+          "id": "5WHGWF",
+          "course": "chemical-reactions-how-substances-change",
+          "expires": "2036-12-18T16:19:54.133Z",
+          "iterations": 600000,
+          "salt": "a4aAHxusrQfnuhZyvWPBlg==",
+          "iv": "/kEU4ywRdwQsed4B",
+          "wrappedKey": "VmoqytZr/lAa8m+1vzqcy/itg5oSAV0UZDqfnAgZB11aKg8PZMifI5rGwGI5xxJn"
+        }
+      ]
+    },
+    "organic-chemistry-and-biochemistry-the-chemistry-of-life": {
+      "students": [
+        {
+          "id": "SWXHSB",
+          "course": "organic-chemistry-and-biochemistry-the-chemistry-of-life",
+          "expires": "2036-12-18T16:19:54.366Z",
+          "iterations": 600000,
+          "salt": "2ym4Ti5182QIkc8CbHtwQQ==",
+          "iv": "BbpyLGMCL4RN06Sr",
+          "wrappedKey": "ukrm8NZMrkGVgxEx5YwZVc/HvO+1BThatWreNdv36PGBDGCUko5w7w8mWnz+ZfPU"
+        }
+      ]
+    },
+    "cells-the-units-of-life": {
+      "students": [
+        {
+          "id": "L5ZWWD",
+          "course": "cells-the-units-of-life",
+          "expires": "2036-12-18T16:19:54.605Z",
+          "iterations": 600000,
+          "salt": "KG32npCjPo6HChM0BVu4WQ==",
+          "iv": "0Q9VOzJAKki59mUM",
+          "wrappedKey": "OfwqzZqTCmSAZNIE0XFV8GaorJhje49adeTrHOf56fTI0wZvoOipx/rtZPlpffai"
+        }
+      ]
+    },
+    "genetics-and-evolution-inheritance-and-change-over-time": {
+      "students": [
+        {
+          "id": "G5U6NR",
+          "course": "genetics-and-evolution-inheritance-and-change-over-time",
+          "expires": "2036-12-18T16:19:54.847Z",
+          "iterations": 600000,
+          "salt": "ry9pqG/LlBeyL99+7nPpNA==",
+          "iv": "WSlJFQVUDrAYihc8",
+          "wrappedKey": "XzAHv4MnytMo7OZlEjsifK79r6Wza2ZREJ9SswUgzqoe/R9EigRt0AzJVq1kOnGr"
+        }
+      ]
+    },
+    "ecology-and-the-human-body-living-systems-inside-and-out": {
+      "students": [
+        {
+          "id": "TMXNGF",
+          "course": "ecology-and-the-human-body-living-systems-inside-and-out",
+          "expires": "2036-12-18T16:19:55.094Z",
+          "iterations": 600000,
+          "salt": "qsTQSx/Jay5krbVyec2XUw==",
+          "iv": "lB1GR83hhz93vXGr",
+          "wrappedKey": "Tnp9HNoZdWb87BMb9S2L2p9vKfmxHwnxRzfljup0XXWrczYIrOAZtzYxE1HHQxW+"
+        }
+      ]
+    },
+    "the-ancient-world-civilizations-to-500-ce": {
+      "students": [
+        {
+          "id": "3C9QL2",
+          "course": "the-ancient-world-civilizations-to-500-ce",
+          "expires": "2036-12-18T16:19:55.352Z",
+          "iterations": 600000,
+          "salt": "R7aXKV9jDEyt5sVHau0e6Q==",
+          "iv": "bQECvf0K92HZevME",
+          "wrappedKey": "CUeOq/9DzC17AFC3hewIx2hAtXAdTuqJcpKQ+PukUZRENRWi9HPNkUTXwGJs0G4j"
+        }
+      ]
+    },
+    "the-medieval-and-early-modern-world-500-1800": {
+      "students": [
+        {
+          "id": "RCZC83",
+          "course": "the-medieval-and-early-modern-world-500-1800",
+          "expires": "2036-12-18T16:19:55.598Z",
+          "iterations": 600000,
+          "salt": "0qSKH9z7QPbiSyDy02Ky9g==",
+          "iv": "6l8S277aVXFGIV5M",
+          "wrappedKey": "zPsV001a8hZnUHsl4wUmNOockvUd5m5lP1vRVqtsSD2Se3Fi9J3ixRpc2sYHfAVe"
+        }
+      ]
+    },
+    "the-modern-world-1800-to-the-present": {
+      "students": [
+        {
+          "id": "Z6XJSD",
+          "course": "the-modern-world-1800-to-the-present",
+          "expires": "2036-12-18T16:19:55.839Z",
+          "iterations": 600000,
+          "salt": "xkeWdXQZfwUnUu+JnnBguQ==",
+          "iv": "tj93zeaMfgvCiUwi",
+          "wrappedKey": "FRydorsP0zi55qi8Wpn7Qjx5JvXDIN2f3c0hsMpYzwwJMjDKHGyZJ1VmquTlNQnq"
+        }
+      ]
+    },
+    "american-history-foundations-to-the-present": {
+      "students": [
+        {
+          "id": "SBPA4P",
+          "course": "american-history-foundations-to-the-present",
+          "expires": "2036-12-18T16:19:56.079Z",
+          "iterations": 600000,
+          "salt": "ufQmVRQT/cOt+GskKH5zBQ==",
+          "iv": "kEqk9bHkmhzZ7JHd",
+          "wrappedKey": "nTYmchljKqW42WCruiqa6n2LVrOOLYz0BkZPbc2dWf8d41PITyxy+lt/oEiCqnRZ"
+        }
+      ]
+    },
+    "civics-and-government-how-public-institutions-work": {
+      "students": [
+        {
+          "id": "ZYR4AX",
+          "course": "civics-and-government-how-public-institutions-work",
+          "expires": "2036-12-18T16:19:56.317Z",
+          "iterations": 600000,
+          "salt": "iapNA8nGYx5Seyf35SG1fA==",
+          "iv": "4Klz+XGAK/GSZX6B",
+          "wrappedKey": "QjDGz+sNvKQPAgptlPlIVv40RD8OAaHS0KeCKoEgbqC77kprdSTEmtshqBMhutNX"
+        }
+      ]
+    },
+    "introduction-to-economics-and-geography": {
+      "students": [
+        {
+          "id": "9TG28S",
+          "course": "introduction-to-economics-and-geography",
+          "expires": "2036-12-18T16:19:56.560Z",
+          "iterations": 600000,
+          "salt": "rGgFyth//MF+auV90OyXqQ==",
+          "iv": "hCim1rBHNnO0wSu/",
+          "wrappedKey": "CBIer1o33Nbh2wqVNn9qJ5Zz2stpFKHuZoyl+BuDhtgY20RquM0+aRPAlhJs3DRC"
+        }
+      ]
+    },
+    "grammar-and-writing-foundations": {
+      "students": [
+        {
+          "id": "CQALPP",
+          "course": "grammar-and-writing-foundations",
+          "expires": "2036-12-18T16:19:56.800Z",
+          "iterations": 600000,
+          "salt": "NbPixQNmDeV5a4N8ifVYoA==",
+          "iv": "0RUOnSVDiOc08rky",
+          "wrappedKey": "ghkEui6NWXKIS9UK1Q72YaN89F1C5bzqWsIqVl8qGAfsb+5H8AOHk/Cduw/esUXR"
+        }
+      ]
+    },
+    "rhetoric-and-logic-in-language": {
+      "students": [
+        {
+          "id": "8NB3LL",
+          "course": "rhetoric-and-logic-in-language",
+          "expires": "2036-12-18T16:19:57.038Z",
+          "iterations": 600000,
+          "salt": "LYAidlTkwvVoQrGc4Brwyg==",
+          "iv": "coOrZx1pxe7ExL8X",
+          "wrappedKey": "bb5inKSgzRnxL54NRu8b6U7jvaYB5aFyw6pBS5/cahlb48h/TiFzMGw4VpcIrLtT"
+        }
+      ]
+    },
+    "poetry-and-drama-forms-and-voices": {
+      "students": [
+        {
+          "id": "7WKDER",
+          "course": "poetry-and-drama-forms-and-voices",
+          "expires": "2036-12-18T16:19:57.305Z",
+          "iterations": 600000,
+          "salt": "AzENi7lDH8JO2FtZ9A0SFA==",
+          "iv": "jQNxEWcHjIjZBc//",
+          "wrappedKey": "Ix475kE7uqFaDwhKFvpuAvFtVflBmWt7kxsH9jtckuaKHp4NFF0Y8EBf20ZsDP5f"
+        }
+      ]
+    },
+    "fiction-and-the-great-books": {
+      "students": [
+        {
+          "id": "JSGAZ3",
+          "course": "fiction-and-the-great-books",
+          "expires": "2036-12-18T16:19:57.574Z",
+          "iterations": 600000,
+          "salt": "7Sh/QoUy64qhM6AD+oVPKQ==",
+          "iv": "3Jp2SpnupgomJJ0k",
+          "wrappedKey": "BK0jUeg3XafYqZcQGZliuIu20fM3yhWSmUtNJp/BjcuDnNNdFa6jNVDAPIla+f+f"
+        }
+      ]
+    },
+    "world-literature-in-translation": {
+      "students": [
+        {
+          "id": "VWZ3US",
+          "course": "world-literature-in-translation",
+          "expires": "2036-12-18T16:19:57.810Z",
+          "iterations": 600000,
+          "salt": "M441pptsBNAH2HnWEefQPg==",
+          "iv": "SwknvB680mwDcOZ4",
+          "wrappedKey": "Ngk/6jsgDVryr4QEP/AODRnaP+ujyTOXHyQy4e05CWgrhud19QTTSI6VJ64NgROS"
+        }
+      ]
+    },
+    "research-and-communication": {
+      "students": [
+        {
+          "id": "9QPVAQ",
+          "course": "research-and-communication",
+          "expires": "2036-12-18T16:19:58.052Z",
+          "iterations": 600000,
+          "salt": "RYAA6u2H+sl3A7bA8EutLg==",
+          "iv": "2epIOxHuQbE9kqt7",
+          "wrappedKey": "Nx2agd8Ej1lkZCnerX25wXZohFhXgSum3mKIQvub3P7aVRD4MQg5Wl525cvUmaGj"
+        }
+      ]
     }
   }
 }
