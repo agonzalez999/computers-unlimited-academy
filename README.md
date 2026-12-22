@@ -177,6 +177,54 @@ CO3. Numerical Methods and Scientific Computing — $54.99
 CO4. Computational Astrophysics: Orbits, Stars and Galaxies — $59.99
 CO5. Observational Astronomy and Sky Data — $54.99
 CO6. The Dark Universe: Simulations and Capstone Research — $59.99
+TC1. Digital Foundations for the Skilled Trades — $44.99
+TC2. Electrical Systems, Diagnostics and Smart Controls — $54.99
+TC3. HVAC, Plumbing and Building Systems Technology — $54.99
+TC4. Estimating, CAD and Construction Project Software — $49.99
+TC5. Jobsite Technology: Sensors, Drones and Safety Systems — $49.99
+TC6. Running a Trades Business with Computers — $44.99
+LG1. Supply Chain and Warehouse Systems Foundations — $44.99
+LG2. Inventory Systems, Barcode and RFID — $49.99
+LG3. Transportation, Routing and GPS Dispatch — $49.99
+LG4. Warehouse Automation and Robotics Operations — $54.99
+LG5. Logistics Data, Forecasting and Analytics — $54.99
+LG6. Global Trade, Compliance and Supply Chain Risk — $49.99
+RE1. Solar Energy Systems and Site Assessment Software — $49.99
+RE2. Photovoltaic Design, Inverters and Monitoring — $54.99
+RE3. Wind Energy Systems and Turbine Data — $49.99
+RE4. Battery Storage and Energy Management Systems — $54.99
+RE5. Smart Grid, Metering and Demand Response — $54.99
+RE6. Renewable Project Planning, Permits and Economics — $49.99
+LO1. Legal Office Foundations and Case Management Systems — $44.99
+LO2. Legal Research Databases and Citation Practice — $49.99
+LO3. Legal Documents, Drafting and Document Automation — $49.99
+LO4. E-Filing, Court Systems and Calendaring — $44.99
+LO5. E-Discovery, Records and Legal Data Security — $54.99
+LO6. Paralegal Practice, Ethics and Client Operations — $49.99
+HT1. Hospitality and Retail Technology Foundations — $39.99
+HT2. Point-of-Sale Systems and Payment Operations — $44.99
+HT3. Inventory, Ordering and Loss Prevention Systems — $44.99
+HT4. Booking Platforms, Reservations and Revenue Systems — $49.99
+HT5. Customer Experience, Loyalty and Marketing Technology — $44.99
+HT6. Managing a Hospitality or Retail Operation with Data — $49.99
+EN1. Engineering Foundations and Computational Tools — $49.99
+EN2. Electrical Engineering: Circuits, Signals and Simulation — $59.99
+EN3. Mechanical Engineering: Statics, Dynamics and CAD — $59.99
+EN4. Civil Engineering: Structures, Surveying and GIS — $54.99
+EN5. Control Systems, Sensors and Embedded Engineering — $59.99
+EN6. Engineering Design Capstone: Model, Test, Document — $54.99
+SS1. Psychology and the Science of Behavior — $44.99
+SS2. Sociology: Institutions, Networks and Data — $44.99
+SS3. Philosophy, Logic and Ethics for a Computing Age — $44.99
+SS4. Political Science, Civics and Public Data — $44.99
+SS5. Research Methods and Statistics for Social Science — $54.99
+SS6. Human Behavior, Technology and Society Capstone — $49.99
+BO1. Accounting Foundations with Spreadsheet Systems — $49.99
+BO2. Managerial Accounting, Budgets and Cost Systems — $54.99
+BO3. Marketing Analytics and Digital Campaigns — $49.99
+BO4. Management, Teams and Operations Systems — $49.99
+BO5. CRM, Sales Pipelines and Customer Data — $44.99
+BO6. Business Operations Capstone: Run the Numbers — $49.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
