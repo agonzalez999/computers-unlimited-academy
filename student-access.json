@@ -2271,6 +2271,630 @@
           "wrappedKey": "eCDHMhkoEA8maT2U5AhQV5QDmV9kD+pVnQ9Sg84qV0sti8fNvszUVx+vf/kxvMdq"
         }
       ]
+    },
+    "digital-foundations-for-the-skilled-trades": {
+      "students": [
+        {
+          "id": "FR55PT",
+          "course": "digital-foundations-for-the-skilled-trades",
+          "expires": "2036-12-19T02:14:05.200Z",
+          "iterations": 600000,
+          "salt": "jT7biExX1FLvuoapEzi+Xw==",
+          "iv": "G2hhMw1/nOQ1pARj",
+          "wrappedKey": "4SROTvacfZVi1h9Sld9ONNL+Y6MjRHfpMqARvyn45ph3av32sMHZWNUlNQ6Mls+4"
+        }
+      ]
+    },
+    "electrical-systems-diagnostics-and-smart-controls": {
+      "students": [
+        {
+          "id": "ZSRTAR",
+          "course": "electrical-systems-diagnostics-and-smart-controls",
+          "expires": "2036-12-19T02:14:05.495Z",
+          "iterations": 600000,
+          "salt": "piYhpFHVoPZPU92l22ZI/Q==",
+          "iv": "+MhmQQDo6joUZoF4",
+          "wrappedKey": "rpdle35jX5nGLXQbBQY5jlpe4V/YXCT6wfWUAhCzbgWwpaSx4/qKbTxK1Hct2wzx"
+        }
+      ]
+    },
+    "hvac-plumbing-and-building-systems-technology": {
+      "students": [
+        {
+          "id": "AYYK8P",
+          "course": "hvac-plumbing-and-building-systems-technology",
+          "expires": "2036-12-19T02:14:05.745Z",
+          "iterations": 600000,
+          "salt": "YOwtpuj5kszRyKTGHJRX4Q==",
+          "iv": "ToBMHmG4IZC94QVC",
+          "wrappedKey": "5eUqEAs7LPMYvIbLDhNcNmLtxwJElW/c2N6mj+ZIRWjDEzj1pM9MJPvNHrxq7SqQ"
+        }
+      ]
+    },
+    "estimating-cad-and-construction-project-software": {
+      "students": [
+        {
+          "id": "267WET",
+          "course": "estimating-cad-and-construction-project-software",
+          "expires": "2036-12-19T02:14:06.001Z",
+          "iterations": 600000,
+          "salt": "wT9PQXJ5JTQBq43Gnni4OA==",
+          "iv": "5Lkjjld6kG5pQgE0",
+          "wrappedKey": "l4lvmW+pLO8LQdp3K2kgyoisQSzMhPQx43M3VH4F9XZKY4LOrtt3GOUGC4Vx3U+h"
+        }
+      ]
+    },
+    "jobsite-technology-sensors-drones-and-safety-systems": {
+      "students": [
+        {
+          "id": "XKD2NV",
+          "course": "jobsite-technology-sensors-drones-and-safety-systems",
+          "expires": "2036-12-19T02:14:06.303Z",
+          "iterations": 600000,
+          "salt": "lruynCY3CLyzVKvmzLb3cw==",
+          "iv": "w+XdJYTxLDutfIwt",
+          "wrappedKey": "dU/RRzRnB6YmctRfqKtJ/rl8lOJ3iE0Tro6Q+zD1JYR+u1TXvW8DwXjin1erOfMn"
+        }
+      ]
+    },
+    "running-a-trades-business-with-computers": {
+      "students": [
+        {
+          "id": "WDTMXZ",
+          "course": "running-a-trades-business-with-computers",
+          "expires": "2036-12-19T02:14:06.561Z",
+          "iterations": 600000,
+          "salt": "CiIVx42++3+Kx3m2PqWTMw==",
+          "iv": "eN4rMGeWPjry2d/w",
+          "wrappedKey": "M0I1WSI3E6w0/cq9OSjbHkqFMzIjd3kL6Ra+8LMdM/XsgIhOrP5U+vZTm9Ja+ynJ"
+        }
+      ]
+    },
+    "supply-chain-and-warehouse-systems-foundations": {
+      "students": [
+        {
+          "id": "3CJ5KE",
+          "course": "supply-chain-and-warehouse-systems-foundations",
+          "expires": "2036-12-19T02:14:06.814Z",
+          "iterations": 600000,
+          "salt": "G2wyIxcx9glpC/yY3Uy/xA==",
+          "iv": "/GWUj6B7vkmYo9V5",
+          "wrappedKey": "/K6OzTwNnvzooAF3FflL/hDUZmzjrVVosQmqIEqQKWVYBStkZ+OPPwy7V6YktCiN"
+        }
+      ]
+    },
+    "inventory-systems-barcode-and-rfid": {
+      "students": [
+        {
+          "id": "T2T7HN",
+          "course": "inventory-systems-barcode-and-rfid",
+          "expires": "2036-12-19T02:14:07.057Z",
+          "iterations": 600000,
+          "salt": "rMLv9tPZzU0ItKLfhjXASw==",
+          "iv": "KIqRtAFH9dEKyD7r",
+          "wrappedKey": "M2m02Ylw1UfMFf6M6LkelTt6tliVb/OjKdl1VJN9MW7g7EiW0cwQmnKyFgUZjANP"
+        }
+      ]
+    },
+    "transportation-routing-and-gps-dispatch": {
+      "students": [
+        {
+          "id": "TVQNGF",
+          "course": "transportation-routing-and-gps-dispatch",
+          "expires": "2036-12-19T02:14:07.294Z",
+          "iterations": 600000,
+          "salt": "dr+MlNBEz/llk9TR/Eym+Q==",
+          "iv": "zQV1R6Noenux1xhi",
+          "wrappedKey": "0R8hWLXdDmNIyeWOXK6phTHiKsRdkW39tVH8+fGiAumWJx7ymoA6zHKfmDzlF99t"
+        }
+      ]
+    },
+    "warehouse-automation-and-robotics-operations": {
+      "students": [
+        {
+          "id": "MYX2F4",
+          "course": "warehouse-automation-and-robotics-operations",
+          "expires": "2036-12-19T02:14:07.538Z",
+          "iterations": 600000,
+          "salt": "hoTT9exNlHFZl7orQuzStg==",
+          "iv": "nDVBNC+OCoGL8T5z",
+          "wrappedKey": "Bv8oWpxGMyPuqGB50XwI09sblZhcjiDbjT9Wgv+NPvs8uBxE27vrjTJ6dtxoEzLr"
+        }
+      ]
+    },
+    "logistics-data-forecasting-and-analytics": {
+      "students": [
+        {
+          "id": "MKJZEY",
+          "course": "logistics-data-forecasting-and-analytics",
+          "expires": "2036-12-19T02:14:07.785Z",
+          "iterations": 600000,
+          "salt": "6/Xw7nXy83M3Sxzb14rI8g==",
+          "iv": "Cky5EMNE58j3mR32",
+          "wrappedKey": "vd92tw+WrGQd2cl2cbMURUTcgi61L/KguqXvdkpddpm4mPB3wnbTNdZEbcCq7KB+"
+        }
+      ]
+    },
+    "global-trade-compliance-and-supply-chain-risk": {
+      "students": [
+        {
+          "id": "7CXQKQ",
+          "course": "global-trade-compliance-and-supply-chain-risk",
+          "expires": "2036-12-19T02:14:08.032Z",
+          "iterations": 600000,
+          "salt": "nhegQZrqiSih4MzjIiRQqg==",
+          "iv": "Oba2XsfORdKigI1c",
+          "wrappedKey": "lDHCMSm9EZ9OMZUjubFTVot11Ob3qDN60nWgcQ9qbNY7HMoLQQUL21rLHnPeP2Rd"
+        }
+      ]
+    },
+    "solar-energy-systems-and-site-assessment-software": {
+      "students": [
+        {
+          "id": "A6Z73A",
+          "course": "solar-energy-systems-and-site-assessment-software",
+          "expires": "2036-12-19T02:14:08.287Z",
+          "iterations": 600000,
+          "salt": "6S005AiH6LHMCdxAeu8vWQ==",
+          "iv": "0djtt5ZJXACD/K4r",
+          "wrappedKey": "ivPnEVx2AJhf/j2n6zlJ1ucEbienEybNnZow6ybhe/dQyV961bVj3NbaU2IOonqT"
+        }
+      ]
+    },
+    "photovoltaic-design-inverters-and-monitoring": {
+      "students": [
+        {
+          "id": "MRSGCZ",
+          "course": "photovoltaic-design-inverters-and-monitoring",
+          "expires": "2036-12-19T02:14:08.571Z",
+          "iterations": 600000,
+          "salt": "GS+3neH4PoxZ0aV3mvVJHQ==",
+          "iv": "6buD2DO0VB4VA2it",
+          "wrappedKey": "q+d2rdQ7dadtYc7ov2puNcLSd1wePlDI6hYQkkFcetAMumkMh/sen21gDGvOJBPn"
+        }
+      ]
+    },
+    "wind-energy-systems-and-turbine-data": {
+      "students": [
+        {
+          "id": "FWWNS2",
+          "course": "wind-energy-systems-and-turbine-data",
+          "expires": "2036-12-19T02:14:08.833Z",
+          "iterations": 600000,
+          "salt": "KMqy11otmkUtqnF5OYiohA==",
+          "iv": "YbKFL9YdcSL6BQjK",
+          "wrappedKey": "I97cT4am16IUZvOQWTDW/PpdcHAd9NZiB/IMxl/9D7cteafx2XcmyWJUNWQMgJSF"
+        }
+      ]
+    },
+    "battery-storage-and-energy-management-systems": {
+      "students": [
+        {
+          "id": "JA9LDG",
+          "course": "battery-storage-and-energy-management-systems",
+          "expires": "2036-12-19T02:14:09.089Z",
+          "iterations": 600000,
+          "salt": "1+YKENtdQ3snJP+SYhWnCg==",
+          "iv": "5i10rNLQQRWI0RHi",
+          "wrappedKey": "xr3EMqzJJX0PXxtTmBaQ6ixKc59+fvbNbrgQU3RlA5N6UMCfNEkx6RlsnkJ1P6PR"
+        }
+      ]
+    },
+    "smart-grid-metering-and-demand-response": {
+      "students": [
+        {
+          "id": "5P65ZV",
+          "course": "smart-grid-metering-and-demand-response",
+          "expires": "2036-12-19T02:14:09.346Z",
+          "iterations": 600000,
+          "salt": "Ijlrvh1Xa69srIcpxdBYdQ==",
+          "iv": "qGnAfAj9KQ6wbx8L",
+          "wrappedKey": "zCZkeb14l1JoeNFR7mSNS5oQBMz/T78gEg09t753TXldHyK3j2LNRcI18YNy6tK0"
+        }
+      ]
+    },
+    "renewable-project-planning-permits-and-economics": {
+      "students": [
+        {
+          "id": "E25YNN",
+          "course": "renewable-project-planning-permits-and-economics",
+          "expires": "2036-12-19T02:14:09.605Z",
+          "iterations": 600000,
+          "salt": "Gc+yBC0YfENnnDQm447qmQ==",
+          "iv": "X5Y8deiLrAfcRCa7",
+          "wrappedKey": "VD22VB42O5w7D+fehBi/nqg0OpKOaXim9MRBLv+OtHaMl1QJ5fK2LA+MYtihy1PB"
+        }
+      ]
+    },
+    "legal-office-foundations-and-case-management-systems": {
+      "students": [
+        {
+          "id": "YESNZT",
+          "course": "legal-office-foundations-and-case-management-systems",
+          "expires": "2036-12-19T02:14:09.860Z",
+          "iterations": 600000,
+          "salt": "O5QKsDkQemtGXBp4sJNX5Q==",
+          "iv": "I6T/lO4PM7zO1fel",
+          "wrappedKey": "5O9+HCD5WHL+xqX0u6OvsVkfMIJsGYPpa3OncL6/RGmCtORkr56xGIUD8ABjWQkP"
+        }
+      ]
+    },
+    "legal-research-databases-and-citation-practice": {
+      "students": [
+        {
+          "id": "PYU7RX",
+          "course": "legal-research-databases-and-citation-practice",
+          "expires": "2036-12-19T02:14:10.100Z",
+          "iterations": 600000,
+          "salt": "CklrdLMjIgQa9e30bfKmww==",
+          "iv": "Vbor200bkDLFzjgw",
+          "wrappedKey": "slPN/vtiimfdFmQjWR541Lwl2AD8wiCaNheUoU392QWuUI5JepiU++HBHK/okpNh"
+        }
+      ]
+    },
+    "legal-documents-drafting-and-document-automation": {
+      "students": [
+        {
+          "id": "Z2W2B9",
+          "course": "legal-documents-drafting-and-document-automation",
+          "expires": "2036-12-19T02:14:10.375Z",
+          "iterations": 600000,
+          "salt": "cFSA7jqNotFV8i8Lw8Qu1w==",
+          "iv": "NICPDYLDITGZzJdT",
+          "wrappedKey": "LlY66OfuYnDrRbbZU8Uyhrk+S0xn38KORpcaFuaj/iSc+icMMdmeO3+6pjvqXA3B"
+        }
+      ]
+    },
+    "e-filing-court-systems-and-calendaring": {
+      "students": [
+        {
+          "id": "SDB73W",
+          "course": "e-filing-court-systems-and-calendaring",
+          "expires": "2036-12-19T02:14:10.638Z",
+          "iterations": 600000,
+          "salt": "igartVLadi4pweEa4HTwjA==",
+          "iv": "LrcxqjvlIn8LbdA4",
+          "wrappedKey": "sbFygP+UTStQhZbq1aqijTtKk2ser9atzgnIKLVLyrVxkZnGbCzPdKuPFaZMWuY2"
+        }
+      ]
+    },
+    "e-discovery-records-and-legal-data-security": {
+      "students": [
+        {
+          "id": "HR8EVX",
+          "course": "e-discovery-records-and-legal-data-security",
+          "expires": "2036-12-19T02:14:10.885Z",
+          "iterations": 600000,
+          "salt": "e6sUW0hvz8sfqUBfojJ6TQ==",
+          "iv": "SNC4Q8YszU7h4w/H",
+          "wrappedKey": "TAwGdT4iag4U1wOOU77CL4CrK4NTbH4Fp0r3+Q6usaE1Ia2BY3YDw0O3Rf3Lw9F9"
+        }
+      ]
+    },
+    "paralegal-practice-ethics-and-client-operations": {
+      "students": [
+        {
+          "id": "LU33C7",
+          "course": "paralegal-practice-ethics-and-client-operations",
+          "expires": "2036-12-19T02:14:11.136Z",
+          "iterations": 600000,
+          "salt": "hs41Rt7uObPuYKnR5JqPrA==",
+          "iv": "AbCWIPuvCxL4O5bu",
+          "wrappedKey": "7AiHsNlvqjY2J52nGhlICd0lxyIlIVgoWHNK9pJ7iKY2ioNCa+XbvKZ7CHTME4iT"
+        }
+      ]
+    },
+    "hospitality-and-retail-technology-foundations": {
+      "students": [
+        {
+          "id": "KJ7RXB",
+          "course": "hospitality-and-retail-technology-foundations",
+          "expires": "2036-12-19T02:14:11.387Z",
+          "iterations": 600000,
+          "salt": "06OESJGNaCaGZ9GpFIyKsg==",
+          "iv": "kuH6H0dAg+wieCiL",
+          "wrappedKey": "vtR7HBkgioqrQB8Hvm8QtMeIFd7Qf92wAnXY+MaRSGrjBa4ZYVN+/GX9tpGgLdYu"
+        }
+      ]
+    },
+    "point-of-sale-systems-and-payment-operations": {
+      "students": [
+        {
+          "id": "UVTSYY",
+          "course": "point-of-sale-systems-and-payment-operations",
+          "expires": "2036-12-19T02:14:11.644Z",
+          "iterations": 600000,
+          "salt": "H7Sx8OmSsahgkwZfGa5xiA==",
+          "iv": "KplXdEeOgCpIv4yS",
+          "wrappedKey": "BkWof/F5T4+q8eurJwjweXsK1ms0J0UndnhOXzTskqkrXpS5EK4WKU5XLceUF7K8"
+        }
+      ]
+    },
+    "inventory-ordering-and-loss-prevention-systems": {
+      "students": [
+        {
+          "id": "BZLCFP",
+          "course": "inventory-ordering-and-loss-prevention-systems",
+          "expires": "2036-12-19T02:14:11.890Z",
+          "iterations": 600000,
+          "salt": "H3ne23WaYP9ZBLgs3hGSHA==",
+          "iv": "l1vmN/OgCP1BKkTG",
+          "wrappedKey": "vfUz5zYuBps7qUXckRM67ewBmwAEOc4XOtilDbCFgFvHDs6K+95t80TbvR/DyO4f"
+        }
+      ]
+    },
+    "booking-platforms-reservations-and-revenue-systems": {
+      "students": [
+        {
+          "id": "F72THE",
+          "course": "booking-platforms-reservations-and-revenue-systems",
+          "expires": "2036-12-19T02:14:12.218Z",
+          "iterations": 600000,
+          "salt": "jpbCKeTIoFFmVQsKsHdoJw==",
+          "iv": "G754MA7gDZPH/GMF",
+          "wrappedKey": "59LjoVv7ARtZMoAO47Zg9eCiTHdko8dcIT40IQ2yaz56sTiUcrijvV3f+ed5HKiT"
+        }
+      ]
+    },
+    "customer-experience-loyalty-and-marketing-technology": {
+      "students": [
+        {
+          "id": "5E7TK5",
+          "course": "customer-experience-loyalty-and-marketing-technology",
+          "expires": "2036-12-19T02:14:12.628Z",
+          "iterations": 600000,
+          "salt": "YQACvIkQ5tnsptVD8tPE4w==",
+          "iv": "4a8jN5ZganIDthcG",
+          "wrappedKey": "yahZcUfwW3NidEm/F0qWbAKMCJt1asKRyPkxyAxlt6rVyjKqgJVxrEWZge2gaTun"
+        }
+      ]
+    },
+    "managing-a-hospitality-or-retail-operation-with-data": {
+      "students": [
+        {
+          "id": "3QH25G",
+          "course": "managing-a-hospitality-or-retail-operation-with-data",
+          "expires": "2036-12-19T02:14:12.880Z",
+          "iterations": 600000,
+          "salt": "KeAYMze0SW239KVXz0x5bw==",
+          "iv": "ZrKLbONEpooOK9RI",
+          "wrappedKey": "qID8HT4td5yNPBOcdCe0UZSWiZEt9CPi7zW2T1OkTUJYeoPBwTmhPY7Sg0TDJ8W0"
+        }
+      ]
+    },
+    "engineering-foundations-and-computational-tools": {
+      "students": [
+        {
+          "id": "ELHGGY",
+          "course": "engineering-foundations-and-computational-tools",
+          "expires": "2036-12-19T02:14:13.147Z",
+          "iterations": 600000,
+          "salt": "2H5kCDJMB1Ou7WY1iDzFPA==",
+          "iv": "FzSUR6VOYEZ82WzV",
+          "wrappedKey": "ssh/I2SDF0hTNhUBPqoRVYgWD3ymAdmG8DIYr3Ecasxn3JmE0Oecv7wD2DgBCB79"
+        }
+      ]
+    },
+    "electrical-engineering-circuits-signals-and-simulation": {
+      "students": [
+        {
+          "id": "FPD6GF",
+          "course": "electrical-engineering-circuits-signals-and-simulation",
+          "expires": "2036-12-19T02:14:13.468Z",
+          "iterations": 600000,
+          "salt": "FJM55TB6zyxRty+LhGX/Yg==",
+          "iv": "At6hRfQp2PVXwd++",
+          "wrappedKey": "+BYC/LLaM0Z7hrNiupEU4v0Pbp67Es6YehPINM0mcH74GXS3X+5JXIZlv6WlsvqA"
+        }
+      ]
+    },
+    "mechanical-engineering-statics-dynamics-and-cad": {
+      "students": [
+        {
+          "id": "GPXAT6",
+          "course": "mechanical-engineering-statics-dynamics-and-cad",
+          "expires": "2036-12-19T02:14:13.706Z",
+          "iterations": 600000,
+          "salt": "4KCQtCs/tLMdGeHn0tB4TA==",
+          "iv": "gTnaMK3Yhdnpnw14",
+          "wrappedKey": "b73LkKu+HHLGenpqVBb+CmPGTI53ITdKhuok7tiAHsuYTixmIbsApC9GvndT/lws"
+        }
+      ]
+    },
+    "civil-engineering-structures-surveying-and-gis": {
+      "students": [
+        {
+          "id": "NMLMNU",
+          "course": "civil-engineering-structures-surveying-and-gis",
+          "expires": "2036-12-19T02:14:13.956Z",
+          "iterations": 600000,
+          "salt": "C5gLtSYd3LpjmuseSa8MSg==",
+          "iv": "VP82AufdFfbwOQ4o",
+          "wrappedKey": "EtfFobOYbLSx4ilxjPJnlCO2qbqYeHatYXQvrzNxyekYj4Bw4fCXE5zmTOakx4wk"
+        }
+      ]
+    },
+    "control-systems-sensors-and-embedded-engineering": {
+      "students": [
+        {
+          "id": "QAMTZ4",
+          "course": "control-systems-sensors-and-embedded-engineering",
+          "expires": "2036-12-19T02:14:14.216Z",
+          "iterations": 600000,
+          "salt": "fuYa7EoWLYkwiZYwvZgxEw==",
+          "iv": "xGSjLB35FGeHHGz5",
+          "wrappedKey": "ZY+RqYAsXKw7mx2+tyJu01X6ZU/yQ+QHiV0Iy+8lUpuwlkV9ZMeDA5DrlwUZ7MbM"
+        }
+      ]
+    },
+    "engineering-design-capstone-model-test-document": {
+      "students": [
+        {
+          "id": "VFZ9N4",
+          "course": "engineering-design-capstone-model-test-document",
+          "expires": "2036-12-19T02:14:14.512Z",
+          "iterations": 600000,
+          "salt": "dpMZpOKICii6LYUFEWk9dw==",
+          "iv": "ALh1nTLyWaVDRKNb",
+          "wrappedKey": "oodLVHWhgUmRlSExkPGfQeVvxGjz54LHJrkjIO1YNI521QWj5vwQYalWj9z/9lDL"
+        }
+      ]
+    },
+    "psychology-and-the-science-of-behavior": {
+      "students": [
+        {
+          "id": "8AK69X",
+          "course": "psychology-and-the-science-of-behavior",
+          "expires": "2036-12-19T02:14:14.821Z",
+          "iterations": 600000,
+          "salt": "9wBG/6TwUjFpm7DUKKphIA==",
+          "iv": "Ln+MBB8u+HpSAZ+M",
+          "wrappedKey": "7X1Mgr0ZMyFb9L7LoPm2gnOO1Q55dBOK/8z2dt0GMATwkjwAob1j+IqMOyfzpy7b"
+        }
+      ]
+    },
+    "sociology-institutions-networks-and-data": {
+      "students": [
+        {
+          "id": "4R8QAT",
+          "course": "sociology-institutions-networks-and-data",
+          "expires": "2036-12-19T02:14:15.068Z",
+          "iterations": 600000,
+          "salt": "rh63blyI8RL2EWSndxJYLQ==",
+          "iv": "LDRnsR2AsVJLXBGe",
+          "wrappedKey": "LlCdzj20PrNBx3IZMY9aWoyHmgzdnAg6naqxPX5lXvAVF7TFG3uG37BBvxDl1iiK"
+        }
+      ]
+    },
+    "philosophy-logic-and-ethics-for-a-computing-age": {
+      "students": [
+        {
+          "id": "H4E3LQ",
+          "course": "philosophy-logic-and-ethics-for-a-computing-age",
+          "expires": "2036-12-19T02:14:15.325Z",
+          "iterations": 600000,
+          "salt": "gyYV/lTdv498VGHEq8sYqQ==",
+          "iv": "9wJZG1wGuUPyOhZo",
+          "wrappedKey": "ZEiNn1XqBOfgHTCI95OAl+tBJNmphd+1nkLx2pQHSJWcEZNpcnEAtIBxYdXbNCgy"
+        }
+      ]
+    },
+    "political-science-civics-and-public-data": {
+      "students": [
+        {
+          "id": "S2SLF9",
+          "course": "political-science-civics-and-public-data",
+          "expires": "2036-12-19T02:14:15.567Z",
+          "iterations": 600000,
+          "salt": "f8EsmhiE+m8EWAbNpgfDFw==",
+          "iv": "H1Xb4fsWP48G0Exr",
+          "wrappedKey": "ePhi+tdgUgsyQPntyCcEy/zUJw0cutWAdhfMM27KYuhhcPfoItIBAXMIyQqaO4jy"
+        }
+      ]
+    },
+    "research-methods-and-statistics-for-social-science": {
+      "students": [
+        {
+          "id": "4BKRC8",
+          "course": "research-methods-and-statistics-for-social-science",
+          "expires": "2036-12-19T02:14:15.808Z",
+          "iterations": 600000,
+          "salt": "EARvrMh7isvylvkppmMatw==",
+          "iv": "bvAaHknZhflR7Ght",
+          "wrappedKey": "QKoNf1Wy+8fBRQQUlZxCFlwhy6+NNC3K5HAOoxj9DRRWPwYnrAr9/EFqfbudkFlS"
+        }
+      ]
+    },
+    "human-behavior-technology-and-society-capstone": {
+      "students": [
+        {
+          "id": "9TUV8S",
+          "course": "human-behavior-technology-and-society-capstone",
+          "expires": "2036-12-19T02:14:16.055Z",
+          "iterations": 600000,
+          "salt": "lH1dZwWmsa6EEDtzEOlRFA==",
+          "iv": "1M64N5xgmLYNaQiL",
+          "wrappedKey": "oFElapk8zc+8OHSUk4xKmT5tVzZtytZVybgstXbGVJPZsJT6qwsM9MnYBJmHNQc0"
+        }
+      ]
+    },
+    "accounting-foundations-with-spreadsheet-systems": {
+      "students": [
+        {
+          "id": "Y88XTN",
+          "course": "accounting-foundations-with-spreadsheet-systems",
+          "expires": "2036-12-19T02:14:16.299Z",
+          "iterations": 600000,
+          "salt": "qAcf3eTvoRY2vxK7Vu5UXA==",
+          "iv": "5c7ooRQxan7GU9cH",
+          "wrappedKey": "/iRVpi5SosmovpY/HXX8/ZUHo+KEzDuC5wU+p849zQW3PZFOts6+nB1fJ0mQEFoA"
+        }
+      ]
+    },
+    "managerial-accounting-budgets-and-cost-systems": {
+      "students": [
+        {
+          "id": "T9S3W5",
+          "course": "managerial-accounting-budgets-and-cost-systems",
+          "expires": "2036-12-19T02:14:16.556Z",
+          "iterations": 600000,
+          "salt": "6R2OdFhhh2XLeb1a5jVLCg==",
+          "iv": "+Za5R9D2BkLMMFfv",
+          "wrappedKey": "JODYhYVGKkXOzH4ifWQc7bKHbb9zGJsmMkC5SYU58LNuz26oIZYd3LXSbOewDDL3"
+        }
+      ]
+    },
+    "marketing-analytics-and-digital-campaigns": {
+      "students": [
+        {
+          "id": "C6D2EZ",
+          "course": "marketing-analytics-and-digital-campaigns",
+          "expires": "2036-12-19T02:14:16.797Z",
+          "iterations": 600000,
+          "salt": "WGEJbNqsrhG6W9CCGJ0utw==",
+          "iv": "OqN1/PmgIeTsmZdZ",
+          "wrappedKey": "+IHAEfBjVc9UyFrNS2tGow0KGqrSByjnsSTegUROeXh2fCUgA8A3mQ47yItulO88"
+        }
+      ]
+    },
+    "management-teams-and-operations-systems": {
+      "students": [
+        {
+          "id": "QT738Y",
+          "course": "management-teams-and-operations-systems",
+          "expires": "2036-12-19T02:14:17.041Z",
+          "iterations": 600000,
+          "salt": "IQeEpUs31QADGzo04/N5uA==",
+          "iv": "EuzCpt9qKk3cmRrW",
+          "wrappedKey": "LIH3MzEEv+a70KLE2x0DVwnWwY4Aj4Z/sdyVm2ggOj0z6QTg2bEQTlUudcjVK7YJ"
+        }
+      ]
+    },
+    "crm-sales-pipelines-and-customer-data": {
+      "students": [
+        {
+          "id": "3NU5DT",
+          "course": "crm-sales-pipelines-and-customer-data",
+          "expires": "2036-12-19T02:14:17.292Z",
+          "iterations": 600000,
+          "salt": "gLoOK9elL6TXddAoziZJNA==",
+          "iv": "XbBOC15zsnKsUCYK",
+          "wrappedKey": "BE2jy0ISKqnpAPTSi9wBnidInk3NBznwPdAb9DtJreYD6G0klOzIJS2dynPdv1aS"
+        }
+      ]
+    },
+    "business-operations-capstone-run-the-numbers": {
+      "students": [
+        {
+          "id": "AZ2E8Q",
+          "course": "business-operations-capstone-run-the-numbers",
+          "expires": "2036-12-19T02:14:17.536Z",
+          "iterations": 600000,
+          "salt": "uB2fydrA4E1+nzSpagEGfQ==",
+          "iv": "Y/7EiIcK9t59iVFu",
+          "wrappedKey": "Xuk2QRcW+yYVTyAwDr4bLI6V9M88Ej4ZasHu/5sby5SUL6q7bTfPjwtqKMiaUHwy"
+        }
+      ]
     }
   }
 }
