@@ -2895,6 +2895,396 @@
           "wrappedKey": "Xuk2QRcW+yYVTyAwDr4bLI6V9M88Ej4ZasHu/5sby5SUL6q7bTfPjwtqKMiaUHwy"
         }
       ]
+    },
+    "digital-audio-foundations": {
+      "students": [
+        {
+          "id": "NNSCPW",
+          "course": "digital-audio-foundations",
+          "expires": "2036-12-20T04:09:24.771Z",
+          "iterations": 600000,
+          "salt": "XePxEspJUnDk/4TKmVKojQ==",
+          "iv": "o8JQyanppp2NBPJv",
+          "wrappedKey": "HMqolJ0jwzTr2Z2bldl0qvfHZXabia1VYRFXcynWYLQzqHPNDoMaWQXn9ekp9p5e"
+        }
+      ]
+    },
+    "recording-and-microphone-technique": {
+      "students": [
+        {
+          "id": "8XBM8M",
+          "course": "recording-and-microphone-technique",
+          "expires": "2036-12-20T04:09:25.052Z",
+          "iterations": 600000,
+          "salt": "7RD9lqthZrYedFUNKjUvJg==",
+          "iv": "N3VJzltZlSjOoTFv",
+          "wrappedKey": "Z0UGe2aP+2NVT5IG6qIxcfqTQ51QfWELrP75CBCg8rWFXy07ya2UO+fVtNpHxGgh"
+        }
+      ]
+    },
+    "mixing-and-mastering-in-the-daw": {
+      "students": [
+        {
+          "id": "ZMCP2M",
+          "course": "mixing-and-mastering-in-the-daw",
+          "expires": "2036-12-20T04:09:25.304Z",
+          "iterations": 600000,
+          "salt": "IIegIXLs5wfOEU/BzEC/NA==",
+          "iv": "PqptH5j/y4XcWsTN",
+          "wrappedKey": "64YUuGZArHnhfL8NTdiYi8XKv3tB2X+lNIv+bTHzxrfLpdu4DnpGZJY74qFLCuk2"
+        }
+      ]
+    },
+    "synthesis-sampling-and-midi": {
+      "students": [
+        {
+          "id": "UXYRZC",
+          "course": "synthesis-sampling-and-midi",
+          "expires": "2036-12-20T04:09:25.566Z",
+          "iterations": 600000,
+          "salt": "p5AfCHuwDzIY74X7J6iVnQ==",
+          "iv": "MkhJSXLKGkcCm5DM",
+          "wrappedKey": "tp+sTKGy6lPLK9d5YejsdRP7Z+dRiZF2+XIxZ1bbsN0SwlXpIPfAr6ScmLuLn+R4"
+        }
+      ]
+    },
+    "live-sound-and-streaming-audio": {
+      "students": [
+        {
+          "id": "J7NALY",
+          "course": "live-sound-and-streaming-audio",
+          "expires": "2036-12-20T04:09:25.818Z",
+          "iterations": 600000,
+          "salt": "yV3O30xO9IIENQrxBwIwHA==",
+          "iv": "lCHnk5GsraXrKTsQ",
+          "wrappedKey": "x38zcTMBdsjv9u9OESue9Jr4+qyoAZaAhGw5ABUYOJlleBMdgC1kfKTsJY29zJOu"
+        }
+      ]
+    },
+    "music-production-capstone-studio": {
+      "students": [
+        {
+          "id": "VTWZ2G",
+          "course": "music-production-capstone-studio",
+          "expires": "2036-12-20T04:09:26.079Z",
+          "iterations": 600000,
+          "salt": "WsYUXsNaloKUQkSnkDLjzQ==",
+          "iv": "6ipocHfw8BMTffhH",
+          "wrappedKey": "2FEHaJ3rAk4M0inMjExS1JGdV8B4AzWGXhxiawz+YxGcGwc8BHs6jGN+sAcDVIXP"
+        }
+      ]
+    },
+    "game-design-foundations": {
+      "students": [
+        {
+          "id": "FT9B7Z",
+          "course": "game-design-foundations",
+          "expires": "2036-12-20T04:09:26.338Z",
+          "iterations": 600000,
+          "salt": "WL4+qdijRFlRLLw08PtRfA==",
+          "iv": "Oym4XF2SkIfJxEP3",
+          "wrappedKey": "DR5FboE3yi6BVea5x2VLbHZqlqyXMDvP6foI08nCaxmCc/hxBEkzxKeqyMEL0FYC"
+        }
+      ]
+    },
+    "game-engines-and-level-design": {
+      "students": [
+        {
+          "id": "A4WG8T",
+          "course": "game-engines-and-level-design",
+          "expires": "2036-12-20T04:09:26.589Z",
+          "iterations": 600000,
+          "salt": "PwKEFWle1LQD5YIJ2Uk7hw==",
+          "iv": "J7nqEiRunWvmXiL5",
+          "wrappedKey": "1EZdONSCWxK0vSiSWeVUfM1AMsJFnjjPyWNBDpuG9pNKBTYGwTkzhHGSKlPtUsHw"
+        }
+      ]
+    },
+    "game-programming-and-scripting": {
+      "students": [
+        {
+          "id": "8CV3KQ",
+          "course": "game-programming-and-scripting",
+          "expires": "2036-12-20T04:09:26.841Z",
+          "iterations": 600000,
+          "salt": "V9rTcm6fvr0xLZ4iPi/jhw==",
+          "iv": "rdYtMph4eH4UYyBd",
+          "wrappedKey": "PUW7KkZNDPoX2MfvWF6ydNroXGjLe5q0oQMo7wk8HARJgMkK5wKPSEcLljAKnjSs"
+        }
+      ]
+    },
+    "game-art-animation-and-audio-pipelines": {
+      "students": [
+        {
+          "id": "A5PXZG",
+          "course": "game-art-animation-and-audio-pipelines",
+          "expires": "2036-12-20T04:09:27.084Z",
+          "iterations": 600000,
+          "salt": "w3ftTjrcqO0Kma3AR/Q8tg==",
+          "iv": "zV3qUFcPSmmubCLz",
+          "wrappedKey": "51pIDdEvXO5eOjl0OyK3xh4r3P1aDEQYWC8RpZfgZjPc6KiJ6GZv657+f65MzHpM"
+        }
+      ]
+    },
+    "multiplayer-testing-and-publishing": {
+      "students": [
+        {
+          "id": "RZHL8C",
+          "course": "multiplayer-testing-and-publishing",
+          "expires": "2036-12-20T04:09:27.325Z",
+          "iterations": 600000,
+          "salt": "aAA6vfWF/Ee9TmqTvxnI/w==",
+          "iv": "bBhQ6OMH1ri4i6uE",
+          "wrappedKey": "bl1QqWW1U7aSgrwTGAG7WRoYqFVU4dnVm0FwFIAQhmvisWAbcm/H6h6LlReyJm+q"
+        }
+      ]
+    },
+    "game-development-capstone": {
+      "students": [
+        {
+          "id": "4GVY9N",
+          "course": "game-development-capstone",
+          "expires": "2036-12-20T04:09:27.574Z",
+          "iterations": 600000,
+          "salt": "vAdXq7EQslFegn6rVbqZvw==",
+          "iv": "nDs375B4x56bROYn",
+          "wrappedKey": "7xQOjHCxPW0d1J9/wZBalu+zTvSJ9ZYhhdNIvIjfwvXFLv3Iyg3nROFF3n1y5LI3"
+        }
+      ]
+    },
+    "digital-fabrication-foundations": {
+      "students": [
+        {
+          "id": "8MP2YL",
+          "course": "digital-fabrication-foundations",
+          "expires": "2036-12-20T04:09:27.817Z",
+          "iterations": 600000,
+          "salt": "3NWN3lg6ac2Hbpsvjz6KOA==",
+          "iv": "9s6m/AYfnJuWdMbg",
+          "wrappedKey": "ppNP9X4fOzjToXu9zJ1ZqnIv36r6Gnv+wckgrnrvLrdqUb+sb+F9fqhqm6rRJTb4"
+        }
+      ]
+    },
+    "cad-modeling-for-makers": {
+      "students": [
+        {
+          "id": "6ALRMM",
+          "course": "cad-modeling-for-makers",
+          "expires": "2036-12-20T04:09:28.065Z",
+          "iterations": 600000,
+          "salt": "+jwt3Q14YPSnMPR8sI4fyA==",
+          "iv": "1wjPhlfkQil8Wz9x",
+          "wrappedKey": "wYIVUufINDcCm6GIAsN4Hinx0Ff9iaTEa5oal6E1BVi1UaixmBXBb6sv36iwnh+K"
+        }
+      ]
+    },
+    "fdm-3d-printing-mastery": {
+      "students": [
+        {
+          "id": "68RLNY",
+          "course": "fdm-3d-printing-mastery",
+          "expires": "2036-12-20T04:09:28.303Z",
+          "iterations": 600000,
+          "salt": "VRTC4It6EIb8pldRTbv5pg==",
+          "iv": "uereZY7+IL9TpDPc",
+          "wrappedKey": "etczcOzDH8TDHtU/2+fnyAGLQBE+Iv6kU+sB5MKlNQiOz4sSO4zElJdngz1ueSGd"
+        }
+      ]
+    },
+    "resin-cnc-and-laser-fabrication": {
+      "students": [
+        {
+          "id": "5YZ42B",
+          "course": "resin-cnc-and-laser-fabrication",
+          "expires": "2036-12-20T04:09:28.556Z",
+          "iterations": 600000,
+          "salt": "Tzj706BbG3CE4a2qauRfYQ==",
+          "iv": "RA6OdDq6D0jDjTZi",
+          "wrappedKey": "ELgWU6Um0w3Pe21rA895yYhzn+Yp+PIGAm9GsU2VRLoSOER2hNe/alHOlBNWYsUd"
+        }
+      ]
+    },
+    "materials-finishing-and-quality-control": {
+      "students": [
+        {
+          "id": "G7HXWP",
+          "course": "materials-finishing-and-quality-control",
+          "expires": "2036-12-20T04:09:28.800Z",
+          "iterations": 600000,
+          "salt": "YIJzmGHOyaQZI5Urgu1+QA==",
+          "iv": "sdOAtzWE1b7f7D2d",
+          "wrappedKey": "FjzVoiwcvsQiYBC7fBpd7ZJEZnAcxY1Ts5byeAOKLHWo5a/6hvQsqvSLuCnSkYCe"
+        }
+      ]
+    },
+    "fabrication-capstone-workshop": {
+      "students": [
+        {
+          "id": "VCYRNC",
+          "course": "fabrication-capstone-workshop",
+          "expires": "2036-12-20T04:09:29.067Z",
+          "iterations": 600000,
+          "salt": "+hk7OwNrFwPvmgWm9NXJzg==",
+          "iv": "yJmbULO5piDKQIXv",
+          "wrappedKey": "qDp4J3cxTEmKXcaum8rQ9pBm8d3/XtuFK5931bKu2Hct3ztDgNth4uNTZTWF664Y"
+        }
+      ]
+    },
+    "aviation-technology-foundations": {
+      "students": [
+        {
+          "id": "M2BTJG",
+          "course": "aviation-technology-foundations",
+          "expires": "2036-12-20T04:09:29.310Z",
+          "iterations": 600000,
+          "salt": "f2jSZ5zz4m9CuGodkDxdRA==",
+          "iv": "yoiyez86XnD7aCQU",
+          "wrappedKey": "aUfgzYMvVoF/jQbW9D8Lt6XGOxgCERxHI/zTmAivHDfGZ8zp2xdzM+SS0++Fzu4i"
+        }
+      ]
+    },
+    "aircraft-systems-and-avionics": {
+      "students": [
+        {
+          "id": "MKB2M7",
+          "course": "aircraft-systems-and-avionics",
+          "expires": "2036-12-20T04:09:29.548Z",
+          "iterations": 600000,
+          "salt": "ltMnuBPx/qkD6mAYcSySFw==",
+          "iv": "Qezp2SZtsXMyH6DD",
+          "wrappedKey": "0FOxuDVhnE+vCBzr93CcexU454ikSXmURVrYc5bh8CUQvGYCYsA8MEnN0HO4vKoj"
+        }
+      ]
+    },
+    "flight-simulation-and-training-technology": {
+      "students": [
+        {
+          "id": "CF9WLC",
+          "course": "flight-simulation-and-training-technology",
+          "expires": "2036-12-20T04:09:29.786Z",
+          "iterations": 600000,
+          "salt": "YLn5cJcaMISwyHNWMtX3ng==",
+          "iv": "7lLYSI7lOV+NBOsN",
+          "wrappedKey": "hFv5d/Pe9FbwkXx0RBIupMlTq03Kk+iz2uT2BnUVO/LfFGOvQ97bLfcf4yDFPzeq"
+        }
+      ]
+    },
+    "air-traffic-weather-and-navigation-systems": {
+      "students": [
+        {
+          "id": "4L2LWB",
+          "course": "air-traffic-weather-and-navigation-systems",
+          "expires": "2036-12-20T04:09:30.023Z",
+          "iterations": 600000,
+          "salt": "WlOLIW/9RYnnGoQAlQzgQw==",
+          "iv": "TyDhadrxsey9RGzl",
+          "wrappedKey": "9beeAOVegt3USecHFHyGdLkFWCsA9StZVqoVzu5aVYgtjukGlSNhBdHs/PA0xrW8"
+        }
+      ]
+    },
+    "spacecraft-satellites-and-mission-operations": {
+      "students": [
+        {
+          "id": "7YTDRQ",
+          "course": "spacecraft-satellites-and-mission-operations",
+          "expires": "2036-12-20T04:09:30.270Z",
+          "iterations": 600000,
+          "salt": "yQOGDUul+1wL3ei7mu6LLA==",
+          "iv": "Jthu0YoRwouYzFfV",
+          "wrappedKey": "O3vRp4Yl4ZcQQrObO5XX3USLrc4sTsPAUNdYDgkBRH+oZl/n7RlYcOlTuScsYHQM"
+        }
+      ]
+    },
+    "aviation-and-space-capstone": {
+      "students": [
+        {
+          "id": "RUXMB4",
+          "course": "aviation-and-space-capstone",
+          "expires": "2036-12-20T04:09:30.507Z",
+          "iterations": 600000,
+          "salt": "C3AB3225FwO3TI4uDmcwtA==",
+          "iv": "6Ng9/b/5e9jkwLxJ",
+          "wrappedKey": "W7UHsiS+XM+rKozD2Xu5e9XGfjMfoqC2ZbxGwIeVpsnAnD+rlhbH2ILggbUV9Q5a"
+        }
+      ]
+    },
+    "digital-film-foundations": {
+      "students": [
+        {
+          "id": "6VY7GT",
+          "course": "digital-film-foundations",
+          "expires": "2036-12-20T04:09:30.763Z",
+          "iterations": 600000,
+          "salt": "dWbjo74FJ4NCdqvxrUggJw==",
+          "iv": "AUXZ3K49WNHKkkvH",
+          "wrappedKey": "zC+HEEf6sfou1vRo9/xnf+0cnWD5nOd5nP3wG02ifzDsHkTLGpCeDWhxzRx3dI6n"
+        }
+      ]
+    },
+    "camera-lighting-and-cinematography": {
+      "students": [
+        {
+          "id": "JQ7C45",
+          "course": "camera-lighting-and-cinematography",
+          "expires": "2036-12-20T04:09:31.005Z",
+          "iterations": 600000,
+          "salt": "jmPPNhxjH4ZOHnCwmLJBqw==",
+          "iv": "jxGgWFG0KUrLSAJc",
+          "wrappedKey": "ZOSenj5iQgbzNCK4El19jm1lcFesKVd4UoaL6HQONMyMHDoAValmqnVz5hNtsfC7"
+        }
+      ]
+    },
+    "editing-and-post-production": {
+      "students": [
+        {
+          "id": "4KBP57",
+          "course": "editing-and-post-production",
+          "expires": "2036-12-20T04:09:31.251Z",
+          "iterations": 600000,
+          "salt": "Y0vEHsv8zgpME1viS8MDZQ==",
+          "iv": "7WVo1l5/DbHV+JUM",
+          "wrappedKey": "o73wIUxiWQptSNbvrXr/20VPPHJJCzmGl5+asXfnIptVBn+a00ccH/p1aq5QKFYe"
+        }
+      ]
+    },
+    "color-vfx-and-motion-graphics": {
+      "students": [
+        {
+          "id": "HLWNH3",
+          "course": "color-vfx-and-motion-graphics",
+          "expires": "2036-12-20T04:09:31.492Z",
+          "iterations": 600000,
+          "salt": "EzUZeATGBqzi1v41raBagw==",
+          "iv": "sOiw0hfvvqqZezj7",
+          "wrappedKey": "w3yuz2/EYHacB5WX4aAmEW01YV1YJIsSMqEqQS6r9ADEm7u7sm1gWocC45Zg1kGO"
+        }
+      ]
+    },
+    "sound-streaming-and-distribution": {
+      "students": [
+        {
+          "id": "EDHJKJ",
+          "course": "sound-streaming-and-distribution",
+          "expires": "2036-12-20T04:09:31.732Z",
+          "iterations": 600000,
+          "salt": "nzd2J+ma219jR5cWCt/+Og==",
+          "iv": "My2NWZs/D5O8PrPr",
+          "wrappedKey": "Z6UbGvweeNnIjNeF8pFW9g8D36JTmYCWOSTvmUsQXSymVHkChYoO0lje76V0XovY"
+        }
+      ]
+    },
+    "film-production-capstone": {
+      "students": [
+        {
+          "id": "Y62ST5",
+          "course": "film-production-capstone",
+          "expires": "2036-12-20T04:09:31.967Z",
+          "iterations": 600000,
+          "salt": "zvsY++C7lUVb1eWGWcYohw==",
+          "iv": "OIIz5vp2TqGhF/bb",
+          "wrappedKey": "iykuGmGx+lzeML4S/hC/EuAYFQbjpQXxDrGcc5GnXy7CC4NZeIGvs1AyTfEtcWwk"
+        }
+      ]
     }
   }
 }

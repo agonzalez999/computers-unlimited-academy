@@ -225,6 +225,36 @@ BO3. Marketing Analytics and Digital Campaigns — $49.99
 BO4. Management, Teams and Operations Systems — $49.99
 BO5. CRM, Sales Pipelines and Customer Data — $44.99
 BO6. Business Operations Capstone: Run the Numbers — $49.99
+MA1. Digital Audio Foundations — $49.99
+MA2. Recording and Microphone Technique — $54.99
+MA3. Mixing and Mastering in the DAW — $54.99
+MA4. Synthesis, Sampling and MIDI — $49.99
+MA5. Live Sound and Streaming Audio — $44.99
+MA6. Music Production Capstone Studio — $54.99
+GD1. Game Design Foundations — $49.99
+GD2. Game Engines and Level Design — $59.99
+GD3. Game Programming and Scripting — $54.99
+GD4. Game Art, Animation and Audio Pipelines — $54.99
+GD5. Multiplayer, Testing and Publishing — $49.99
+GD6. Game Development Capstone — $59.99
+FP1. Digital Fabrication Foundations — $44.99
+FP2. CAD Modeling for Makers — $54.99
+FP3. FDM 3D Printing Mastery — $49.99
+FP4. Resin, CNC and Laser Fabrication — $54.99
+FP5. Materials, Finishing and Quality Control — $49.99
+FP6. Fabrication Capstone Workshop — $54.99
+AS1. Aviation Technology Foundations — $54.99
+AS2. Aircraft Systems and Avionics — $59.99
+AS3. Flight Simulation and Training Technology — $54.99
+AS4. Air Traffic, Weather and Navigation Systems — $59.99
+AS5. Spacecraft, Satellites and Mission Operations — $54.99
+AS6. Aviation and Space Capstone — $59.99
+FV1. Digital Film Foundations — $49.99
+FV2. Camera, Lighting and Cinematography — $54.99
+FV3. Editing and Post-Production — $54.99
+FV4. Color, VFX and Motion Graphics — $49.99
+FV5. Sound, Streaming and Distribution — $44.99
+FV6. Film Production Capstone — $54.99
 
 Course home: https://agonzalez999.github.io/computers-unlimited-academy/
 
