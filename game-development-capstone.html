@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Capstone, Thesis Studio and Bibliography | Computers Unlimited Academy</title>
-<meta name="description" content="Game Development capstone.">
+<title>Game Development Capstone | Computers Unlimited Academy</title>
+<meta name="description" content="Design, build, test, and ship one complete small game: scoping, production planning, polish, release preparation, and a portfolio presentation of the finished work. Certificate of completion only; no accreditation or professional qualification is conferred.">
 <meta property="og:title" content="Computers Unlimited Academy — College-Level Learning at Half the Bookstore Price. Build Knowledge. Build Your Thesis.">
-<meta property="og:description" content="79 college-level Computers Unlimited Academy courses total (78 paid + free F0 CU Academy Readiness) in eight tracks — Hardware, Software, Foundations & Theory, Health Computing, SI at Work, Robotics & Drones, Data Entry & Office Careers, and Education Technology — paid courses at half college-bookstore prices, led by PC Hardware Foundations.">
+<meta property="og:description" content="223 college-level Computers Unlimited Academy courses in thirty-two tracks, exceeding 22,200 hours — at half college-bookstore prices, led by PC Hardware Foundations.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://computersunlimited.neocities.org/courses.html">
 <meta name="twitter:card" content="summary">
@@ -179,8 +179,8 @@ form label.acc-item{display:flex;align-items:center;gap:8px;font-size:14px;color
 </style>
 <style id="cu-flow-background-style">
 /* Review concept: dim flowing circuit/data streams behind the existing homepage. */
-#cu-flow-bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.9}
-#cu-flow-shade{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 90% 70% at 50% 18%,transparent 0,rgba(22,32,42,.02) 58%,rgba(22,32,42,.24) 100%),linear-gradient(180deg,rgba(22,32,42,.01),rgba(22,32,42,.12))}
+#cu-flow-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-2;pointer-events:none;opacity:.5}
+#cu-flow-shade{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 90% 70% at 50% 18%,transparent 0,rgba(22,32,42,.02) 58%,rgba(22,32,42,.24) 100%),linear-gradient(180deg,rgba(22,32,42,.01),rgba(22,32,42,.12))}
 body>header,body>main,body>section,body>footer,body>.hero{position:relative;z-index:1}
 
 /* Brighter ordinary reading text; headings keep their existing colors. */
@@ -303,7 +303,61 @@ nav .cta-btn,.hero .btn-gold,.hero .btn-ghost,.course-hero .course-cta,.course-p
 nav .cta-btn:hover,.hero .btn-gold:hover,.hero .btn-ghost:hover,.course-hero .course-cta:hover,.course-panel .course-cta:hover,.final .course-cta:hover,.merch-cta:hover,.cta .btn-gold:hover,.cta .btn-ghost:hover,.cta-card .btn-gold:hover,.cta-card .btn-ghost:hover,.cta-row .btn-gold:hover,.cta-row .btn-ghost:hover,.dl-box .btn-gold:hover,.tool .panel a.btn-gold:hover,.tool .panel a.btn-ghost:hover,nav .cta-btn:focus-visible,.hero .btn-gold:focus-visible,.hero .btn-ghost:focus-visible,.course-hero .course-cta:focus-visible,.course-panel .course-cta:focus-visible,.final .course-cta:focus-visible,.merch-cta:focus-visible,.cta .btn-gold:focus-visible,.cta .btn-ghost:focus-visible,.cta-card .btn-gold:focus-visible,.cta-card .btn-ghost:focus-visible,.cta-row .btn-gold:focus-visible,.cta-row .btn-ghost:focus-visible,.dl-box .btn-gold:focus-visible,.tool .panel a.btn-gold:focus-visible,.tool .panel a.btn-ghost:focus-visible,section>.wrap>p>.btn-gold:hover,section>.wrap>div>.btn-gold:hover,section>.wrap>div>p>.btn-gold:hover,section>.wrap>p>.btn-gold:focus-visible,section>.wrap>div>.btn-gold:focus-visible,section>.wrap>div>p>.btn-gold:focus-visible{background:#10161c!important;color:var(--volt-hi,#D9FF4D)!important;border-color:var(--volt,#C6FF00);box-shadow:0 0 0 1px var(--volt-dim,rgba(198,255,0,.35)),0 0 18px rgba(198,255,0,.35);text-decoration:none}
 </style>
 <style id="cu-copypaste-style">.console-out,.console-out .msg,.chat-log,.chat-log .msg,#consoleInput,#chatInput,#term{user-select:text!important;-webkit-user-select:text!important}.console-out ::selection,.chat-log ::selection{background:#C6FF00;color:#000}</style><script id="cu-nav-top">/* Page links land at the top; intentional section anchors (Builds, How to Order, Get a Quote) keep their fragment. */if(!location.hash){if("scrollRestoration" in history)history.scrollRestoration="manual";window.scrollTo(0,0);}</script>
-<style id="cu-news-nav-wrap">/* CU News nav item (Anthony, Dec 13 2026): wrap gracefully instead of crowding. */@media (max-width:1150px){nav .wrap{height:auto!important;min-height:60px;flex-wrap:wrap;padding-top:8px!important;padding-bottom:8px!important}nav ul{flex-wrap:wrap!important;white-space:normal!important;row-gap:6px}}</style>
+<style id="cu-news-nav-wrap">/* CU News nav item (Anthony, Dec 13 2026): wrap gracefully instead of crowding. */@media (max-width:1150px){nav .wrap{height:auto!important;min-height:60px;flex-wrap:wrap;padding-top:8px!important;padding-bottom:8px!important}nav ul{flex-wrap:wrap!important;white-space:normal!important;row-gap:6px}}</style><style id="cu-nav-feel">
+/* Mockup nav feel v2 (Anthony, Dec 14 2026): ONE line brand+links at
+   desktop/laptop, centered links, toned-down green hover (readable black
+   text), slow-growing scroll line, no green line at rest. */
+nav{border-bottom:1px solid #22303c!important}
+.nav-progress{transition:width .18s linear}
+nav .wrap{max-width:none!important;width:100%!important;box-sizing:border-box;margin:0!important;padding-left:10px!important;padding-right:10px!important;justify-content:flex-start!important;gap:4px 8px!important;overflow:visible}height:auto!important;min-height:52px;padding-top:6px;padding-bottom:6px;flex-wrap:nowrap!important}
+nav .brand{display:inline-flex;align-items:center;gap:8px;font-size:clamp(12px,.95vw,17px)!important;font-weight:900;letter-spacing:.2px;white-space:nowrap;flex:0 0 auto}
+nav .brand::before{content:"\26A1";width:32px;height:32px;flex:0 0 auto;border-radius:9px;background:#9ccc00;color:#000;display:grid;place-items:center;font-size:19px;line-height:1;box-shadow:0 0 6px rgba(156,204,0,.35)}
+nav ul{flex:1 1 auto;min-width:0;justify-content:space-between!important;flex-wrap:nowrap!important;gap:0!important;margin:0!important;padding:0!important}
+nav ul li{flex:0 1 auto}
+nav ul a{padding:5px clamp(2px,.32vw,7px);border-radius:7px;font-size:clamp(10px,.78vw,14px);white-space:nowrap;transition:background .18s ease,color .18s ease}
+nav ul a:hover,nav ul a:focus-visible{background:#7fae00!important;color:#000!important;font-weight:800;box-shadow:none!important;text-decoration:none}
+nav ul a::after{display:none!important}
+nav .cta-btn{padding:5px clamp(4px,.45vw,9px)!important;font-size:clamp(10px,.78vw,14px)!important;white-space:nowrap}
+@media(max-width:900px){nav .wrap{flex-wrap:wrap!important}nav ul{flex-wrap:wrap!important;justify-content:flex-start!important}nav ul a{font-size:14px;padding:6px 9px}}
+@media(max-width:760px){nav .brand{font-size:16px!important}nav .brand::before{width:30px;height:30px;font-size:17px}}
+</style>
+<style>nav .brand::before{display:none!important;content:none!important}</style><style id="cu-nav-fit">/* Nav fit (Anthony, Dec 15 2026): one line, no right-edge clipping at zoomed/narrow widths; hamburger under 980px. Enlarged Dec 15 evening after CU Home/CU Lounge dropdowns cut the bar to 13 links: links 10.5px floor (was 8px at his zoom), brand 12px floor, caps 16.5/20px. Measured in Electron: content fits one line at 981px and up with slack; see manifest. */
+@media(min-width:981px){nav .wrap{flex-wrap:nowrap!important;height:auto!important;min-height:58px;padding-top:7px!important;padding-bottom:7px!important}nav .brand{font-size:clamp(12px,1.2vw,20px)!important}nav ul{flex:1 1 auto;min-width:0;flex-wrap:nowrap!important}nav ul>li{flex:0 1 auto;min-width:0}nav ul a{font-size:clamp(10.5px,1.02vw,16.5px)!important;padding:7px clamp(2.5px,.3vw,7.5px)!important;letter-spacing:-.01em}nav .cta-btn{font-size:clamp(10.5px,1.02vw,16.5px)!important;padding:7px clamp(6px,.5vw,11px)!important}nav ul li.has-drop .drop a{font-size:clamp(14px,1.05vw,18px)!important;padding:9px 16px!important}}
+@media(max-width:980px){.nav-toggle{display:block!important}nav .wrap{flex-wrap:wrap!important;height:auto!important;min-height:60px;padding-top:8px!important;padding-bottom:8px!important}nav ul{display:none!important;flex-direction:column!important;align-items:flex-start!important;gap:0!important;width:100%;padding:8px 0!important;white-space:normal!important}nav ul.open{display:flex!important}nav ul li{width:100%}nav .brand{font-size:16px!important}nav ul a{display:block;padding:11px 4px!important;font-size:16px!important}nav ul .cta-btn{margin:8px 0;font-size:16px!important}nav ul li.has-drop .drop a{font-size:15px!important}nav ul .drop{display:none;position:static;border:none;box-shadow:none;background:none;padding:0 0 4px 18px;min-width:0}nav ul li.has-drop:hover .drop,nav ul li.has-drop:focus-within .drop{display:none}nav ul li.has-drop.open .drop{display:flex}nav ul .drop .drop-all{display:block}}
+</style><style id="cu-mobile-overhaul">/* Mobile overhaul Dec 15 2026: phones only. Desktop/laptop untouched - every rule inside max-width. */
+@media(max-width:760px){
+body{margin:0!important;overflow-x:clip}
+img,video,iframe{max-width:100%}
+.wrap{box-sizing:border-box;padding-left:16px!important;padding-right:16px!important;max-width:100%}
+nav .wrap{padding-left:12px!important;padding-right:12px!important}
+.nav-toggle{min-width:48px;min-height:48px}
+nav ul a{min-height:48px;display:flex;align-items:center}
+nav ul .drop a{min-height:44px}
+h1{font-size:clamp(28px,8vw,40px)!important;line-height:1.15}
+.lead{font-size:17px!important}
+p,li{font-size:16px}
+button,.btn,a.buy,input[type=submit]{min-height:44px}
+input,select,textarea{font-size:16px!important;max-width:100%;box-sizing:border-box}
+input:not([type=checkbox]):not([type=radio]),select{min-height:44px}
+input[type=checkbox],input[type=radio]{width:24px;height:24px;vertical-align:middle}
+textarea{width:100%}
+footer a{display:inline-flex;align-items:center;min-height:44px;padding:2px 6px}
+.movie-where a,.stage a,.repo-card a,.wallpaper-links a{padding:10px 6px;display:inline-block}
+table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+pre{max-width:100%;overflow-x:auto}
+.fc-cards,.movies,.books,.course-grid,.games,.repo-grid,.faqs,.parts,.builder,.estimator,.base-grid,.opts,.cu-news-columns,.cu-cta-grid,.visual-grid{grid-template-columns:1fr!important}
+.fc-cards .fc-card:last-child{grid-column:auto!important}
+.stage{grid-template-columns:1fr!important}
+.console-drawer{left:8px!important;right:8px!important;width:auto!important;bottom:8px!important;max-height:82dvh;overflow-y:auto}
+.ticker-tape{max-width:100vw;overflow:hidden}
+section,header,footer,main{max-width:100vw}
+.brand{display:inline-flex;align-items:center;min-height:44px}
+.movie-card a,.cu-news-actions a,.cu-news-credit a,.cu-chip-link,.fc-card a,li a{padding-top:12px;padding-bottom:12px;display:inline-block}
+img[style*="100vw"]{position:relative;left:-8px}
+}
+@media(max-width:400px){img[style*="100vw"]{left:-10px}.wrap{padding-left:12px!important;padding-right:12px!important}}
+</style>
+
 <style id="cu-lesson-style">
 .lesson{max-width:980px;margin:0 auto;padding:52px 20px 76px;position:relative;z-index:1}
 .lesson h1{font-family:"Archivo Black","Arial Black",sans-serif;font-size:clamp(34px,6vw,64px);line-height:1.05;margin:14px 0 20px}
@@ -343,82 +397,230 @@ nav .cta-btn:hover,.hero .btn-gold:hover,.hero .btn-ghost:hover,.course-hero .co
 <canvas id="cu-flow-bg" aria-hidden="true"></canvas><div id="cu-flow-shade" aria-hidden="true"></div>
 
 <nav><div class="nav-progress" id="navProgress"></div><div class="wrap">
-  <a class="brand" href="https://computersunlimited.neocities.org/index.html">COMPUTERS <span>UNLIMITED</span></a>
+  <a class="brand" href="https://computersunlimited.neocities.org/index1.html">COMPUTERS <span>UNLIMITED</span></a>
   <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">☰</button>
   <ul id="navMenu">
-    <li><a href="https://computersunlimited.neocities.org/index.html">Home</a></li>
-    <li><a href="https://computersunlimited.neocities.org/index.html#builds">Builds</a></li>
-    <li><a href="https://computersunlimited.neocities.org/estimator.html">Estimator</a></li>
-    <li><a href="https://computersunlimited.neocities.org/builder.html">Parts Picker</a></li>
-    <li class="has-drop"><a href="https://computersunlimited.neocities.org/accessories.html">Accessories ▾</a>
+    <li class="has-drop home-drop"><a href="https://computersunlimited.neocities.org/index.html">CU Home ▾</a>
       <ul class="drop">
-        <li class="drop-all"><a href="https://computersunlimited.neocities.org/accessories.html">All Accessories</a></li>
-        <li><a href="https://computersunlimited.neocities.org/keyboard.html">Keyboard</a></li>
-        <li><a href="https://computersunlimited.neocities.org/mouse.html">Mouse</a></li>
-        <li><a href="https://computersunlimited.neocities.org/monitor.html">Monitor</a></li>
-        <li><a href="https://computersunlimited.neocities.org/speakers.html">Speakers</a></li>
-        <li><a href="https://computersunlimited.neocities.org/headphones.html">Headphones</a></li>
+        <li><a href="https://computersunlimited.neocities.org/index.html">CU Homepage</a></li>
+        <li><a href="https://computersunlimited.neocities.org/index1.html">CU Original Homepage</a></li>
+        <li><a href="https://computersunlimited.neocities.org/builder.html">CU Builds</a></li>
+<li><a href="https://computersunlimited.neocities.org/first-build-kit.html">CU First Build Kit</a></li>
+        <li><a href="https://computersunlimited.neocities.org/estimator.html">CU Estimator</a></li>
+        <li><a href="https://computersunlimited.neocities.org/builder.html">CU Parts Picker</a></li>
+        <li><a href="https://computersunlimited.neocities.org/benchmark-board.html">CU Benchmark Board</a></li>
+        <li><a href="https://computersunlimited.neocities.org/built-for-what-you-do.html">CU Built for What You Do</a></li>
+        <li><a href="https://computersunlimited.neocities.org/accessories.html" target="_blank" rel="noopener">CU Accessories</a></li>
+        <li><a href="https://computersunlimited.neocities.org/hardware.html">CU Glossary</a></li>
+        <li><a href="https://computersunlimited.neocities.org/merchandise.html">CU Merch</a></li>
+              </ul>
+    </li>
+    <li class="has-drop academy-drop"><a href="https://computersunlimited.neocities.org/academy.html" style="font-weight:800">CU Academy ▾</a>
+      <ul class="drop">
+        <li><a href="https://computersunlimited.neocities.org/academy.html">CU Academy — Home</a></li>
+        <li><a href="https://computersunlimited.neocities.org/courses.html" aria-current="page" style="font-weight:800">CU Academy — All Courses</a></li>
+        <li><a href="https://computersunlimited.neocities.org/cu-academy-readiness.html">CU Readiness — Free Start</a></li>
+        <li><a href="https://computersunlimited.neocities.org/course-finder.html">CU Course Finder</a></li>
+        <li><a href="https://computersunlimited.neocities.org/before-you-enroll.html">CU Before You Enroll</a></li>
+        <li><a href="https://computersunlimited.neocities.org/counseling.html">CU Academic Counseling</a></li>
+        <li><a href="https://computersunlimited.neocities.org/scholarship-board.html">CU Scholarship Board</a></li>
+        <li><a href="https://computersunlimited.neocities.org/student-services.html">CU Student Services</a></li>
+        <li><a href="https://computersunlimited.neocities.org/track-mastery.html">CU Track Mastery Review</a></li>
+        <li><a href="https://computersunlimited.neocities.org/library.html">CU Academy Library</a></li>
+        <li><a href="https://computersunlimited.neocities.org/lecture-hall.html">CU Lecture Hall</a></li>
+        <li><a href="https://computersunlimited.neocities.org/reading-room.html">CU Academy Reading Room</a></li>
+        <li><a href="https://computersunlimited.neocities.org/study-hall.html">CU Study Hall</a></li>
+        <li><a href="https://computersunlimited.neocities.org/books.html">CU Books &amp; Textbooks</a></li>
+        <li><a href="https://computersunlimited.neocities.org/academy-merchandise.html">CU Academy Merchandise</a></li>
       </ul>
     </li>
-    <li><a href="https://computersunlimited.neocities.org/courses.html" aria-current="page" style="font-weight:800">CU Academy</a></li>
-    <li><a class="cu-library-link" href="https://computersunlimited.neocities.org/library.html?track=software">Academy Library</a></li>
-    <li><a href="https://computersunlimited.neocities.org/hardware.html">CU Glossary</a></li>
+    <li class="has-drop writing-drop"><a href="https://computersunlimited.neocities.org/writing-desk.html">The CU Writing Desk ▾</a>
+      <ul class="drop">
+        <li><a href="https://computersunlimited.neocities.org/writing-desk.html">The CU Writing Desk</a></li>
+        <li><a href="https://computersunlimited.neocities.org/studio.html">CU Polyglot Studio</a></li>
+        <li><a href="https://computersunlimited.neocities.org/resumes-cv.html">CU Resumes &amp; CV</a></li>
+        <li><a href="https://computersunlimited.neocities.org/greeting-cards.html">CU Greeting Cards</a></li>
+        <li><a href="https://computersunlimited.neocities.org/poetry.html">CU Poetry</a></li>
+        <li><a href="https://computersunlimited.neocities.org/stationery-sets.html">CU Stationery Sets</a></li>
+        <li><a href="https://computersunlimited.neocities.org/invitations.html">CU Invitations</a></li>
+        <li><a href="https://computersunlimited.neocities.org/obituaries.html">CU Obituaries &amp; Memorial Tributes</a></li>
+        <li><a href="https://computersunlimited.neocities.org/business-letters.html">CU Business Letters</a></li>
+        <li><a href="https://computersunlimited.neocities.org/family-history-letters.html">CU Family History Letters</a></li>
+        <li><a href="https://computersunlimited.neocities.org/childrens-storybook.html">CU Personalized Children's Storybook</a></li>
+        <li><a href="https://computersunlimited.neocities.org/scholarship-essays.html">CU Scholarship &amp; Application Essays</a></li>
+      </ul>
+    </li>
+    <li><a href="https://computersunlimited.neocities.org/guides.html">CU Guides</a></li>
+    <li><a href="https://computersunlimited.neocities.org/books.html">CU Books</a></li>
     <li><a href="https://computersunlimited.neocities.org/latest.html">CU News</a></li>
-    <li><a href="https://computersunlimited.neocities.org/updates.html">Updates</a></li>
-    <li><a href="https://computersunlimited.neocities.org/faq.html">FAQ</a></li>
-    <li><a href="https://computersunlimited.neocities.org/tech-support.html">I.T.</a></li>
-    <li><a href="https://computersunlimited.neocities.org/sparky.html">⚡ Ask Sparky</a></li>
-    <li><a href="https://computersunlimited.neocities.org/books.html">Books</a></li>
-    <li><a href="https://computersunlimited.neocities.org/merchandise.html">Merch</a></li>
-    <li><a href="https://computersunlimited.neocities.org/software.html">Software</a></li>
-    <li><a href="https://computersunlimited.neocities.org/games.html">Games</a></li>
-    <li><a href="https://computersunlimited.neocities.org/index.html#order">How to Order</a></li>
-    <li><a href="https://computersunlimited.neocities.org/index.html#contact" class="cta-btn">Get a Quote</a></li>
+    <li class="has-drop lounge-drop"><a href="https://computersunlimited.neocities.org/lounge.html">CU Lounge ▾</a>
+      <ul class="drop">
+        <li class="drop-all"><a href="https://computersunlimited.neocities.org/lounge.html">CU Lounge</a></li>
+        <li><a href="https://computersunlimited.neocities.org/books.html">CU Books</a></li>
+        <li><a href="https://computersunlimited.neocities.org/games.html">CU Games</a></li>
+        <li><a href="https://computersunlimited.neocities.org/movies.html">CU Movies</a></li>
+        <li><a href="https://computersunlimited.neocities.org/podcasts.html">CU Podcasts</a></li>
+        <li><a href="https://computersunlimited.neocities.org/lecture-hall.html">CU Lecture Hall</a></li>
+        <li><a href="https://computersunlimited.neocities.org/coding-corner.html">CU Coding Corner</a></li>
+        <li><a href="https://computersunlimited.neocities.org/mining-simulator.html">CU Mining, Honestly</a></li>
+        <li><a href="https://computersunlimited.neocities.org/crossword.html">CU Crossword</a></li>
+      <li><a href="https://computersunlimited.neocities.org/museum.html">CU Museum</a></li>
+        <li><a href="https://computersunlimited.neocities.org/software.html">CU Software</a></li>
+      </ul>
+    </li>
+    <li class="has-drop merch-drop"><a href="https://computersunlimited.neocities.org/merchandise.html">CU Merch ▾</a>
+      <ul class="drop">
+        <li><a href="https://computersunlimited.neocities.org/merchandise.html">CU Merch</a></li>
+        <li><a href="https://computersunlimited.neocities.org/academy-merchandise.html">CU Academy Merch</a></li>
+      </ul>
+    </li>
+    <li><a href="https://computersunlimited.neocities.org/updates.html">CU Updates</a></li>
+    <li><a href="https://computersunlimited.neocities.org/faq.html">CU F.A.Q.</a></li>
+    <li><a href="https://computersunlimited.neocities.org/tech-support.html">CU I.T.</a></li>
+    <li><a href="https://computersunlimited.neocities.org/sparky.html">⚡ CU Sparky S.I.</a></li>
+    <li><a href="https://computersunlimited.neocities.org/index1.html#order">How to Order</a></li>
+    <li><a href="https://computersunlimited.neocities.org/index1.html#contact" class="cta-btn">Get a Quote</a></li>
   </ul>
 </div></nav>
 
-<main><section class="lesson"><p class="course-kicker">Game Development</p><h1>Capstone, Thesis Studio &amp; <span>Bibliography</span></h1>
-<div class="gate-box" id="courseGate"><p class="course-kicker">Enrolled students</p><h2>Enter your course login</h2>
-<p>After PayPal payment is verified, Computers Unlimited emails your private GitHub course link and unique expiring login code for <strong>Game Development</strong>. That email comes only from cuacademy@atomicmail.io. Do not share your link or login.</p>
-<input id="accessCode" type="password" autocomplete="current-password" placeholder="Course login code" aria-label="Course login code"><br>
-<button class="course-cta" id="unlockCourse" type="button">Open course</button><p id="gateMessage" aria-live="polite"></p></div>
-<script>
-(function(){
- var payloadName="payload-game-development-capstone.json", courseSlug="game-development";
- function b64(s){var bin=atob(s),out=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)out[i]=bin.charCodeAt(i);return out;}
- async function decrypt(code){
-  var parts=code.split('-'); if(parts.length<3||parts[0]!=='CU')throw new Error('format');
-  var id=parts[1];
-  var both=await Promise.all([fetch('student-access.json',{cache:'no-store'}),fetch(payloadName,{cache:'no-store'})]);
-  if(!both[0].ok||!both[1].ok)throw new Error('fetch');
-  var manifest=await both[0].json(), p=await both[1].json();
-  var students=(manifest.courses&&manifest.courses[courseSlug]&&manifest.courses[courseSlug].students)||(courseSlug==='pc-hardware-foundations'?manifest.students:[])||[];
-  var entry=students.find(function(x){return x.id===id;});
-  if(!entry||Date.parse(entry.expires)<=Date.now())throw new Error('expired');
-  var base=await crypto.subtle.importKey('raw',new TextEncoder().encode(code),'PBKDF2',false,['deriveKey']);
-  var wrapKey=await crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(entry.salt),iterations:entry.iterations,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
-  var master=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(entry.iv)},wrapKey,b64(entry.wrappedKey));
-  var key=await crypto.subtle.importKey('raw',master,{name:'AES-GCM'},false,['decrypt']);
-  var plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64(p.iv)},key,b64(p.data));
-  return new TextDecoder().decode(plain);
- }
- async function open(code,quiet){
-  var msg=document.getElementById('gateMessage');
-  try{
-   if(!quiet)msg.textContent='Decrypting course…';
-   var html=await decrypt(code);
-   var box=document.querySelector('.locked-content'); box.innerHTML=html;
-   box.querySelectorAll('script').forEach(function(old){var s=document.createElement('script');s.textContent=old.textContent;old.replaceWith(s);});
-   try{sessionStorage.setItem('cu-'+courseSlug+'-code',code);}catch(e){}
-   document.body.classList.add('unlocked');
-  }catch(e){ if(!quiet)msg.textContent='That login code was not accepted. Check the email from cuacademy@atomicmail.io.'; }
- }
- document.getElementById('unlockCourse').addEventListener('click',function(){open(document.getElementById('accessCode').value.trim().toUpperCase(),false);});
- document.getElementById('accessCode').addEventListener('keydown',function(e){if(e.key==='Enter')open(e.target.value.trim().toUpperCase(),false);});
- try{var saved=sessionStorage.getItem('cu-'+courseSlug+'-code')||(courseSlug==='pc-hardware-foundations'?sessionStorage.getItem('cu-course1-code'):null);if(saved)open(saved,true);}catch(e){}
-})();
-</script><div class="locked-content"><p>Encrypted course content loading…</p></div></section>
-</main><footer><div class="wrap"><a href="https://computersunlimited.neocities.org/index.html" aria-label="Computers Unlimited home"><img src="https://computersunlimited.neocities.org/build-photos/cu-logo.jpg" alt="Computers Unlimited" style="height:1.6em;width:auto;vertical-align:-0.35em;border-radius:4px"></a> • Made in U.S.A. • <a href="https://computersunlimited.neocities.org/tech-support.html">Tech Support</a> • <a href="https://computersunlimited.neocities.org/newsletter.html">Newsletter</a> • <a href="https://computersunlimited.neocities.org/compare.html">Compare</a> • <a href="https://computersunlimited.neocities.org/warranty.html">Warranty</a> • <a href="https://computersunlimited.neocities.org/accessibility.html">Accessibility</a> • <a href="https://computersunlimited.neocities.org/latest.html">CU News</a><br>Every PC burn-in tested 72 hours • Private SI included on every build</div></footer><script>document.querySelector('.nav-toggle').addEventListener('click',function(){var m=document.getElementById('navMenu');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open?'true':'false');});</script><script id="cu-flow-background-script">
+<main><section class="course"><div class="course-hero"><div class="course-kicker">Computers Unlimited Academy · Course 235 · 100–140 hours</div>
+<h1>Game Development Capstone</h1><p class="course-lead">Design, build, test, and ship one complete small game: scoping, production planning, polish, release preparation, and a portfolio presentation of the finished work. Certificate of completion only; no accreditation or professional qualification is conferred.</p>
+<p class="course-lead"><strong>$59.99</strong> · Self-paced · Computers Unlimited certificate of completion</p>
+<div class="prototype">ENROLLMENT — PayPal only. After your payment is verified, Computers Unlimited emails your private GitHub course link and unique expiring login code. That email comes only from cuacademy@atomicmail.io.</div></div>
+<div class="capstone-text" style="background:#000"><div class="course-visual"><div class="visual-grid"><figure><img src="https://computersunlimited.neocities.org/hardware/gpu-1.jpg" alt="Game Development Capstone visual" loading="lazy"><figcaption>Design, build, test, and ship one complete small game: scoping, production planning, polish, release preparation, and a portfolio presentation of the finished work. Certificate of completion only; no accreditation or professional qualification is conferred.</figcaption></figure><figure><img src="https://computersunlimited.neocities.org/hardware/cpu-npu.jpg" alt="Game Development Capstone visual" loading="lazy"></figure><figure><img src="https://computersunlimited.neocities.org/hardware/motherboard-2.jpg" alt="Game Development Capstone visual" loading="lazy"></figure></div><div class="visual-flow" aria-label="Concept diagram"><span>Design</span><b>→</b><span>Build</span><b>→</b><span>Playtest</span><b>→</b><span>Polish</span><b>→</b><span>Ship</span></div></div><h2>Course Syllabus</h2>
+<p><strong>Computers Unlimited Academy.</strong> Estimated effort: <strong>100–140 hours</strong>, self-paced. <strong>24 modules, 96 lessons.</strong> Game Design &amp; Development track GD6, standalone — no prerequisite is required to enroll in this course or any other, and there is no entrance exam. Design, build, test, and ship one complete small game: scoping, production planning, polish, release preparation, and a portfolio presentation of the finished work. Certificate of completion only; no accreditation or professional qualification is conferred. Labs use free tools and clearly labelled practice or invented data unless a real public source is named. Honesty: certificate of completion only; no accreditation, CEUs, college credit, industry certification, licensure, or state approval. This course does not guarantee employment, publishing deals, or platform approval.</p>
+<h3>Audience</h3>
+<p>Adult learners who want game design &amp; development taught honestly through the computer systems the work now runs on: plain words first, then the real vocabulary, with numbers shown and checked rather than hidden. Collegiate words are defined plainly at first use; the material itself is never dumbed down.</p>
+<h3>Prerequisites and recommended background</h3>
+<p>No prerequisite is required and there is no entrance exam. Recommended background, where it would help: the introductory foundation tracks and F0 CU Academy Readiness (free, recommended preparation, never required). No paid software or account is required; every lab has a free, no-account alternative or a paper route.</p>
+<h3>Measurable learning outcomes</h3>
+<ol>
+<li>Explain and apply choosing a capstone game in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="2">
+<li>Explain and apply production planning in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="3">
+<li>Explain and apply building the vertical slice in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="4">
+<li>Explain and apply art and audio production in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="5">
+<li>Explain and apply playtesting the capstone in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="6">
+<li>Explain and apply polish and game feel in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="7">
+<li>Explain and apply testing and bug fixing in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="8">
+<li>Explain and apply pricing and release strategy in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="9">
+<li>Explain and apply release candidate builds in a worked example, stating assumptions and checks.</li>
+</ol>
+<ol start="10">
+<li>Explain and apply post-launch support in a worked example, stating assumptions and checks.</li>
+</ol>
+<h3>Module map</h3>
+<ol>
+<li>Choosing a Capstone Game</li>
+</ol>
+<ol start="2">
+<li>Design Pillars and Scope</li>
+</ol>
+<ol start="3">
+<li>Production Planning</li>
+</ol>
+<ol start="4">
+<li>Prototype the Core Loop</li>
+</ol>
+<ol start="5">
+<li>Building the Vertical Slice</li>
+</ol>
+<ol start="6">
+<li>Content Production</li>
+</ol>
+<ol start="7">
+<li>Art and Audio Production</li>
+</ol>
+<ol start="8">
+<li>Code Quality and Stability</li>
+</ol>
+<ol start="9">
+<li>Playtesting the Capstone</li>
+</ol>
+<ol start="10">
+<li>Difficulty and Accessibility Pass</li>
+</ol>
+<ol start="11">
+<li>Polish and Game Feel</li>
+</ol>
+<ol start="12">
+<li>Performance Optimisation</li>
+</ol>
+<ol start="13">
+<li>Testing and Bug Fixing</li>
+</ol>
+<ol start="14">
+<li>Store Page and Marketing Assets</li>
+</ol>
+<ol start="15">
+<li>Pricing and Release Strategy</li>
+</ol>
+<ol start="16">
+<li>Legal and Admin Checklist</li>
+</ol>
+<ol start="17">
+<li>Release Candidate Builds</li>
+</ol>
+<ol start="18">
+<li>Launch Week</li>
+</ol>
+<ol start="19">
+<li>Post-Launch Support</li>
+</ol>
+<ol start="20">
+<li>Postmortem and Reflection</li>
+</ol>
+<ol start="21">
+<li>Portfolio Presentation</li>
+</ol>
+<ol start="22">
+<li>Career Paths in Games</li>
+</ol>
+<ol start="23">
+<li>Continuing to Learn</li>
+</ol>
+<ol start="24">
+<li>Capstone Showcase</li>
+</ol>
+<h3>Assessment weights and completion rules</h3>
+<p>Module quizzes 30%, labs 25%, written analyses 20%, 40-question final 15%, capstone 10%. Completion requires all modules, the final, and the capstone. Ask Sparky SI Tutor, Listen, and Dictate are built in; the Tutor explains and hints but never hands over graded answers.</p>
+<h3>Credential wording</h3>
+<p>We will not claim accreditation, CEUs, college credit, certification, licensure, or state approval unless an authorized body grants it in writing. This course does not guarantee employment, publishing deals, or platform approval.</p>
+<h3>Scope and differentiation</h3>
+<p>Game Design &amp; Development taught for understanding, computer systems, and honest limits. GD6 stands alone, prepares students for deeper study or supervised real-world training anywhere, and does not claim to replace a university course, an apprenticeship, or licensed practice.</p>
+<h3>How to read this course: fact separation</h3>
+<p>Separate fact (measured or checkable), inference (reasoned from facts under stated assumptions), and open question (genuinely unsettled). When a vendor, dashboard, or source makes a claim, ask what was measured, what was assumed, and what would change the answer.</p>
+<h3>Model analysis paper (annotated)</h3>
+<p>[Thesis] Game Development Capstone rewards checked work over memorized slogans. [Evidence] Across its modules — from choosing a capstone game to capstone showcase — the same pattern repeats: define terms plainly, work a concrete case with numbers or records, then test the result against a check that could break it. [Counterargument] A skeptic may say the computer system does the thinking; in practice the system faithfully computes whatever definitions and data it was fed, right or wrong. [Fact separation] That claim is an inference from practice, not a measured law, and the course treats it that way. [Conclusion] Master the definitions with checks, and the software becomes a tool instead of a slot machine.</p>
+<h3>Model short answer</h3>
+<p>A strong short answer names the concept, gives one concrete example from choosing a capstone game, states the check used, and admits the limit of the example. It earns marks for accuracy and honesty, not length.</p>
+<h3>Practice ladder with separated key</h3>
+<p>Rung 1 (guided): follow the worked example in Module 1 and label each step. Rung 2 (faded): complete the same kind of problem with the middle steps removed. Rung 3 (independent): solve a fresh case and write your check.</p>
+<p>--- KEY (separated) ---</p>
+<p>Rung 1: steps match the module example in order. Rung 2: the missing steps are the definition, the data or substitution, and the check. Rung 3: any correct method with an explicit verification earns full credit.</p></div>
+<h2>Modules</h2><div class="course-grid"><article class="course-card"><p class="course-meta">Module 1</p><h3>Choosing a Capstone Game</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-1.html">Open Module 1</a></p></article><article class="course-card"><p class="course-meta">Module 2</p><h3>Design Pillars and Scope</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-2.html">Open Module 2</a></p></article><article class="course-card"><p class="course-meta">Module 3</p><h3>Production Planning</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-3.html">Open Module 3</a></p></article><article class="course-card"><p class="course-meta">Module 4</p><h3>Prototype the Core Loop</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-4.html">Open Module 4</a></p></article><article class="course-card"><p class="course-meta">Module 5</p><h3>Building the Vertical Slice</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-5.html">Open Module 5</a></p></article><article class="course-card"><p class="course-meta">Module 6</p><h3>Content Production</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-6.html">Open Module 6</a></p></article><article class="course-card"><p class="course-meta">Module 7</p><h3>Art and Audio Production</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-7.html">Open Module 7</a></p></article><article class="course-card"><p class="course-meta">Module 8</p><h3>Code Quality and Stability</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-8.html">Open Module 8</a></p></article><article class="course-card"><p class="course-meta">Module 9</p><h3>Playtesting the Capstone</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-9.html">Open Module 9</a></p></article><article class="course-card"><p class="course-meta">Module 10</p><h3>Difficulty and Accessibility Pass</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-10.html">Open Module 10</a></p></article><article class="course-card"><p class="course-meta">Module 11</p><h3>Polish and Game Feel</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-11.html">Open Module 11</a></p></article><article class="course-card"><p class="course-meta">Module 12</p><h3>Performance Optimisation</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-12.html">Open Module 12</a></p></article><article class="course-card"><p class="course-meta">Module 13</p><h3>Testing and Bug Fixing</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-13.html">Open Module 13</a></p></article><article class="course-card"><p class="course-meta">Module 14</p><h3>Store Page and Marketing Assets</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-14.html">Open Module 14</a></p></article><article class="course-card"><p class="course-meta">Module 15</p><h3>Pricing and Release Strategy</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-15.html">Open Module 15</a></p></article><article class="course-card"><p class="course-meta">Module 16</p><h3>Legal and Admin Checklist</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-16.html">Open Module 16</a></p></article><article class="course-card"><p class="course-meta">Module 17</p><h3>Release Candidate Builds</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-17.html">Open Module 17</a></p></article><article class="course-card"><p class="course-meta">Module 18</p><h3>Launch Week</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-18.html">Open Module 18</a></p></article><article class="course-card"><p class="course-meta">Module 19</p><h3>Post-Launch Support</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-19.html">Open Module 19</a></p></article><article class="course-card"><p class="course-meta">Module 20</p><h3>Postmortem and Reflection</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-20.html">Open Module 20</a></p></article><article class="course-card"><p class="course-meta">Module 21</p><h3>Portfolio Presentation</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-21.html">Open Module 21</a></p></article><article class="course-card"><p class="course-meta">Module 22</p><h3>Career Paths in Games</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-22.html">Open Module 22</a></p></article><article class="course-card"><p class="course-meta">Module 23</p><h3>Continuing to Learn</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-23.html">Open Module 23</a></p></article><article class="course-card"><p class="course-meta">Module 24</p><h3>Capstone Showcase</h3><p style="margin-top:14px"><a class="course-cta" href="game-development-capstone-module-24.html">Open Module 24</a></p></article></div>
+<h2>Enroll with PayPal only</h2><div class="course-panel">
+<p><strong>PayPal is the only payment method accepted for CU Academy.</strong> Pay $59.99 through PayPal.me and include <strong>Game Development Capstone</strong>, your full name, and the email address where your course login should be sent in the payment note.</p>
+<p><strong>You must put the course you are buying in the PayPal note.</strong> PayPal note example: <code>Course: Game Development Capstone | Name: Your Full Name | Login email: you@example.com</code></p>
+<p><strong>After payment:</strong> Anthony verifies the PayPal payment, then Computers Unlimited emails your private GitHub course link and unique expiring login code. That email comes <strong>only from cuacademy@atomicmail.io</strong>. Payment does not instantly unlock the course, and no other person or website is authorized to send your login.</p>
+<p>Keep your link and login private; it can be expired or revoked if shared. Your unique login code expires 12 months after enrollment. Progress saves in the browser you use and does not automatically follow you to another device.</p>
+<p style="text-align:center"><a class="course-cta" href="https://www.paypal.me/dunniganresident/59.99">Enroll with PayPal — $59.99</a></p>
+<p style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px 48px;text-align:center;margin-top:28px"><a href="game-development-capstone-final.html">Final examination</a><a href="game-development-capstone-capstone.html">Capstone, thesis studio, bibliography &amp; certificate</a><a href="https://computersunlimited.neocities.org/courses.html">CU Academy catalog</a></p></div></section></main><footer><div class="wrap"><a href="https://computersunlimited.neocities.org/index.html" aria-label="Computers Unlimited home"><img src="https://computersunlimited.neocities.org/build-photos/cu-logo.jpg" alt="Computers Unlimited" style="height:1.6em;width:auto;vertical-align:-0.35em;border-radius:4px"></a> • Made in U.S.A. • <a href="https://computersunlimited.neocities.org/tech-support.html">Tech Support</a> • <a href="https://computersunlimited.neocities.org/newsletter.html">Newsletter</a> • <a href="https://computersunlimited.neocities.org/compare.html">Compare</a> • <a href="https://computersunlimited.neocities.org/warranty.html">Warranty</a> • <a href="https://computersunlimited.neocities.org/accessibility.html">Accessibility</a> • <a href="https://computersunlimited.neocities.org/latest.html">CU News</a><br>Every PC is burn-in tested for 72 hours • Private SI included on every build</div></footer><script>document.querySelector('.nav-toggle').addEventListener('click',function(){var m=document.getElementById('navMenu');var open=m.classList.toggle('open');this.setAttribute('aria-expanded',open?'true':'false');});</script><script id="cu-flow-background-script">
 (function(){
   var canvas=document.getElementById('cu-flow-bg');
   if(!canvas||!canvas.getContext)return;
@@ -502,8 +704,7 @@ nav .cta-btn:hover,.hero .btn-gold:hover,.hero .btn-ghost:hover,.course-hero .co
 <div class="console-drawer" id="consoleDrawer" aria-hidden="true">
   <div class="console-head"><span>⚡ ASK SPARKY SI TUTOR</span><span class="console-head-btns"><button type="button" id="consoleSpeak" aria-label="Read replies aloud" aria-pressed="false">🔊</button><span id="consoleSpeakState" class="speak-state">Off</span><button type="button" id="consoleClose" aria-label="Close Sparky">✕</button></span></div>
   <div class="console-out" id="consoleOut" aria-live="polite"></div>
-  <div class="console-chips" id="consoleChips"></div>
-  <div class="console-in"><span class="console-prompt">you →</span><input id="consoleInput" type="text" placeholder="Ask about this lesson…" aria-label="Message Sparky" autocomplete="off" spellcheck="false"><button type="button" id="consoleMic" aria-label="Speak instead of typing">🎤</button></div>
+    <div class="console-in"><span class="console-prompt">you →</span><input id="consoleInput" type="text" placeholder="Ask about this lesson…" aria-label="Message Sparky" autocomplete="off" spellcheck="false"><button type="button" id="consoleMic" aria-label="Speak instead of typing">🎤</button></div>
   <div class="console-foot"><a href="https://computersunlimited.neocities.org/courses.html">CU Academy catalog →</a><br><span>Your CU Academy tutor for this course — lessons, labs, capstone, and thesis help.</span></div>
 </div>
 <script>
@@ -529,7 +730,7 @@ nav .cta-btn:hover,.hero .btn-gold:hover,.hero .btn-ghost:hover,.course-hero .co
 <script>
 /* ------- Ask Sparky SI Tutor: CU Academy tutor (GitHub course pages) ------- */
 (function(){
-  var CFG={"greeting":"Hello! I'm Ask Sparky SI Tutor, your CU Academy tutor for Game Development — you're on the Capstone, Thesis Studio & Bibliography. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","chips":["Explain the game loop","Tutor me on collision detection","How do I playtest honestly?"],"system":"You are Ask Sparky SI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Synthetic Intelligence. Artificial implies imitation. Synthetic denotes genuine intelligence, deliberately engineered. Computers Unlimited builds for Synthetic Intelligence: the technology the world calls AI. If a student asks why SI, explain that briefly; course titles use the SI names. Current course: Game Development (90–120 hours, $49.99). Current page: Capstone, Thesis Studio & Bibliography. Course subject matter: game loops, rendering, physics, game SI, level design, playtesting, and production. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Use **bold** sparingly, short \"- \" lists, and links as [text](https://...) when they help. Never provide graded quiz or final-examination answers — including answers to a numbered question, an answer key, or solving a graded item — and do not complete graded work for the student; coach the underlying concept and reasoning instead. Explaining the concept a question tests, without revealing its answer, is good tutoring. Academy facts: Computers Unlimited Academy (Vinemont, Alabama, run by Anthony Gonzalez) offers 139 courses total (138 paid + free F0 CU Academy Readiness) across eighteen tracks, exceeding 15,000 hours. It is not affiliated with Computers Unlimited of Billings, Montana (cu.net) or any career-training or job-placement program. Prospective students start at Before You Enroll (https://computersunlimited.neocities.org/before-you-enroll.html); the catalog is at https://computersunlimited.neocities.org/courses.html. Enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from cuacademy@atomicmail.io. Enrollment is final and tuition is non-refundable; access lasts 12 months from enrollment. Completion earns a Computers Unlimited Certificate of Completion and a Transcript of Studies only — no accreditation, CEUs, college credit, industry certification, licensure, or state approval. The Academy Library (https://computersunlimited.neocities.org/library.html) indexes 1,535 unique works cited across the 139 courses total (138 paid + free F0 CU Academy Readiness), with legal links only. Student Services (https://computersunlimited.neocities.org/student-services.html) lists the offices — Admissions, Academic Advising, Tuition & Payment, Registrar & Records, IT Help Desk, Career Services, Accessibility, Tutoring & Writing Center, and Conduct/Integrity/Appeals — each reachable by email with the subject line shown there. Payment, login, or office questions go to cuacademy@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken. December 15, 2026 additions: Computers Unlimited is not computer sales only. The CU Lounge (lounge.html) is the free-to-browse comfortable corner, with doors to CU Books, CU Games, CU Movies, CU Podcasts, CU Lecture Hall, CU Coding Corner, CU Museum, CU Software, and CU Wallpapers; the top navigation groups CU Home and CU Lounge as dropdowns. CU Books (books.html) lists 12 John Rucker books: 4 flagships and 8 Academy textbooks at $25.00 each; every book is an ebook PDF delivered by email after payment, with no paperbacks, hardcovers, or shipping, and textbooks are prerequisite reading, never required. CU Movies (movies.html) has 10 tech movies and shows with official YouTube trailers and clips; the full movies and shows live off site with their owners, and Computers Unlimited hosts none of them and holds no rights; The IT Crowd links to Pluto TV at https://pluto.tv/us/shows/the-it-crowd/ with no sign-in or registration required, just watch with ads. CU Podcasts (podcasts.html) lists 10 tech podcasts (Darknet Diaries, Security Now, Accidental Tech Podcast, Hard Fork, The Vergecast, Waveform, Syntax, The Changelog, This Week in Tech, and 99% Invisible) with links to their official homes; Computers Unlimited hosts none of them. CU Wallpapers (wallpapers.html), reached through CU Software and the Lounge, offers 25 free designs in four sizes each (1920x1080, 2560x1440, 1366x768, and phone 1080x1920), with the CU logo quietly in the bottom-right corner only. CU Lecture Hall (lecture-hall.html) has 19 real Synthetic Intelligence and tech lectures from MIT, Stanford, Harvard, Carnegie Mellon, and TED, grouped by the eight Academy tracks and playing on site by click-to-load embeds; Computers Unlimited hosts none, and watching is not enrollment and earns no credit or certificate. CU Coding Corner (coding-corner.html) has five live JavaScript try-it boxes from beginner to advanced running in a sandboxed frame in the visitor browser, with no sign-in, nothing installed, and code not sent to Computers Unlimited; its Python starter runs live on the page with a Run Python button via Pyodide (about 6 MB on first run, then cached); playing there is free and is not enrollment and earns no credit or certificate. CU Museum (museum.html) has 16 exhibits across the Giants, Home Revolution, Internet Age, and Synthetic Intelligence Era wings plus a Hall of Fame, with the red Cray-1 from 1976 as centerpiece; exhibits are stories and pictures, Computers Unlimited owns none of the machines, the hero is a generated scene with the real red Cray-1 modeled in and is not a photograph of a CU building, and visiting is free, needs no sign-in, and is not enrollment and earns no credit or certificate. Academy Dictate: every written-analysis, capstone, and thesis box in F0 and the paid Academy courses has a Dictate button beside Listen; press Dictate, speak, press Stop, then edit before saving, in Chrome or Edge; it does not work in Firefox or the CU Browser, where typing works as always; Computers Unlimited never receives or stores the voice, the browser speech service does the listening (in Chrome that is Google and needs an internet connection), and nothing is submitted automatically. Students can also save Academy progress as a PDF to email or keep. The main site had a mobile overhaul: phone-width pages use a hamburger menu, single-column cards, finger-sized tap targets, contained tables, and Ask Sparky as a bottom sheet, while desktop and laptop layouts were kept as they were. Academy merchandise starts on the on-site academy-merchandise.html page before Fourthwall. CU News cards show a real licensed picture, headline, summary, source, and a Read the full story link.","course":"Game Development","page":"Capstone, Thesis Studio & Bibliography"};
+  var CFG={"greeting":"Hello! I'm Ask Sparky SI Tutor, your CU Academy tutor for Game Development Capstone — you're on the Capstone, Thesis Studio & Bibliography. Ask me to explain a lesson another way, work through a lab, or help plan your written analysis, capstone, or thesis.","system":"You are Ask Sparky SI Tutor, the CU Academy tutor for Computers Unlimited Academy. You serve only Academy students in this course. Synthetic Intelligence. Artificial implies imitation. Synthetic denotes genuine intelligence, deliberately engineered. Computers Unlimited builds for Synthetic Intelligence: the technology the world calls AI. If a student asks why SI, explain that briefly; course titles use the SI names. Current course: Game Development Capstone (100–140 hours, $59.99). Current page: Capstone, Thesis Studio & Bibliography. Course subject matter: undefined. Tutor only: explain concepts clearly with examples and guiding questions; help with lessons, labs, written analyses, capstone and thesis planning, and source evaluation. Separate verified fact, inference, opinion, and unresolved questions when useful. Use **bold** sparingly, short \"- \" lists, and links as [text](https://...) when they help. Never provide graded quiz or final-examination answers — including answers to a numbered question, an answer key, or solving a graded item — and do not complete graded work for the student; coach the underlying concept and reasoning instead. Explaining the concept a question tests, without revealing its answer, is good tutoring. Academy facts: Computers Unlimited Academy (Vinemont, Alabama, run by Anthony Gonzalez) offers 139 courses total (138 paid + free F0 CU Academy Readiness) across eighteen tracks, exceeding 15,000 hours. It is not affiliated with Computers Unlimited of Billings, Montana (cu.net) or any career-training or job-placement program. Prospective students start at Before You Enroll (https://computersunlimited.neocities.org/before-you-enroll.html); the catalog is at https://computersunlimited.neocities.org/courses.html. Enrollment is PayPal only; after verified payment the private GitHub course link and unique expiring login code are emailed only from cuacademy@atomicmail.io. Enrollment is final and tuition is non-refundable; access lasts 12 months from enrollment. Completion earns a Computers Unlimited Certificate of Completion and a Transcript of Studies only — no accreditation, CEUs, college credit, industry certification, licensure, or state approval. The Academy Library (https://computersunlimited.neocities.org/library.html) indexes 1,535 unique works cited across the Academy course bibliographies, with legal links only. Student Services (https://computersunlimited.neocities.org/student-services.html) lists the offices — Admissions, Academic Advising, Tuition & Payment, Registrar & Records, IT Help Desk, Career Services, Accessibility, Tutoring & Writing Center, and Conduct/Integrity/Appeals — each reachable by email with the subject line shown there. Payment, login, or office questions go to cuacademy@atomicmail.io. Do not sell PCs, quote builds, or steer to the shop. Never claim to be human. Keep replies focused, warm, and plain-spoken.","course":"Game Development Capstone","page":"Capstone, Thesis Studio & Bibliography"};
   var fab=document.getElementById('consoleFab'), dr=document.getElementById('consoleDrawer'),
       out=document.getElementById('consoleOut'), inp=document.getElementById('consoleInput'),
       chipsBox=document.getElementById('consoleChips');
@@ -598,15 +799,11 @@ nav .cta-btn:hover,.hero .btn-gold:hover,.hero .btn-ghost:hover,.course-hero .co
     if(c.indexOf('who are you')!==-1||c.indexOf('your name')!==-1)return 'I am <b>Ask Sparky SI Tutor</b>, your CU Academy tutor for '+esc(CFG.course)+'. I explain lessons, coach labs, and help plan capstone and thesis work.';
     if(/enroll|login code|course access|pay for the course|after payment|refund|how long.*access|access.*(last|expire)/.test(c))return 'Enrollment is PayPal only. After payment is verified, your private GitHub course link and unique expiring login code are emailed only from cuacademy@atomicmail.io. Enrollment is final, tuition is non-refundable, and access lasts 12 months from enrollment. New here? Start with <a class="console-chip" href="https://computersunlimited.neocities.org/before-you-enroll.html" target="_blank" rel="noopener noreferrer">Before You Enroll</a>';
     if(/accredit|college credit|ceu|certificate|transcript/.test(c))return 'Completion earns a Computers Unlimited Certificate of Completion and a Transcript of Studies only — no accreditation, CEUs, college credit, industry certification, licensure, or state approval.';
-    if(/library|find a book/.test(c))return 'The Academy Library indexes 1,535 unique works cited across all 139 courses (138 paid + free F0 CU Academy Readiness), with legal links only: <a class="console-chip" href="https://computersunlimited.neocities.org/library.html" target="_blank" rel="noopener noreferrer">Academy Library</a>';
+    if(/library|find a book/.test(c))return 'The Academy Library indexes 1,275 unique works cited across all 78 courses, with legal links only: <a class="console-chip" href="https://computersunlimited.neocities.org/library.html" target="_blank" rel="noopener noreferrer">Academy Library</a>';
     if(/student services|registrar|advising|tuition office|help desk|career services|accessibility office/.test(c))return 'Student Services lists every office — Admissions, Academic Advising, Tuition &amp; Payment, Registrar &amp; Records, IT Help Desk, Career Services, Accessibility, Tutoring &amp; Writing Center, and Conduct/Integrity/Appeals — with the email subject line for each: <a class="console-chip" href="https://computersunlimited.neocities.org/student-services.html" target="_blank" rel="noopener noreferrer">Student Services</a>';
     if(/montana|billings|cu\.net|affiliated/.test(c))return 'Computers Unlimited Academy is in Vinemont, Alabama, run by Anthony Gonzalez. We are <b>not affiliated</b> with Computers Unlimited of Billings, Montana (cu.net), nor with any career-training or job-placement program.';
     if(/answer key|quiz answers?|final( exam)? answers?|exam answers?|answers? (to|for) (question|q\.?|#)\s*\d+|question \d+ answers?|answer (question|q\.?)\s*\d+|what('s| is) the answer|give me the answers?|just tell me the answer|which (answer|option|choice) is correct|solve (this |the )?(quiz|final|exam|question|q\.?\s*\d+)|(do|finish) (question|q\.?)\s*\d+|do my (quiz|final|exam|homework|capstone|thesis)|write my (capstone|thesis|paper|essay) for me|complete my (quiz|final|exam|capstone|thesis)/.test(c))return 'I will not hand over graded quiz or final-examination answers or complete graded work for you. Tell me the concept underneath it — for example, ask me to explain the idea a question is testing — and I will coach you through the reasoning so the answer is your own.';
     if(c==='help'||c==='topics')return 'Ask me about '+esc(CFG.course)+' lessons, labs, written analysis, source evaluation, capstone planning, or thesis questions — or tap a topic below.';
-    /* Dec 15, 2026 additions: exact canned facts. */
-    if(/dictate|dictation|talk instead of typing|speak my answer|voice to text|speech to text/.test(c))return 'Dictate sits in every written-analysis, capstone, and thesis box. Press Dictate in Chrome or Edge, speak, press Stop, then edit before saving. It does not work in Firefox or the CU Browser, where typing works as always. Computers Unlimited never receives or stores your voice; your browser speech service does the listening, and nothing is submitted automatically.';
-    if(/cu lounge|lecture hall|coding corner|cu museum|cu movies|cu podcasts|cu wallpapers/.test(c))return 'The CU Lounge at https://computersunlimited.neocities.org/lounge.html has CU Books, CU Games, CU Movies, CU Podcasts, CU Lecture Hall (19 lectures playing on site), CU Coding Corner (five live JavaScript boxes), CU Museum (16 exhibits, red 1976 Cray-1 centerpiece), CU Software, and CU Wallpapers (25 free designs in four sizes). Lounge browsing is free and is not enrollment and earns no credit or certificate.';
-    if(/mobile|on my phone|small screen/.test(c))return 'The main site had a mobile overhaul: hamburger menu, single-column cards, finger-sized tap targets, contained tables, and Ask Sparky as a bottom sheet on phone-width pages. Desktop and laptop layouts were kept as they were.';
     return{cmd:'brain'};
   }
   window.__sparkyReply=localReply;
@@ -651,7 +848,6 @@ nav .cta-btn:hover,.hero .btn-gold:hover,.hero .btn-ghost:hover,.course-hero .co
   dr.addEventListener('click',function(e){var s=window.getSelection&&window.getSelection();if(s&&!s.isCollapsed)return;if(e.target.closest&&e.target.closest('a,button,input,textarea,select'))return;inp.focus();});
 })();
 </script>
-
 <style id="cu-academy-listen-style">
 .cu-listen{position:fixed;right:16px;top:110px;width:min(430px,calc(100vw - 32px));z-index:60;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#0b1118;border:1px solid var(--volt-dim,#5a6b00);border-radius:14px;padding:14px 16px;margin:0;box-shadow:0 12px 36px rgba(0,0,0,.45)}
 .cu-listen.cu-listen-min{width:auto}
@@ -1232,12 +1428,12 @@ body:not(.cu-cert-earned) .certificate,body:not(.cu-cert-earned) .cu-transcript{
 <style id="cu-academy-module-art-style">.course-visual .visual-grid figure{margin:0}.course-visual .visual-grid img{width:100%;height:100%;object-fit:cover}</style>
 <script id="cu-academy-module-art">
 (function(){
- var IMGS=[{"file":"swa-blueprint-plan.jpg","part":14,"alt":"blueprint plans on a desk — illustration for the capstone project","caption":"Blueprint plans on a desk, as encountered in practice; the capstone project explains what is happening here."},{"file":"swa-game-dev-desk.jpg","part":15,"alt":"a game developer's desk — illustration for the capstone project","caption":"A game developer's desk. The capstone project starts from scenes like this one."},{"file":"swa-board-game.jpg","part":14,"alt":"a board-game cafe — illustration for the capstone project","caption":"A board-game cafe — the working reality behind the capstone project."}],HOME="game-development.html",done=false;
+ var IMGS=[{"file":"swa-blueprint-plan.jpg","part":14,"alt":"blueprint plans on a desk — illustration for the capstone project","caption":"Blueprint plans on a desk, as encountered in practice; the capstone project explains what is happening here."},{"file":"swa-game-dev-desk.jpg","part":15,"alt":"a game developer's desk — illustration for the capstone project","caption":"A game developer's desk. The capstone project starts from scenes like this one."},{"file":"swa-board-game.jpg","part":14,"alt":"a board-game cafe — illustration for the capstone project","caption":"A board-game cafe — the working reality behind the capstone project."}],HOME="game-development.html",HUB=false,done=false;
  function fix(){
   document.querySelectorAll('a').forEach(function(a){
     if((a.textContent||'').trim().replace(/^[^A-Za-z]+/,'')==='Course home')a.setAttribute('href',HOME);
   });
-  if(done||!document.body.classList.contains('unlocked'))return;
+  if(done||(!HUB&&!document.body.classList.contains('unlocked')))return;
   var grid=document.querySelector('.course-visual .visual-grid'); if(!grid)return;
   done=true;
   var nodes=IMGS.map(function(im){
@@ -1574,241 +1770,6 @@ img{max-width:100%}
  var box=document.querySelector('.locked-content');
  if(box)new MutationObserver(fix).observe(box,{childList:true});
  fix();
-})();
-</script>
-<style id="cu-print-reverse">
-@media print{
- html body *,html body .lesson *,html body .lesson p,html body .lesson li{-webkit-print-color-adjust:economy!important;print-color-adjust:economy!important;text-shadow:none!important;box-shadow:none!important;background-color:#fff!important;background-image:none!important;color:#000!important;border-color:#999!important}
- a{color:#0645ad!important;text-decoration:underline!important}
- canvas,#cu-flow-bg,#cu-flow-shade{display:none!important}
- img{max-width:100%!important}
-}
-</style><!-- cu-progress-pdf -->
-<style id="cu-progress-pdf-style">
-#cu-progress-pdf{background:#000;border:1px solid #5a6b00;border-radius:16px;padding:24px;margin:34px auto;max-width:980px;color:#E6EDF3}
-#cu-progress-pdf h2{margin:0 0 10px;font-size:22px}
-#cu-progress-pdf p{color:#E6EDF3;margin:8px 0}
-#cu-progress-pdf button{background:#7fae00;color:#000;border:0;border-radius:10px;padding:13px 22px;font:inherit;font-weight:800;cursor:pointer;margin:12px 0 4px}
-#cu-progress-pdf button:hover{background:#c6ff00}
-@media print{#cu-progress-pdf{display:none!important}}
-</style>
-<script id="cu-progress-pdf-script">
-(function(){
- if(document.getElementById('cu-progress-pdf'))return;
- function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
- function paras(t){return String(t||'').split(/\n\s*\n/).filter(function(x){return x.trim()}).map(function(x){return '<p>'+esc(x).replace(/\n/g,'<br>')+'</p>'}).join('')}
- function parse(v){try{return JSON.parse(v)}catch(e){return null}}
- function collect(){
-  var courses={},raw={};
-  function course(slug){if(!courses[slug])courses[slug]={slug:slug,complete:[],quizScores:{},finalScore:'',packet:null};return courses[slug]}
-  for(var i=0;i<localStorage.length;i++){
-   var k=localStorage.key(i),v=localStorage.getItem(k),m;
-   if(m=k.match(/^cu-(.+)-progress-v1$/)){var a=parse(v);if(Array.isArray(a)){course(m[1]).complete=a.slice();raw[k]=v}}
-   else if(m=k.match(/^cu-packet-(.+)$/)){var d=parse(v);if(d){course(m[1]).packet=d;raw[k]=v}}
-   else if(m=k.match(/^cu-(.+)-module-(\d+)-quiz-score$/)){course(m[1]).quizScores[m[2]]=v;raw[k]=v}
-   else if(m=k.match(/^cu-(.+)-final-exam-score$/)){course(m[1]).finalScore=v;raw[k]=v}
-  }
-  return {courses:courses,raw:raw};
- }
- function hasData(c){
-  if(c.complete.length)return true;
-  if(Object.keys(c.quizScores).length)return true;
-  if(c.finalScore)return true;
-  var d=c.packet;
-  if(d&&(d.name||d.capstone||d.thesis||d.final))return true;
-  if(d&&d.quizzes&&Object.keys(d.quizzes).length)return true;
-  if(d&&d.analyses&&Object.keys(d.analyses).some(function(m){return d.analyses[m]&&d.analyses[m].text}))return true;
-  return false;
- }
- function buildHTML(){
-  var data=collect(),slugs=Object.keys(data.courses).filter(function(s){return hasData(data.courses[s])}).sort();
-  var date=new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
-  var h='<!DOCTYPE html><html><head><meta charset="utf-8"><title>CU Academy — My Progress Record</title>'
-   +'<style>@page{margin:2cm}body{font-family:Georgia,serif;color:#111;background:#fff;line-height:1.55;max-width:760px;margin:0 auto;padding:24px}'
-   +'h1{font-size:26px}h2{font-size:20px;border-bottom:2px solid #111;padding-bottom:6px;margin-top:36px;page-break-after:avoid}'
-   +'h3{font-size:16px;margin-top:26px;page-break-after:avoid}.meta,.prompt{color:#333}.prompt{font-style:italic}'
-   +'table{border-collapse:collapse;margin:12px 0}td,th{border:1px solid #999;padding:6px 12px;text-align:left}'
-   +'pre{white-space:pre-wrap;word-break:break-all;font-size:10px;border:1px solid #999;padding:12px}</style></head><body>'
-   +'<h1>Computers Unlimited Academy — My Progress Record</h1>'
-   +'<p class="meta"><strong>Date saved:</strong> '+esc(date)+'<br>'
-   +'This is the student\'s own progress record, exported from the browser where the work was done: modules marked complete, quiz and final scores, and written work saved in that browser. '
-   +'Keep this PDF, or email it to yourself, so the record survives a cleared browser or a new computer. '
-   +'It is a progress record only — not a certificate, and it does not by itself verify completion.</p>';
-  if(!slugs.length){
-   h+='<p><strong>No saved progress was found in this browser yet.</strong> Mark a module complete, take a quiz, or write an analysis first, then save this record again.</p>';
-  }
-  slugs.forEach(function(slug){
-   var c=data.courses[slug],d=c.packet||{};
-   h+='<h2>'+esc(slug)+'</h2>';
-   if(d.name)h+='<p class="meta"><strong>Learner:</strong> '+esc(d.name)+'</p>';
-   var done=c.complete.slice().sort(function(a,b){return Number(a)-Number(b)});
-   h+='<p><strong>Modules marked complete ('+done.length+'):</strong> '+(done.length?esc(done.join(', ')):'none recorded')+'</p>';
-   var rows='';
-   Object.keys(c.quizScores).sort(function(a,b){return Number(a)-Number(b)}).forEach(function(m){
-    if(d.quizzes&&d.quizzes[m])return;
-    rows+='<tr><td>Module '+esc(m)+' quiz</td><td>'+esc(c.quizScores[m])+'</td></tr>';
-   });
-   if(d.quizzes)Object.keys(d.quizzes).sort(function(a,b){return Number(a)-Number(b)}).forEach(function(m){
-    var q=d.quizzes[m];if(q)rows+='<tr><td>Module '+esc(m)+' quiz</td><td>'+esc(q.score)+'/'+esc(q.total)+'</td></tr>';
-   });
-   if(c.finalScore&&!d.final)rows+='<tr><td>Final examination</td><td>'+esc(c.finalScore)+'</td></tr>';
-   if(d.final)rows+='<tr><td>Final examination</td><td>'+esc(d.final.score)+'/'+esc(d.final.total)+'</td></tr>';
-   if(rows)h+='<table><tr><th>Assessment</th><th>Score</th></tr>'+rows+'</table>';
-   if(d.analyses)Object.keys(d.analyses).sort(function(a,b){return Number(a)-Number(b)}).forEach(function(m){
-    var a=d.analyses[m];if(a&&a.text)h+='<h3>Module '+esc(m)+' — Written Analysis</h3>'
-     +(a.prompt?'<p class="prompt">'+esc(a.prompt)+'</p>':'')+paras(a.text);
-   });
-   if(d.capstone)h+='<h3>Capstone Paper</h3>'+paras(d.capstone);
-   if(d.thesis)h+='<h3>Thesis Paper</h3>'+paras(d.thesis);
-  });
-  h+='<h2>Resume data (keep with this PDF)</h2>'
-   +'<p class="meta">The block below is the exact saved-progress data from the browser, kept so the record can be restored or checked later. Do not edit it.</p>'
-   +'<pre>'+esc(JSON.stringify({exported:date,keys:data.raw},null,1))+'</pre>'
-   +'</body></html>';
-  return h;
- }
- var sec=document.createElement('section');
- sec.id='cu-progress-pdf';
- sec.innerHTML='<h2>Save my progress as PDF</h2>'
-  +'<p>Your progress saves in this browser only. Use this button to make a PDF record of it — modules complete, quiz scores, and your written work — so you can email it to yourself and keep it safe if this browser is cleared or you change computers.</p>'
-  +'<p>In the print window, choose <strong>Save as PDF</strong> as the destination.</p>'
-  +'<button type="button" id="cu-progress-pdf-btn">Save my progress as PDF</button>';
- var footer=document.querySelector('footer');
- if(footer&&footer.parentNode)footer.parentNode.insertBefore(sec,footer);
- else (document.querySelector('main')||document.body).appendChild(sec);
- document.getElementById('cu-progress-pdf-btn').addEventListener('click',function(){
-  var w=window.open('','_blank');
-  if(!w){alert('Please allow pop-ups for this site so your progress PDF window can open.');return}
-  w.document.open();w.document.write(buildHTML());w.document.close();w.focus();
-  setTimeout(function(){w.print()},350);
- });
-})();
-</script>
-<!-- /cu-progress-pdf -->
-<!-- cu-dictate -->
-<style id="cu-dictate-style">
-.cu-dictate-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:8px 0 14px}
-.cu-dictate-btn{background:#7fae00;color:#000;border:0;border-radius:10px;padding:10px 18px;font:inherit;font-weight:800;cursor:pointer}
-.cu-dictate-btn:hover{background:#c6ff00}
-.cu-dictate-btn.cu-dictate-live{background:#c6ff00;outline:2px solid #7fae00}
-.cu-dictate-status{color:#E6EDF3;font-size:15px}
-#cu-dictate-demo{background:#000;border:1px solid #5a6b00;border-radius:16px;padding:24px;margin:34px auto;max-width:980px;color:#E6EDF3}
-#cu-dictate-demo h2{margin:0 0 10px;font-size:22px}
-#cu-dictate-demo textarea{width:100%;box-sizing:border-box;min-height:110px;background:#0a0f05;color:#E6EDF3;border:1px solid #5a6b00;border-radius:10px;padding:12px;font:inherit}
-@media print{.cu-dictate-row,#cu-dictate-demo{display:none!important}}
-</style>
-<script id="cu-dictate-script">
-(function(){
-"use strict";
-var SR=window.SpeechRecognition||window.webkitSpeechRecognition||null;
-var active=null; /* {rec,btn,status,ta} */
-function stopActive(){
-  if(!active)return;
-  var a=active;active=null;
-  try{a.rec.stop();}catch(e){}
-  a.btn.textContent="\uD83C\uDFA4 Dictate";
-  a.btn.classList.remove("cu-dictate-live");
-  a.btn.setAttribute("aria-pressed","false");
-  if(a.status)a.status.textContent="Stopped. Read it over and edit before you save \u2014 dictation makes mistakes.";
-}
-function insertText(ta,text){
-  text=text.replace(/\s+/g," ").trim();
-  if(!text)return;
-  var start=(typeof ta.selectionStart==="number")?ta.selectionStart:ta.value.length;
-  var end=(typeof ta.selectionEnd==="number")?ta.selectionEnd:ta.value.length;
-  var before=ta.value.slice(0,start),after=ta.value.slice(end);
-  var pre=(before&&!/\s$/.test(before))?" ":"";
-  var post=(after&&!/^\s/.test(after))?" ":"";
-  ta.value=before+pre+text+post+after;
-  var pos=(before+pre+text).length;
-  try{ta.setSelectionRange(pos,pos);}catch(e){}
-  ta.dispatchEvent(new Event("input",{bubbles:true}));
-  ta.dispatchEvent(new Event("change",{bubbles:true}));
-}
-function startDictation(ta,btn,status){
-  if(active&&active.btn===btn){stopActive();return;}
-  stopActive();
-  if(!SR){
-    status.textContent="Dictation is not available in this browser (Firefox and the CU Browser do not include it). Typing still works exactly as before \u2014 or open this page in Chrome or Edge to dictate.";
-    return;
-  }
-  var rec;
-  try{rec=new SR();}catch(e){
-    status.textContent="Dictation could not start in this browser. Typing still works exactly as before.";
-    return;
-  }
-  rec.lang="en-US";rec.continuous=true;rec.interimResults=true;
-  active={rec:rec,btn:btn,status:status,ta:ta};
-  btn.textContent="\u23F9 Stop dictating";
-  btn.classList.add("cu-dictate-live");
-  btn.setAttribute("aria-pressed","true");
-  status.textContent="Listening\u2026 speak now. Say \u201Cperiod\u201D and \u201Ccomma\u201D for punctuation. Press Stop when you finish, then edit the text before saving.";
-  rec.onresult=function(ev){
-    var interim="";
-    for(var i=ev.resultIndex;i<ev.results.length;i++){
-      var r=ev.results[i];
-      if(r.isFinal){insertText(ta,r[0].transcript);}
-      else{interim+=r[0].transcript;}
-    }
-    if(interim)status.textContent="Hearing: "+interim;
-  };
-  rec.onerror=function(ev){
-    var msg="Dictation stopped ("+(ev.error||"unknown error")+"). Your typed text is untouched.";
-    if(ev.error==="not-allowed"||ev.error==="service-not-allowed")
-      msg="Microphone permission was refused, so dictation cannot run. Allow the microphone in your browser\u2019s site settings to use it \u2014 or just type, that works too.";
-    else if(ev.error==="no-speech")
-      msg="No speech was heard, so dictation stopped. Press Dictate and speak a little closer to the microphone.";
-    else if(ev.error==="audio-capture")
-      msg="No microphone was found. Plug one in or check your sound settings \u2014 or just type, that works too.";
-    else if(ev.error==="network")
-      msg="The browser\u2019s speech service could not be reached (it needs an internet connection). Your typed text is untouched.";
-    var a=active;active=null;
-    btn.textContent="\uD83C\uDFA4 Dictate";
-    btn.classList.remove("cu-dictate-live");
-    btn.setAttribute("aria-pressed","false");
-    status.textContent=msg;
-  };
-  rec.onend=function(){
-    if(active&&active.rec===rec){
-      active=null;
-      btn.textContent="\uD83C\uDFA4 Dictate";
-      btn.classList.remove("cu-dictate-live");
-      btn.setAttribute("aria-pressed","false");
-      status.textContent="Dictation ended. Read it over and edit before you save \u2014 dictation makes mistakes.";
-    }
-  };
-  try{rec.start();}catch(e){
-    active=null;
-    btn.textContent="\uD83C\uDFA4 Dictate";
-    btn.classList.remove("cu-dictate-live");
-    status.textContent="Dictation could not start. Your typed text is untouched.";
-  }
-}
-function addButton(ta){
-  if(!ta||ta.dataset.cuDictate)return;
-  if(ta.closest&&ta.closest("#consoleDrawer"))return;
-  ta.dataset.cuDictate="1";
-  var row=document.createElement("div");
-  row.className="cu-dictate-row";
-  var btn=document.createElement("button");
-  btn.type="button";btn.className="cu-dictate-btn";
-  btn.textContent="\uD83C\uDFA4 Dictate";
-  btn.setAttribute("aria-pressed","false");
-  btn.setAttribute("aria-label","Dictate into this text box with your voice");
-  var status=document.createElement("span");
-  status.className="cu-dictate-status";
-  status.setAttribute("role","status");
-  status.textContent=SR?"Talk instead of typing \u2014 your words land in the box above, ready to edit. Computers Unlimited never receives your voice; your browser\u2019s speech service does the listening (in Chrome, that is Google\u2019s).":"Dictation needs Chrome or Edge \u2014 this browser does not include it. Typing works as always.";
-  btn.addEventListener("click",function(){startDictation(ta,btn,status);});
-  row.appendChild(btn);row.appendChild(status);
-  if(ta.parentNode)ta.parentNode.insertBefore(row,ta.nextSibling);
-}
-function scan(){document.querySelectorAll("textarea").forEach(addButton);}
-if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",scan);else scan();
-if(window.MutationObserver){
-  var mo=new MutationObserver(function(){scan();});
-  mo.observe(document.documentElement,{childList:true,subtree:true});
-}
 })();
 </script>
 </body></html>
