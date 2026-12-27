@@ -336,17 +336,19 @@
   var lastT = 0;
 
   function seedSparks() {
-    var count = Math.max(40, Math.min(110, Math.round(W * H / 17000)));
+    var count = Math.max(35, Math.min(90, Math.round(W * H / 20000)));
     sparks = [];
     for (var i = 0; i < count; i++) {
       sparks.push({
         x: Math.random() * W,
         y: Math.random() * H,
-        r: 1.1 + Math.random() * 1.9,
-        speed: 8 + Math.random() * 14,
+        len: 10 + Math.random() * 16,
+        width: 1.2 + Math.random() * 1.2,
+        tilt: -0.35 + Math.random() * 0.7,
+        speed: 18 + Math.random() * 24,
         sway: 6 + Math.random() * 14,
         phase: Math.random() * Math.PI * 2,
-        alpha: 0.22 + Math.random() * 0.38,
+        alpha: 0.55 + Math.random() * 0.4,
         gold: Math.random() < 0.55
       });
     }
@@ -374,18 +376,36 @@
     sparks.forEach(function (sp) {
       if (!reduced && dt > 0) {
         sp.y -= sp.speed * dt;
-        if (sp.y < -4) {
+        if (sp.y < -30) {
           sp.y = H + 4;
           sp.x = Math.random() * W;
         }
       }
       var x = sp.x + Math.sin(t * 0.35 + sp.phase) * sp.sway * 0.35;
       var twinkle = 0.85 + 0.15 * Math.sin(t * 0.8 + sp.phase * 2);
-      ctx.globalAlpha = sp.alpha * twinkle;
-      ctx.fillStyle = sp.gold ? '#f2d492' : '#cde89a';
+      /* Actual spark: short elongated streak angled upward, bright
+         head fading into a trail below — not a round star dot. */
+      var tailX = x - Math.sin(sp.tilt) * sp.len;
+      var tailY = sp.y + Math.cos(sp.tilt) * sp.len;
+      var color = sp.gold ? '#ffd24a' : '#d8ff6a';
+      ctx.lineCap = 'round';
+      ctx.shadowColor = color;
+      ctx.shadowBlur = 6;
+      ctx.globalAlpha = sp.alpha * twinkle * 0.35;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = sp.width * 2.6;
       ctx.beginPath();
-      ctx.arc(x, sp.y, sp.r, 0, Math.PI * 2);
-      ctx.fill();
+      ctx.moveTo(tailX, tailY);
+      ctx.lineTo(x, sp.y);
+      ctx.stroke();
+      ctx.shadowBlur = 3;
+      ctx.globalAlpha = sp.alpha * twinkle;
+      ctx.lineWidth = sp.width;
+      ctx.beginPath();
+      ctx.moveTo(tailX, tailY);
+      ctx.lineTo(x, sp.y);
+      ctx.stroke();
+      ctx.shadowBlur = 0;
     });
     ctx.globalAlpha = 1;
   }
