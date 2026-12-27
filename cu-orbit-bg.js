@@ -1,6 +1,9 @@
-/* CU Orbit Rings background — Synthetic Intelligence, deliberately engineered.
+/* CU Rising Sparks background — Synthetic Intelligence, deliberately engineered.
    Shared by every Computers Unlimited page. No dependencies.
-   Bright cut approved by Anthony, Dec 26, 2026. */
+   Rising Sparks (#6) chosen by Anthony, Dec 27, 2026: gentle small
+   embers rising, far less distracting than the Orbit Rings it replaces.
+   File name and canvas id stay cu-orbit-bg so every page's existing
+   script tag keeps working with no other change. */
 (function () {
   'use strict';
   if (window.__cuOrbitBg) return;
@@ -57,7 +60,8 @@
     mutedLinksCss() +
     currencyChipsCss() +
     darkCardsCss() +
-    sharpLinksCss();
+    sharpLinksCss() +
+    slowThinkingCss();
 
   /* Panel backing, hug-text edition (Anthony, Dec 26, 2026):
      "Black background only needs to be panel size behind text, not
@@ -297,6 +301,23 @@
       'text-shadow:none!important;transform:none!important}';
   }
   (document.head || document.documentElement).appendChild(style);
+  /* Slow Sparky thinking (Anthony, Dec 27, 2026): double duration so
+     the status lines are readable. Per-page drawer code (inside an
+     IIFE, unreachable) cycles lines every 450ms with a .35s fade on 456
+     pages; this shared override doubles the cycle and fade in one
+     file instead of a 456-file upload. The 2500ms answer gate stays:
+     lines now land at 0/900/1800ms, readable, answer not delayed. */
+  function slowThinkingCss() {
+    return '.msg.typing .think-line{animation-duration:.7s!important}';
+  }
+  (function slowThinking() {
+    var nativeSetInterval = window.setInterval;
+    window.setInterval = function (fn, delay) {
+      if (delay === 450 && fn && fn.name === 'addLine') delay = 900;
+      return nativeSetInterval.apply(window, [fn, delay].concat(
+        Array.prototype.slice.call(arguments, 2)));
+    };
+  })();
 
   var canvas = document.createElement('canvas');
   canvas.id = 'cu-orbit-bg';
@@ -308,14 +329,28 @@
   var reduced = window.matchMedia &&
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ring: radius factor, tilt, rotation, electron speed, phase, color */
-  var rings = [
-    { r: 0.16, tilt: 0.38, rot: 0.00, speed: 0.90, phase: 0.0, gold: false },
-    { r: 0.26, tilt: 0.38, rot: 0.62, speed: 0.79, phase: 2.0, gold: true },
-    { r: 0.37, tilt: 0.38, rot: 1.24, speed: 0.68, phase: 4.0, gold: false },
-    { r: 0.49, tilt: 0.38, rot: 1.86, speed: 0.58, phase: 6.0, gold: true },
-    { r: 0.62, tilt: 0.38, rot: 2.48, speed: 0.47, phase: 8.0, gold: false }
-  ];
+  /* Rising Sparks: a modest field of small embers drifting upward.
+     Low opacity, slow, no glow blast — background, never a show.
+     Colors stay in the CU family: soft gold and muted volt. */
+  var sparks = [];
+  var lastT = 0;
+
+  function seedSparks() {
+    var count = Math.max(24, Math.min(70, Math.round(W * H / 26000)));
+    sparks = [];
+    for (var i = 0; i < count; i++) {
+      sparks.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: 0.8 + Math.random() * 1.4,
+        speed: 8 + Math.random() * 14,
+        sway: 6 + Math.random() * 14,
+        phase: Math.random() * Math.PI * 2,
+        alpha: 0.08 + Math.random() * 0.27,
+        gold: Math.random() < 0.55
+      });
+    }
+  }
 
   function resize() {
     DPR = Math.min(window.devicePixelRatio || 1, 1.5);
@@ -323,6 +358,7 @@
     H = window.innerHeight;
     canvas.width = Math.round(W * DPR);
     canvas.height = Math.round(H * DPR);
+    if (!sparks.length) seedSparks();
     if (reduced) draw(0);
   }
 
@@ -332,58 +368,26 @@
     ctx.fillStyle = '#020402';
     ctx.fillRect(0, 0, W, H);
 
-    var cx = W * 0.5, cy = H * 0.42;
-    var base = Math.max(W, H);
+    var dt = lastT ? Math.min(t - lastT, 0.05) : 0;
+    lastT = t;
 
-    /* radiant backdrop glow */
-    var glow = ctx.createRadialGradient(cx, cy, 0, cx, cy, W * 0.55);
-    glow.addColorStop(0, 'rgba(200,255,0,0.30)');
-    glow.addColorStop(0.4, 'rgba(255,190,60,0.14)');
-    glow.addColorStop(1, 'rgba(0,0,0,0)');
-    ctx.fillStyle = glow;
-    ctx.fillRect(0, 0, W, H);
-
-    /* radiant core */
-    ctx.shadowBlur = 24;
-    ctx.shadowColor = '#c8ff00';
-    ctx.fillStyle = '#eaff8a';
-    ctx.beginPath();
-    ctx.arc(cx, cy, 13, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.shadowBlur = 0;
-
-    rings.forEach(function (ring) {
-      var radius = base * ring.r;
-      ctx.save();
-      ctx.translate(cx, cy);
-      ctx.rotate(ring.rot + t * 0.05);
-      ctx.scale(1, ring.tilt);
-
-      /* thick glowing ring */
-      ctx.shadowBlur = 16;
-      ctx.shadowColor = ring.gold ? '#ffbe3c' : '#c8ff00';
-      ctx.strokeStyle = ring.gold
-        ? 'rgba(255,190,60,0.95)' : 'rgba(200,255,0,0.95)';
-      ctx.lineWidth = 3.2;
-      ctx.beginPath();
-      ctx.arc(0, 0, radius, 0, Math.PI * 2);
-      ctx.stroke();
-
-      /* three electrons per ring */
-      for (var e = 0; e < 3; e++) {
-        var a = ring.phase + t * ring.speed + e * 2.1;
-        var ex = Math.cos(a) * radius, ey = Math.sin(a) * radius;
-        ctx.shadowBlur = 20;
-        ctx.shadowColor = ring.gold ? '#ffbe3c' : '#c8ff00';
-        ctx.fillStyle = e ? '#ffffff'
-          : (ring.gold ? '#ffbe3c' : '#c8ff00');
-        ctx.beginPath();
-        ctx.arc(ex, ey, e ? 4 : 6, 0, Math.PI * 2);
-        ctx.fill();
+    sparks.forEach(function (sp) {
+      if (!reduced && dt > 0) {
+        sp.y -= sp.speed * dt;
+        if (sp.y < -4) {
+          sp.y = H + 4;
+          sp.x = Math.random() * W;
+        }
       }
-      ctx.shadowBlur = 0;
-      ctx.restore();
+      var x = sp.x + Math.sin(t * 0.35 + sp.phase) * sp.sway * 0.35;
+      var twinkle = 0.75 + 0.25 * Math.sin(t * 0.8 + sp.phase * 2);
+      ctx.globalAlpha = sp.alpha * twinkle;
+      ctx.fillStyle = sp.gold ? '#e8c476' : '#b9d97a';
+      ctx.beginPath();
+      ctx.arc(x, sp.y, sp.r, 0, Math.PI * 2);
+      ctx.fill();
     });
+    ctx.globalAlpha = 1;
   }
 
   function frame(now) {
@@ -418,6 +422,60 @@
         }
       });
     } catch (e) { /* backing still works without centering */ }
+  }
+
+  /* Download links are not website links (Anthony, Dec 26, 2026):
+     a download must never wear the "leaves CU" chip or ask for
+     confirmation. Live pages still carry the older external-link
+     guard inline (it appends span.cu-leaves, sets an "External
+     link" title, and adds a click listener on the anchor that
+     calls confirm()); the canonical guard already skips downloads,
+     and this stripper covers live pages until they are re-uploaded.
+     Same download test as the guard snippet. */
+  var DOWNLOAD_EXT =
+    /\.(exe|zip|msi|dmg|apk|pdf|pkg|deb|rpm|tar|gz|tgz|7z|rar|iso|img|epub|mobi|docx?|xlsx?|pptx?|csv|mp3|mp4|wav|mov)$/i;
+  function isDownloadLink(a) {
+    if (a.hasAttribute('download')) return true;
+    var u;
+    try { u = new URL(a.getAttribute('href') || '', location.href); }
+    catch (e) { return false; }
+    if (DOWNLOAD_EXT.test(u.pathname)) return true;
+    if (u.hostname === 'github.com' &&
+        /\/releases\/download\//.test(u.pathname)) return true;
+    return u.hostname === 'objects.githubusercontent.com' ||
+      u.hostname === 'release-assets.githubusercontent.com';
+  }
+  function stripDownloadChips() {
+    try {
+      document.querySelectorAll('a[href]').forEach(function (a) {
+        if (!isDownloadLink(a)) return;
+        a.querySelectorAll('.cu-leaves').forEach(function (chip) {
+          chip.remove();
+        });
+        if (a.dataset && a.dataset.cuLeaves) delete a.dataset.cuLeaves;
+        if (/^External link /.test(a.title || '')) a.removeAttribute('title');
+      });
+    } catch (e) { /* downloads still work without the strip */ }
+  }
+  /* Neutralize the guard's confirm: capture phase at document runs
+     before the guard's listener on the anchor itself, so stopping
+     propagation keeps confirm() from ever firing. Deliberately no
+     preventDefault() — the download itself proceeds untouched. */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest &&
+      ev.target.closest('a[href]');
+    if (a && isDownloadLink(a)) ev.stopPropagation();
+  }, true);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () {
+      stripDownloadChips();
+      /* If a guard listener registered after ours, it marks on the
+         same DOMContentLoaded; strip once more right after. */
+      setTimeout(stripDownloadChips, 0);
+    });
+  } else {
+    stripDownloadChips();
+    setTimeout(stripDownloadChips, 0);
   }
 
   function mount() {
