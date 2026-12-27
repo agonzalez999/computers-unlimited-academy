@@ -1,0 +1,62 @@
+name: Orbit Rings background
+
+'on':
+  workflow_dispatch:
+  push:
+    paths:
+      - 'cu-orbit-bg.js'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: orbit-bg
+  cancel-in-progress: false
+
+jobs:
+  inject:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Insert orbit background script into root HTML pages
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import glob, re, sys
+
+          TAG = '<script src="cu-orbit-bg.js" defer></script>'
+          changed = 0
+          skipped = 0
+          for path in sorted(glob.glob('*.html')):
+              with open(path, encoding='utf-8', errors='surrogateescape') as f:
+                  html = f.read()
+              if 'cu-orbit-bg.js' in html:
+                  skipped += 1
+                  continue
+              matches = list(re.finditer(r'</body\s*>', html, re.IGNORECASE))
+              if matches:
+                  m = matches[-1]
+                  html = html[:m.start()] + TAG + '\n' + html[m.start():]
+              else:
+                  html = html.rstrip() + '\n' + TAG + '\n'
+              with open(path, 'w', encoding='utf-8', errors='surrogateescape') as f:
+                  f.write(html)
+              changed += 1
+          print(f'Injected into {changed} pages; {skipped} already had it.')
+          PY
+
+      - name: Commit and push if anything changed
+        shell: bash
+        run: |
+          if git diff --quiet; then
+            echo "Nothing to change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html'
+          git commit -m "Add Orbit Rings background to Academy pages [skip ci]"
+          git push
