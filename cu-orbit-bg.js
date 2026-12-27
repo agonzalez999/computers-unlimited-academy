@@ -407,6 +407,63 @@
     };
   })();
 
+
+  /* Plagiarism/originality intercept (Anthony, Dec 27, 2026): the
+     canonical brain on 456 pages now answers this, but live pages
+     still carry the older brain until the next wave uploads them.
+     This capture-phase intercept in the one shared file makes the
+     answer live everywhere today: typed Ask Sparky questions about
+     plagiarism/originality get the exact canonical answer, rendered
+     as normal user/bot bubbles. Non-matching questions pass through
+     untouched. Mic dictation calls the page's own send() directly
+     and is not intercepted; the brain covers it after the wave. */
+  (function cuPlagiarismIntercept() {
+    var ANSWER = "Plain answer: <b>all 284 CU titles are original Computers Unlimited work</b> \u2014 <b>45 John Rucker books, 34 CU Guides, 130 Software School programs, 37 Track Mastery Books, and 38 companion workbooks</b>. They were <b>not copied or plagiarized</b> from other books or websites. They are produced with <b>Synthetic Intelligence assistance, and Anthony Gonzalez is accountable</b> for what carries the CU and John Rucker names. The novels are <b>fiction</b> \u2014 invented people and events. Where a guide, textbook, or lesson builds on established facts, standards, or public sources, <b>sources are cited where applicable</b> and the teaching is written in CU\u2019s own words. If you ever spot a passage you believe is copied or wrongly credited, email <b><a href=\"mailto:computersunlimited@atomicmail.io\">computersunlimited@atomicmail.io</a></b> with the title and page \u2014 Anthony will check it and correct it if needed. See <a href=\"terms.html\"><b>Terms of Use</b></a>.";
+    var TRIGGERS = ['plagiar', 'plager', 'plagir', 'copied', 'copying',
+      'stolen content', 'original work', 'is it original',
+      'are they original', 'who wrote', 'ghostwritten', 'ai written',
+      'written by ai', 'copyright'];
+    var PAIRS = { consoleInput: 'consoleOut', heroInput: 'heroOut',
+      chatInput: 'chatLog' };
+    var BUTTONS = { heroSend: 'heroInput', chatSend: 'chatInput' };
+    function matches(text) {
+      var c = String(text || '').toLowerCase();
+      for (var i = 0; i < TRIGGERS.length; i++)
+        if (c.indexOf(TRIGGERS[i]) !== -1) return true;
+      return false;
+    }
+    function answerIn(input) {
+      if (!input || !matches(input.value)) return false;
+      var out = document.getElementById(PAIRS[input.id]);
+      if (!out) return false;
+      var q = input.value.trim();
+      input.value = '';
+      var u = document.createElement('div');
+      u.className = 'msg user'; u.textContent = q;
+      out.appendChild(u);
+      var b = document.createElement('div');
+      b.className = 'msg bot'; b.innerHTML = ANSWER;
+      out.appendChild(b);
+      out.scrollTop = out.scrollHeight;
+      return true;
+    }
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Enter' || !e.target || !PAIRS[e.target.id]) return;
+      if (answerIn(e.target)) {
+        e.preventDefault(); e.stopPropagation();
+        if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+      }
+    }, true);
+    document.addEventListener('click', function (e) {
+      if (!e.target || !BUTTONS[e.target.id]) return;
+      var input = document.getElementById(BUTTONS[e.target.id]);
+      if (input && answerIn(input)) {
+        e.preventDefault(); e.stopPropagation();
+        if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+      }
+    }, true);
+  })();
+
   var canvas = document.createElement('canvas');
   canvas.id = 'cu-orbit-bg';
   canvas.setAttribute('aria-hidden', 'true');
