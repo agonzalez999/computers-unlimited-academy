@@ -31,7 +31,7 @@
     'box-shadow:0 0 0 2px rgba(0,0,0,.84);' +
     'text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.9)';
   style.textContent =
-    'html{background:#020402!important}' +
+    'html{background:#0a120a!important}' +
     'body{background:transparent!important;' +
     'text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.9)}' +
     '#cu-orbit-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;' +
@@ -336,17 +336,17 @@
   var lastT = 0;
 
   function seedSparks() {
-    var count = Math.max(24, Math.min(70, Math.round(W * H / 26000)));
+    var count = Math.max(40, Math.min(110, Math.round(W * H / 17000)));
     sparks = [];
     for (var i = 0; i < count; i++) {
       sparks.push({
         x: Math.random() * W,
         y: Math.random() * H,
-        r: 0.8 + Math.random() * 1.4,
+        r: 1.1 + Math.random() * 1.9,
         speed: 8 + Math.random() * 14,
         sway: 6 + Math.random() * 14,
         phase: Math.random() * Math.PI * 2,
-        alpha: 0.08 + Math.random() * 0.27,
+        alpha: 0.22 + Math.random() * 0.38,
         gold: Math.random() < 0.55
       });
     }
@@ -365,7 +365,7 @@
   function draw(t) {
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     ctx.shadowBlur = 0;
-    ctx.fillStyle = '#020402';
+    ctx.fillStyle = '#0a120a';
     ctx.fillRect(0, 0, W, H);
 
     var dt = lastT ? Math.min(t - lastT, 0.05) : 0;
@@ -380,9 +380,9 @@
         }
       }
       var x = sp.x + Math.sin(t * 0.35 + sp.phase) * sp.sway * 0.35;
-      var twinkle = 0.75 + 0.25 * Math.sin(t * 0.8 + sp.phase * 2);
+      var twinkle = 0.85 + 0.15 * Math.sin(t * 0.8 + sp.phase * 2);
       ctx.globalAlpha = sp.alpha * twinkle;
-      ctx.fillStyle = sp.gold ? '#e8c476' : '#b9d97a';
+      ctx.fillStyle = sp.gold ? '#f2d492' : '#cde89a';
       ctx.beginPath();
       ctx.arc(x, sp.y, sp.r, 0, Math.PI * 2);
       ctx.fill();
