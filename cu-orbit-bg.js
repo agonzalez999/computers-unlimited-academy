@@ -33,13 +33,19 @@
     'text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.9)}' +
     '#cu-orbit-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;' +
     'pointer-events:none;display:block}' +
-    /* paragraphs, list items, quotes, definitions, captions */
+    /* Paragraphs, list items, quotes, definitions, captions: backing
+       hugs the text container (Anthony, Dec 26, 2026 correction) —
+       fit-content width, readable line length cap, never a black bar
+       stretching across the page. Centered text keeps/gets auto
+       margins (hero rule below + hugCenteredText()). */
     'body :is(p,li,blockquote,dt,dd,figcaption,summary)' + EXCLUDED +
     ':not(li p):not(td p):not(th p):not(blockquote p)' +
-    '{' + BACKING + ';padding:.45em .7em}' +
+    '{' + BACKING + ';padding:.45em .7em;width:fit-content;' +
+    'max-width:min(72ch,100%);box-sizing:border-box}' +
     /* headings: hug the words, never stretch a bar across the page */
     'body :is(h1,h2,h3,h4,h5,h6)' + EXCLUDED +
-    '{' + BACKING + ';display:inline-block;max-width:100%;' +
+    '{' + BACKING + ';display:inline-block;width:fit-content;' +
+    'max-width:100%;box-sizing:border-box;' +
     'padding:.18em .45em;text-shadow:0 2px 6px #000,0 0 14px rgba(0,0,0,.95)}' +
     /* table cells sit directly on the background too */
     'body :is(td,th)' + EXCLUDED +
@@ -47,7 +53,156 @@
     'text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.9)}' +
     /* nav and footer keep their own surfaces; shadow only for legibility */
     'header,nav,footer{text-shadow:0 2px 6px #000,0 0 14px rgba(0,0,0,.95)}' +
-    mutedLinksCss();
+    panelBackingCss() +
+    mutedLinksCss() +
+    currencyChipsCss() +
+    darkCardsCss();
+
+  /* Panel backing, hug-text edition (Anthony, Dec 26, 2026):
+     "Black background only needs to be panel size behind text, not
+     stretching across page." So NO dark slab on heroes or whole
+     sections/articles — the earlier broad main-section rule and the
+     hero dark base are REMOVED. Instead the text itself carries the
+     backing, hugging its container: paragraphs/list items/quotes in
+     heroes, .course and plain sections get fit-content near-black
+     backing; headings inline-block fit-content. Real panels/cards
+     (known list + generic panel/card/banner/box/tile/module with a
+     direct text child) keep a dark background-COLOR base at their
+     own panel size — color only, never the shorthand, so gradients
+     a panel carries stay on top. Excluded: buttons/CTAs/chips,
+     drawer/modal/lightbox, scenes/visuals/icons/badges/tickers.
+     .merch-card/.atlas-card excluded here; darkCardsCss() owns them. */
+  function panelBackingCss() {
+    var dark = '{background-color:rgba(2,6,4,.88)!important}';
+    var known =
+      '.sample-banner,.prototype,' +
+      '.warnbox,.okbox,.badbox,.cu-privacy,.next-panel,.diagram-page,' +
+      '.healthy,.certificate,.gate-box,.story-panel,.course-panel,' +
+      '.merch-panel,.atlas-panel,.panel,.cta,.module,.fps-card';
+    var generic =
+      ':is(div,section,article,aside):is(' +
+      '[class*="panel"],[class*="card"],[class*="banner"],' +
+      '[class*="box"],[class*="tile"],[class*="module"])' +
+      ':has(>p,>h1,>h2,>h3,>h4,>ul,>ol,>blockquote,>dl,>table)' +
+      ':not(.merch-card):not(.atlas-card)' +
+      ':not([class*="cta"]):not([class*="btn"]):not([class*="chip"])' +
+      ':not([class*="drawer"]):not([class*="modal"])' +
+      ':not([class*="lightbox"]):not([class*="scene"])' +
+      ':not([class*="visual"]):not([class*="ico"])' +
+      ':not([class*="badge"]):not([class*="ticker"])';
+    /* Text-level backing inside heroes / .course / plain sections and
+       articles — the places plain-text backing used to exclude
+       (header *, .course *), which left rings naked behind words.
+       Panels/cards/boxes inside them already carry dark surfaces, so
+       their inner text is excluded to avoid double-boxing. */
+    var textScope =
+      ':is(.hero,header:has(h1):not(:has(nav)),[class*="hero"],' +
+      '.page-head,.course,main section,main article)';
+    var textExclude =
+      ':not([class*="card"] *):not([class*="panel"] *)' +
+      ':not([class*="box"] *):not([class*="tile"] *)' +
+      ':not(.book *):not(.build *):not(nav *)' +
+      ':not([class*="drawer"] *):not([class*="modal"] *)' +
+      ':not([class*="chip"] *):not([class*="btn"] *)' +
+      ':not(.merch-card *):not(.atlas-card *)';
+    return known + dark + generic + dark +
+      textScope + ' :is(p,li,blockquote,dt,dd,figcaption,summary)' +
+      textExclude +
+      ':not(li p):not(td p):not(th p):not(blockquote p)' +
+      '{' + BACKING + ';padding:.45em .7em;width:fit-content;' +
+      'max-width:min(72ch,100%);box-sizing:border-box}' +
+      /* hero text is centered by design: auto margins center the
+         hugged backing box, not a full-width bar */
+      ':is(.hero,header:has(h1):not(:has(nav)),[class*="hero"],' +
+      '.page-head) :is(p,li,blockquote)' + textExclude +
+      '{margin-left:auto;margin-right:auto}' +
+      /* headings in those scopes hug their words too */
+      textScope + ' :is(h1,h2,h3,h4,h5,h6)' + textExclude +
+      '{' + BACKING + ';display:inline-block;width:fit-content;' +
+      'max-width:100%;box-sizing:border-box;padding:.18em .45em;' +
+      'text-shadow:0 2px 6px #000,0 0 14px rgba(0,0,0,.95)}';
+  }
+
+  /* Currency chips (Anthony, Dec 26, 2026): the USD/EUR/GBP/CAD/AUD/MXN
+     chips were raw volt outlines with a solid volt selected state —
+     same ow as the bright links. Muted exactly like the link chips:
+     dark surface, soft green text, quiet border, no glow; selected
+     chip a step lighter, still muted. !important because each selling
+     page carries its own .cu-fx <style> block in the body, after this
+     script's head style. */
+  function currencyChipsCss() {
+    return '.cu-fx-bar{background-color:rgba(2,6,4,.92)!important;' +
+      'border-color:rgba(168,198,134,.45)!important;' +
+      'box-shadow:none!important}' +
+      '.cu-fx-chip{background:#0b100c!important;color:#b9cfa5!important;' +
+      'border:1px solid rgba(168,198,134,.5)!important;' +
+      'box-shadow:none!important;text-shadow:none!important}' +
+      '.cu-fx-chip[aria-pressed="true"]{background:#1c2a18!important;' +
+      'color:#d8e8c8!important;' +
+      'border-color:rgba(168,198,134,.85)!important}' +
+      '.cu-fx-chip:hover{background:#151d12!important;' +
+      'color:#cfe0b8!important;' +
+      'border-color:rgba(168,198,134,.75)!important}' +
+      '.cu-fx-chip:focus-visible{outline:2px solid #a8c686!important;' +
+      'outline-offset:2px}';
+  }
+
+  /* Dark product/atlas cards (Anthony, Dec 26, 2026): merch cards were
+     near-white (#eef3e8) with dark text — too bright, text blurry for
+     him. Same near-black surface as the rest of CU, soft light text
+     (never pure white), muted green prices, muted links, dark frame
+     around the product photo (photo itself untouched, product stays
+     visible). Atlas cards are already dark on screen; their white
+     variant is @media print only, so screen rules reinforce the dark
+     card and print keeps white paper. !important because the merch
+     pages carry their own .merch-* <style> after this head style. */
+  function darkCardsCss() {
+    return '@media screen{' +
+      '.merch-card{background:#070b08!important;' +
+      'border:1px solid rgba(168,198,134,.35)!important;' +
+      'color:#d8ddd2!important;' +
+      'box-shadow:0 10px 26px rgba(0,0,0,.55)!important;' +
+      'text-shadow:none!important}' +
+      '.merch-card h3{color:#d8ddd2!important;text-shadow:none!important}' +
+      '.merch-card p{color:#c3cedb!important;text-shadow:none!important;' +
+      'background:transparent!important;box-shadow:none!important}' +
+      '.merch-card .merch-design{color:#b9cfa5!important}' +
+      '.merch-card .merch-price{color:#a8c686!important;' +
+      'text-shadow:none!important}' +
+      '.merch-card .merch-link{color:#aec6d4!important;' +
+      'text-decoration:underline;text-underline-offset:3px;' +
+      'text-decoration-color:rgba(168,198,134,.55);' +
+      'background:transparent!important;box-shadow:none!important;' +
+      'text-shadow:none!important}' +
+      '.merch-card .merch-link:hover,' +
+      '.merch-card .merch-link:focus-visible{color:#c7d6e2!important;' +
+      'background:#10161c!important;' +
+      'text-decoration-color:rgba(168,198,134,.8)}' +
+      '.merch-card .merch-link:focus-visible{' +
+      'outline:2px solid #a8c686!important;outline-offset:2px}' +
+      /* dark frame; the product photo inside is not recoloured */
+      '.merch-card .merch-product{background:#0b100c!important;' +
+      'border:1px solid rgba(168,198,134,.3)!important;padding:6px;' +
+      'box-shadow:none!important}' +
+      '.merch-card .merch-product img{border-radius:8px}' +
+      '.merch-card .merch-product:hover,' +
+      '.merch-card .merch-product:focus-visible{' +
+      'border-color:rgba(168,198,134,.7)!important;' +
+      'box-shadow:0 0 0 1px rgba(168,198,134,.35)!important}' +
+      /* atlas: already dark on screen — lock it in, soften text */
+      '.atlas-card{background:#070b10!important;' +
+      'border-color:#26313d!important;color:#c3cedb!important;' +
+      'box-shadow:none!important;text-shadow:none!important}' +
+      '.atlas-card h3{color:#d8ddd2!important;text-shadow:none!important}' +
+      '.atlas-card p{color:#c3cedb!important;text-shadow:none!important;' +
+      'background:transparent!important;box-shadow:none!important}' +
+      '.atlas-card a{color:#aec6d4!important;' +
+      'text-decoration-color:rgba(168,198,134,.55);' +
+      'text-shadow:none!important}' +
+      '.atlas-card a:hover,.atlas-card a:focus-visible{' +
+      'color:#c7d6e2!important;background:#10161c!important}' +
+      '}';
+  }
 
   /* Muted links (Anthony, Dec 26, 2026): no super-bright volt/white
      links in page content or footer — they hurt his eyes. Same override
@@ -222,8 +377,27 @@
     raf = 0;
   }
 
+  /* Fit-content backing boxes align left by default; where the text
+     itself is centered, auto margins center the hugged box too. */
+  function hugCenteredText() {
+    try {
+      var els = document.querySelectorAll(
+        'main :is(p,blockquote),.hero :is(p,blockquote),' +
+        'header :is(p,blockquote)');
+      els.forEach(function (el) {
+        if (el.closest('nav,[class*="drawer"],[class*="modal"],' +
+            '[class*="card"],[class*="panel"]')) return;
+        if (window.getComputedStyle(el).textAlign === 'center') {
+          el.style.marginLeft = 'auto';
+          el.style.marginRight = 'auto';
+        }
+      });
+    } catch (e) { /* backing still works without centering */ }
+  }
+
   function mount() {
     if (!document.body) return;
+    hugCenteredText();
     document.body.insertBefore(canvas, document.body.firstChild);
     resize();
     if (reduced) draw(0); else start();
