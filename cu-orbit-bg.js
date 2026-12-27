@@ -56,7 +56,8 @@
     panelBackingCss() +
     mutedLinksCss() +
     currencyChipsCss() +
-    darkCardsCss();
+    darkCardsCss() +
+    sharpLinksCss();
 
   /* Panel backing, hug-text edition (Anthony, Dec 26, 2026):
      "Black background only needs to be panel size behind text, not
@@ -270,6 +271,30 @@
       withPseudo(plain, ':focus-visible') + ',' +
       withPseudo(chips, ':focus-visible') +
       '{outline:2px solid #a8c686;outline-offset:2px}';
+  }
+  /* Sharp links/buttons (Anthony, Dec 26, 2026): "Why are all links
+     blurry for order by email on all guides?" Root cause: body and
+     paragraph backing set a black text-shadow for legibility over
+     the rings, and .course-cta order buttons inherited it — black
+     blur smeared across the olive/volt button. Muted-link rules
+     excluded card links and never covered .course-cta. Links and
+     buttons carry their own surfaces, so no text-shadow ever, and
+     no volt glow box-shadow / lift transform on CTA hover (both
+     read as blur). Muted colours from mutedLinksCss() unchanged. */
+  function sharpLinksCss() {
+    return 'a,button,input[type="button"],input[type="submit"],' +
+      '[class*="btn"],[class*="cta"],[class*="chip"]' +
+      '{text-shadow:none!important}' +
+      'a:hover,a:focus-visible,button:hover,button:focus-visible' +
+      '{text-shadow:none!important}' +
+      '.course-cta:hover,.course-cta:focus-visible,' +
+      '.cta-btn:hover,.cta-btn:focus-visible,' +
+      '.btn-gold:hover,.btn-gold:focus-visible,' +
+      '.merch-cta:hover,.merch-cta:focus-visible,' +
+      '.buy:hover,.buy:focus-visible,' +
+      '.tool-link:hover,.tool-link:focus-visible' +
+      '{box-shadow:0 0 0 1px rgba(168,198,134,.5)!important;' +
+      'text-shadow:none!important;transform:none!important}';
   }
   (document.head || document.documentElement).appendChild(style);
 
