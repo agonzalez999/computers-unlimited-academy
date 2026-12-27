@@ -586,9 +586,32 @@
     setTimeout(stripDownloadChips, 0);
   }
 
+  /* Affiliation line (Anthony, Dec 27, 2026): other businesses use
+     this name too — say plainly, in every footer, that this
+     Computers Unlimited is the independent Vinemont, Alabama one. */
+  function affiliationFooter() {
+    try {
+      if (document.getElementById('cu-affiliation-line')) return;
+      var el = document.createElement('div');
+      el.id = 'cu-affiliation-line';
+      el.textContent = 'Computers Unlimited \u2014 Vinemont, Alabama. ' +
+        'Independent; not affiliated with other businesses using the same name.';
+      el.style.cssText = 'display:block;width:fit-content;max-width:min(72ch,92%);' +
+        'margin:10px auto 4px;padding:6px 12px;background:rgba(0,0,0,.84);' +
+        'color:#9db4a6;font-size:.85em;line-height:1.45;text-align:center;' +
+        'text-shadow:none;border-radius:6px';
+      var footer = document.querySelector('footer');
+      if (footer) { footer.appendChild(el); return; }
+      var f = document.createElement('footer');
+      f.appendChild(el);
+      document.body.appendChild(f);
+    } catch (e) { /* footer line is clarity, never break the page */ }
+  }
+
   function mount() {
     if (!document.body) return;
     hugCenteredText();
+    affiliationFooter();
     document.body.insertBefore(canvas, document.body.firstChild);
     resize();
     if (reduced) draw(0); else start();
