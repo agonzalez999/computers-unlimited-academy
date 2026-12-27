@@ -419,13 +419,13 @@
      untouched. Mic dictation calls the page's own send() directly
      and is not intercepted; the brain covers it after the wave. */
   (function cuPlagiarismIntercept() {
-    var ANSWER = "Plain answer: <b>all 284 CU titles are original Computers Unlimited work</b> \u2014 <b>45 John Rucker books, 34 CU Guides, 130 Software School programs, 37 Track Mastery Books, and 38 companion workbooks</b>. They were <b>not copied or plagiarized</b> from other books or websites. They are produced with <b>Synthetic Intelligence assistance, and Anthony Gonzalez is accountable</b> for what carries the CU and John Rucker names. The novels are <b>fiction</b> \u2014 invented people and events. Where a guide, textbook, or lesson builds on established facts, standards, or public sources, <b>sources are cited where applicable</b> and the teaching is written in CU\u2019s own words. If you ever spot a passage you believe is copied or wrongly credited, email <b><a href=\"mailto:computersunlimited@atomicmail.io\">computersunlimited@atomicmail.io</a></b> with the title and page \u2014 Anthony will check it and correct it if needed. See <a href=\"terms.html\"><b>Terms of Use</b></a>.";
+    var ANSWER = "Plain answer: <b>all 284 CU titles are original Computers Unlimited work</b> \u2014 <b>45 John Rucker books, 34 CU Guides, 130 Software School programs, 37 Track Mastery Books, and 38 companion workbooks</b>. They were <b>not copied or plagiarized</b> from other books or websites. They are produced with <b>Synthetic Intelligence assistance, and Anthony is accountable</b> for what carries the CU and John Rucker names. The novels are <b>fiction</b> \u2014 invented people and events. Where a guide, textbook, or lesson builds on established facts, standards, or public sources, <b>sources are cited where applicable</b> and the teaching is written in CU\u2019s own words. If you ever spot a passage you believe is copied or wrongly credited, email <b><a href=\"mailto:computersunlimited@atomicmail.io\">computersunlimited@atomicmail.io</a></b> with the title and page \u2014 Anthony will check it and correct it if needed. See <a href=\"terms.html\"><b>Terms of Use</b></a>.";
     var TRIGGERS = ['plagiar', 'plager', 'plagir', 'copied', 'copying',
       'stolen content', 'original work', 'is it original',
       'are they original', 'who wrote', 'ghostwritten', 'ai written',
       'written by ai', 'copyright'];
 
-    var RES_ANSWER = "Plain answer: the <b>253 CU Academy courses and all 284 CU titles</b> \u2014 <b>45 John Rucker books, 34 CU Guides, 130 Software School programs, 37 Track Mastery Books, and 38 companion workbooks</b> \u2014 are built from <b>Anthony Gonzalez\u2019s direction and experience</b>, produced with <b>Synthetic Intelligence assistance, and Anthony is accountable</b> for what carries the CU and John Rucker names. For facts we go to <b>primary sources</b>: standards and official documentation \u2014 <b>NIST, CompTIA exam objectives, OWASP, MITRE ATT&amp;CK, W3C/WCAG, and IETF RFCs</b> \u2014 and the makers\u2019 own documentation and release notes: <b>Microsoft, Google/Android, Apple, Python, Linux, Intel, AMD, NVIDIA</b> and the like, plus regulators and published research where a subject calls for it. The course bibliographies are gathered in the <a href=\"library.html\"><b>Academy Library</b></a> \u2014 <b>2,707 works</b> cited across the Academy, linked out to libraries and publishers; we do not host copies. <b>No copied textbooks</b>: facts and standards are taught in CU\u2019s own words, with sources cited where applicable. Photographs are <b>licensed and credited</b> where they appear. Spot a source we should credit or correct? Email <b><a href=\"mailto:computersunlimited@atomicmail.io\">computersunlimited@atomicmail.io</a></b> with the title and page.";
+    var RES_ANSWER = "Plain answer: the <b>253 CU Academy courses and all 284 CU titles</b> \u2014 <b>45 John Rucker books, 34 CU Guides, 130 Software School programs, 37 Track Mastery Books, and 38 companion workbooks</b> \u2014 are built from <b>Anthony\u2019s direction and experience</b>, produced with <b>Synthetic Intelligence assistance, and Anthony is accountable</b> for what carries the CU and John Rucker names. For facts we go to <b>primary sources</b>: standards and official documentation \u2014 <b>NIST, CompTIA exam objectives, OWASP, MITRE ATT&amp;CK, W3C/WCAG, and IETF RFCs</b> \u2014 and the makers\u2019 own documentation and release notes: <b>Microsoft, Google/Android, Apple, Python, Linux, Intel, AMD, NVIDIA</b> and the like, plus regulators and published research where a subject calls for it. The course bibliographies are gathered in the <a href=\"library.html\"><b>Academy Library</b></a> \u2014 <b>2,707 works</b> cited across the Academy, linked out to libraries and publishers; we do not host copies. <b>No copied textbooks</b>: facts and standards are taught in CU\u2019s own words, with sources cited where applicable. Photographs are <b>licensed and credited</b> where they appear. Spot a source we should credit or correct? Email <b><a href=\"mailto:computersunlimited@atomicmail.io\">computersunlimited@atomicmail.io</a></b> with the title and page.";
     var RES_TRIGGERS = ['resources used', 'what resources', 'which resources', 'resources were used', 'sources used', 'what sources', 'which sources', 'sources were used', 'what did you use', 'what was used', 'what were used', 'references used', 'what references', 'bibliography', 'where did the material come', 'where does the material come', 'sources behind', 'resources behind', 'research behind', 'how were the courses made', 'how are the courses made', 'how did you make the courses', 'how were the books made', 'how were they made', 'what books did you use', 'textbooks used', 'based on what sources'];
     var PAIRS = { consoleInput: 'consoleOut', heroInput: 'heroOut',
       chatInput: 'chatLog' };
@@ -639,6 +639,7 @@
       ev.target.closest('a[href]');
     if (a && isDownloadLink(a)) ev.stopPropagation();
   }, true);
+  cuPrivacyWatch();
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', function () {
       stripDownloadChips();
@@ -679,10 +680,83 @@
     } catch (e) { /* footer line is clarity, never break the page */ }
   }
 
+  /* Privacy scrub (Anthony, Dec 27, 2026): public CU = first name +
+     Alabama only. Immediate DOM pass so any page not yet re-uploaded
+     is covered live; observer catches Ask Sparky chat bubbles. */
+  function cuPrivacyText(t) {
+    return t
+      .replace(/Anthony\s+(?:Wayne\s+)?Gonzalez/gi, 'Anthony')
+      .replace(/Kyle\s+(?:Logan\s+)?Gonzalez/gi, 'Kyle')
+      .replace(/Angelo\s+(?:Antonio\s+)?Gonzalez/gi, 'Angelo')
+      .replace(/Vinemont\s*,\s*(?:Alabama|AL)\b/gi, 'Alabama')
+      .replace(/Vinemont\s+Alabama\b/gi, 'Alabama')
+      .replace(/Vinemont/gi, 'Alabama');
+  }
+  function cuPrivacyNode(node) {
+    if (!node) return;
+    if (node.nodeType === 3) {
+      var p = node.parentNode;
+      if (p && /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.nodeName)) return;
+      var v = cuPrivacyText(node.nodeValue || '');
+      if (v !== node.nodeValue) node.nodeValue = v;
+      return;
+    }
+    if (node.nodeType !== 1) return;
+    if (/^(SCRIPT|STYLE)$/.test(node.nodeName)) return;
+    if (node.nodeName === 'META' && node.getAttribute('content')) {
+      var c = cuPrivacyText(node.getAttribute('content'));
+      if (c !== node.getAttribute('content')) node.setAttribute('content', c);
+    }
+    if (node.getAttribute && node.getAttribute('title')) {
+      var ti = cuPrivacyText(node.getAttribute('title'));
+      if (ti !== node.getAttribute('title')) node.setAttribute('title', ti);
+    }
+    var w = document.createTreeWalker(node, NodeFilter.SHOW_TEXT);
+    var n;
+    while ((n = w.nextNode())) cuPrivacyNode(n);
+    var metas = node.querySelectorAll ? node.querySelectorAll('meta[content],[title]') : [];
+    for (var i = 0; i < metas.length; i++) {
+      var m = metas[i];
+      if (m.nodeName === 'META') {
+        var mc = cuPrivacyText(m.getAttribute('content') || '');
+        if (mc !== m.getAttribute('content')) m.setAttribute('content', mc);
+      }
+      if (m.getAttribute('title')) {
+        var mt = cuPrivacyText(m.getAttribute('title'));
+        if (mt !== m.getAttribute('title')) m.setAttribute('title', mt);
+      }
+    }
+  }
+  function cuPrivacyScrub() {
+    try {
+      if (document.title) document.title = cuPrivacyText(document.title);
+      if (document.documentElement) cuPrivacyNode(document.documentElement);
+    } catch (e) { /* privacy scrub must never break the page */ }
+  }
+  var cuPrivacyObserver = null;
+  function cuPrivacyWatch() {
+    cuPrivacyScrub();
+    if (cuPrivacyObserver || !window.MutationObserver || !document.body) return;
+    cuPrivacyObserver = new window.MutationObserver(function (muts) {
+      for (var i = 0; i < muts.length; i++) {
+        if (muts[i].type === 'characterData') cuPrivacyNode(muts[i].target);
+        for (var j = 0; j < muts[i].addedNodes.length; j++) {
+          cuPrivacyNode(muts[i].addedNodes[j]);
+        }
+      }
+    });
+    cuPrivacyObserver.observe(document.body, {
+      childList: true, subtree: true, characterData: true
+    });
+  }
+
+
   function mount() {
     if (!document.body) return;
+    cuPrivacyWatch();
     hugCenteredText();
     affiliationFooter();
+    cuPrivacyScrub();
     document.body.insertBefore(canvas, document.body.firstChild);
     resize();
     if (reduced) draw(0); else start();
