@@ -61,7 +61,8 @@
     currencyChipsCss() +
     darkCardsCss() +
     sharpLinksCss() +
-    slowThinkingCss();
+    slowThinkingCss() +
+    drawerSharpCss();
 
   /* Panel backing, hug-text edition (Anthony, Dec 26, 2026):
      "Black background only needs to be panel size behind text, not
@@ -299,6 +300,93 @@
       '.tool-link:hover,.tool-link:focus-visible' +
       '{box-shadow:0 0 0 1px rgba(168,198,134,.5)!important;' +
       'text-shadow:none!important;transform:none!important}';
+  }
+  /* Ask Sparky drawer, dark + sharp (Anthony, Dec 27, 2026 screenshot:
+     "Ask sparky is blurry"). Root cause: the drawer was a light
+     off-white shell (#E9E7DF) and body text-shadow (set for legibility
+     over the background) inherited into it — black blur smeared over
+     near-black text on a bright box. Same fix family as merch cards:
+     near-black surface, soft light text (never pure white), muted
+     links/chips/input, and NO text-shadow/glow/filter anywhere in
+     the drawer. !important because every page carries its own
+     .console-* <style> after this head style. */
+  function drawerSharpCss() {
+    return '.console-drawer{background:#070b08!important;' +
+      'border:1px solid rgba(168,198,134,.4)!important;' +
+      'color:#d8ddd2!important;' +
+      'box-shadow:0 12px 44px rgba(0,0,0,.65)!important;' +
+      'text-shadow:none!important;filter:none!important;' +
+      'backdrop-filter:none!important}' +
+      '.console-drawer *{text-shadow:none!important;' +
+      'filter:none!important;backdrop-filter:none!important}' +
+      '.console-head{background:#0b100c!important;' +
+      'border-bottom:1px solid rgba(168,198,134,.3)!important;' +
+      'color:#d8ddd2!important}' +
+      '.console-head button{color:#b9cfa5!important;' +
+      'background:transparent!important;box-shadow:none!important}' +
+      '.console-head button:hover,.console-head button:focus-visible{' +
+      'background:#151d12!important;color:#d8e8c8!important;' +
+      'box-shadow:0 0 0 1px rgba(168,198,134,.4)!important}' +
+      '.console-head button.on{background:#1c2a18!important;' +
+      'color:#d8e8c8!important;' +
+      'box-shadow:0 0 0 1px rgba(168,198,134,.6)!important}' +
+      '.console-head .speak-state{color:#9db4a6!important}' +
+      '.console-out{color:#d8ddd2!important;background:transparent!important}' +
+      '.console-drawer p,.console-drawer li{color:#d8ddd2!important;' +
+      'background:transparent!important;box-shadow:none!important}' +
+      '.console-out .msg.bot{background:#10161c!important;' +
+      'border:1px solid rgba(168,198,134,.28)!important;' +
+      'color:#d8ddd2!important}' +
+      '.console-out .msg.bot b{color:#b9cfa5!important}' +
+      '.console-out .msg.user{background:#1c2a18!important;' +
+      'border:1px solid rgba(168,198,134,.55)!important;' +
+      'color:#d8e8c8!important}' +
+      '.console-out .msg.typing{color:#9db4a6!important}' +
+      '.console-out .msg.typing .think-line{color:#b9cfa5!important}' +
+      '.console-out .msg.typing .think-line.dim{color:#8fa87e!important;' +
+      'opacity:.85!important}' +
+      '.console-drawer a{color:#aec6d4!important;' +
+      'text-decoration:underline;text-underline-offset:3px;' +
+      'text-decoration-color:rgba(168,198,134,.55);' +
+      'background:transparent!important;box-shadow:none!important}' +
+      '.console-drawer a:hover,.console-drawer a:focus-visible{' +
+      'background:#10161c!important;color:#c7d6e2!important;' +
+      'box-shadow:0 0 0 1px rgba(168,198,134,.4)!important;' +
+      'text-decoration:underline}' +
+      '.console-chip{background:#0b100c!important;color:#b9cfa5!important;' +
+      'border:1px solid rgba(168,198,134,.5)!important;' +
+      'box-shadow:none!important}' +
+      '.console-chip:hover,.console-chip:focus-visible{' +
+      'background:#151d12!important;color:#cfe0b8!important;' +
+      'border-color:rgba(168,198,134,.75)!important;' +
+      'box-shadow:0 0 0 1px rgba(168,198,134,.35)!important}' +
+      '.console-in{border-top:1px solid rgba(168,198,134,.3)!important;' +
+      'background:#070b08!important}' +
+      '.console-prompt{color:#a8c686!important}' +
+      '.console-in input{background:#0b100c!important;' +
+      'border:1px solid rgba(168,198,134,.35)!important;' +
+      'border-radius:8px;padding:7px 10px;color:#d8ddd2!important;' +
+      'box-shadow:none!important}' +
+      '.console-in input::placeholder{color:#8a9a8f!important;opacity:1}' +
+      '.console-in input:focus-visible{outline:2px solid #a8c686!important;' +
+      'outline-offset:1px}' +
+      '.console-in button{color:#b9cfa5!important;' +
+      'background:transparent!important;box-shadow:none!important}' +
+      '.console-in button:hover,.console-in button:focus-visible{' +
+      'background:#151d12!important;color:#d8e8c8!important}' +
+      '.console-in button.listening{background:#1c2a18!important;' +
+      'color:#d8e8c8!important;' +
+      'box-shadow:0 0 0 1px rgba(168,198,134,.6)!important}' +
+      '.console-foot{border-top:1px solid rgba(168,198,134,.3)!important;' +
+      'background:#070b08!important;color:#9db4a6!important}' +
+      '.console-foot a{color:#aec6d4!important}' +
+      '.console-foot a:hover,.console-foot a:focus-visible{' +
+      'color:#c7d6e2!important;background:#10161c!important}' +
+      '.console-foot span{color:#9db4a6!important}' +
+      '.console-fab{text-shadow:none!important;filter:none!important}' +
+      '.console-fab:hover,.console-fab:focus-visible{' +
+      'background:#151d12!important;color:#cfe0b8!important;' +
+      'box-shadow:0 0 0 1px rgba(168,198,134,.5)!important}';
   }
   (document.head || document.documentElement).appendChild(style);
   /* Slow Sparky thinking (Anthony, Dec 27, 2026): double duration so
