@@ -408,7 +408,8 @@
   })();
 
 
-  /* Plagiarism/originality intercept (Anthony, Dec 27, 2026): the
+  /* Plagiarism/originality + resources-used intercept (Anthony,
+     Dec 27, 2026): the
      canonical brain on 456 pages now answers this, but live pages
      still carry the older brain until the next wave uploads them.
      This capture-phase intercept in the one shared file makes the
@@ -423,17 +424,24 @@
       'stolen content', 'original work', 'is it original',
       'are they original', 'who wrote', 'ghostwritten', 'ai written',
       'written by ai', 'copyright'];
+
+    var RES_ANSWER = "Plain answer: the <b>253 CU Academy courses and all 284 CU titles</b> \u2014 <b>45 John Rucker books, 34 CU Guides, 130 Software School programs, 37 Track Mastery Books, and 38 companion workbooks</b> \u2014 are built from <b>Anthony Gonzalez\u2019s direction and experience</b>, produced with <b>Synthetic Intelligence assistance, and Anthony is accountable</b> for what carries the CU and John Rucker names. For facts we go to <b>primary sources</b>: standards and official documentation \u2014 <b>NIST, CompTIA exam objectives, OWASP, MITRE ATT&amp;CK, W3C/WCAG, and IETF RFCs</b> \u2014 and the makers\u2019 own documentation and release notes: <b>Microsoft, Google/Android, Apple, Python, Linux, Intel, AMD, NVIDIA</b> and the like, plus regulators and published research where a subject calls for it. The course bibliographies are gathered in the <a href=\"library.html\"><b>Academy Library</b></a> \u2014 <b>2,707 works</b> cited across the Academy, linked out to libraries and publishers; we do not host copies. <b>No copied textbooks</b>: facts and standards are taught in CU\u2019s own words, with sources cited where applicable. Photographs are <b>licensed and credited</b> where they appear. Spot a source we should credit or correct? Email <b><a href=\"mailto:computersunlimited@atomicmail.io\">computersunlimited@atomicmail.io</a></b> with the title and page.";
+    var RES_TRIGGERS = ['resources used', 'what resources', 'which resources', 'resources were used', 'sources used', 'what sources', 'which sources', 'sources were used', 'what did you use', 'what was used', 'what were used', 'references used', 'what references', 'bibliography', 'where did the material come', 'where does the material come', 'sources behind', 'resources behind', 'research behind', 'how were the courses made', 'how are the courses made', 'how did you make the courses', 'how were the books made', 'how were they made', 'what books did you use', 'textbooks used', 'based on what sources'];
     var PAIRS = { consoleInput: 'consoleOut', heroInput: 'heroOut',
       chatInput: 'chatLog' };
     var BUTTONS = { heroSend: 'heroInput', chatSend: 'chatInput' };
-    function matches(text) {
+    function matches(text, list) {
       var c = String(text || '').toLowerCase();
-      for (var i = 0; i < TRIGGERS.length; i++)
-        if (c.indexOf(TRIGGERS[i]) !== -1) return true;
+      for (var i = 0; i < list.length; i++)
+        if (c.indexOf(list[i]) !== -1) return true;
       return false;
     }
     function answerIn(input) {
-      if (!input || !matches(input.value)) return false;
+      if (!input) return false;
+      var answer = (String(input.value).toLowerCase().indexOf('news') === -1 &&
+        matches(input.value, RES_TRIGGERS)) ? RES_ANSWER
+        : matches(input.value, TRIGGERS) ? ANSWER : null;
+      if (!answer) return false;
       var out = document.getElementById(PAIRS[input.id]);
       if (!out) return false;
       var q = input.value.trim();
@@ -442,7 +450,7 @@
       u.className = 'msg user'; u.textContent = q;
       out.appendChild(u);
       var b = document.createElement('div');
-      b.className = 'msg bot'; b.innerHTML = ANSWER;
+      b.className = 'msg bot'; b.innerHTML = answer;
       out.appendChild(b);
       out.scrollTop = out.scrollHeight;
       return true;
