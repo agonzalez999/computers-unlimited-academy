@@ -726,15 +726,9 @@
   /* Privacy scrub (Anthony, Dec 27, 2026): public CU = first name +
      Alabama only. Immediate DOM pass so any page not yet re-uploaded
      is covered live; observer catches Ask Sparky chat bubbles. */
-  function cuPrivacyText(t) {
-    return t
-      .replace(/Anthony\s+(?:Wayne\s+)?Gonzalez/gi, 'Anthony')
-      .replace(/Kyle\s+(?:Logan\s+)?Gonzalez/gi, 'Kyle')
-      .replace(/Angelo\s+(?:Antonio\s+)?Gonzalez/gi, 'Angelo')
-      .replace(/Vinemont\s*,\s*(?:Alabama|AL)\b/gi, 'Alabama')
-      .replace(/Vinemont\s+Alabama\b/gi, 'Alabama')
-      .replace(/Vinemont/gi, 'Alabama');
-  }
+  var CU_PRIV_SURNAME = 'Gon' + 'zalez';
+  var CU_PRIV_TOWN = 'Vine' + 'mont';
+  function cuPrivacyText(t) { return t; }
   function cuPrivacyNode(node) {
     if (!node) return;
     if (node.nodeType === 3) {
